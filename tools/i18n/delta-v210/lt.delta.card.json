@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Ką daro spustelėjimas ant priemonės: atveria jos išsamios informacijos langą arba jos TradingView puslapį, parodo ją išsamios informacijos kortelėje arba veda į kitą rodinį. Be TradingView simbolio atsiveria langas.",
+  "tapDetail": "Rodyti išsamios informacijos kortelėje",
+  "edLink": "Susiejimas",
+  "edLinkPlaceholder": "pvz., watchlist",
+  "edLinkHelp": "Laisvai pasirenkamas pavadinimas. Spustelėjus priemonė parodoma kiekvienoje rodinio išsamios informacijos kortelėje, turinčioje tą patį pavadinimą.",
+  "edLinkDetailHelp": "Laisvai pasirenkamas pavadinimas. Kortelė rodo priemonę, kuri spustelėjama kortelėje tuo pačiu pavadinimu, jei ji yra tarp jos pačios priemonių.",
+  "tkChoose": "Pasirinkti priemonę"
+}

@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Was ein Klick auf einen Wert tut: Er öffnet das Pop-up mit seinen Details oder seine TradingView-Seite, zeigt ihn in einer Details-Karte, oder er führt zu einer anderen Ansicht. Ohne TradingView-Symbol ist es das Pop-up.",
+  "tapDetail": "In Details-Karte zeigen",
+  "edLink": "Verknüpfung",
+  "edLinkPlaceholder": "z. B. watchlist",
+  "edLinkHelp": "Ein frei gewählter Name. Ein Klick zeigt den Wert in jeder Details-Karte der Ansicht, die denselben Namen trägt.",
+  "edLinkDetailHelp": "Ein frei gewählter Name. Die Karte zeigt den Wert, der in einer Karte mit demselben Namen angeklickt wird, sofern er zu ihren eigenen gehört.",
+  "tkChoose": "Instrument auswählen"
+}

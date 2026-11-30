@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "点击标的时的操作：打开其详情弹窗或 TradingView 页面，在详情卡片中显示，或前往其他视图。没有 TradingView 代码时打开弹窗。",
+  "tapDetail": "在详情卡片中显示",
+  "edLink": "关联",
+  "edLinkPlaceholder": "例如 watchlist",
+  "edLinkHelp": "自定义的名称。点击后，视图中所有使用相同名称的详情卡片都会显示该标的。",
+  "edLinkDetailHelp": "自定义的名称。卡片会显示在同名卡片中点击的标的，前提是该标的属于本卡片。",
+  "tkChoose": "选择标的"
+}

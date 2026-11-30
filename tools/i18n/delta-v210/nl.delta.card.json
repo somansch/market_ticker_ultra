@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Wat een klik op een instrument doet: de pop-up met details of de TradingView-pagina openen, het in een Details-kaart tonen, of naar een andere weergave navigeren. Zonder TradingView-symbool is het de pop-up.",
+  "tapDetail": "Tonen in Details-kaart",
+  "edLink": "Koppeling",
+  "edLinkPlaceholder": "bijv. watchlist",
+  "edLinkHelp": "Een naam naar keuze. Een klik toont het instrument in elke Details-kaart van de weergave die dezelfde naam heeft.",
+  "edLinkDetailHelp": "Een naam naar keuze. De kaart toont het instrument waarop wordt geklikt in een kaart met dezelfde naam, als het een van haar eigen instrumenten is.",
+  "tkChoose": "Instrument kiezen"
+}

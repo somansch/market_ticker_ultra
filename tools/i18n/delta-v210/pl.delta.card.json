@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Co robi kliknięcie instrumentu: otwiera okno szczegółów lub jego stronę w TradingView, pokazuje go w karcie Szczegóły albo prowadzi do innego widoku. Bez symbolu TradingView otwiera się okno.",
+  "tapDetail": "Pokaż w karcie Szczegóły",
+  "edLink": "Powiązanie",
+  "edLinkPlaceholder": "np. watchlist",
+  "edLinkHelp": "Dowolna nazwa. Kliknięcie pokazuje instrument w każdej karcie Szczegóły w widoku, która ma tę samą nazwę.",
+  "edLinkDetailHelp": "Dowolna nazwa. Karta pokazuje instrument kliknięty w karcie o tej samej nazwie, jeśli należy do jej własnych.",
+  "tkChoose": "Wybierz instrument"
+}

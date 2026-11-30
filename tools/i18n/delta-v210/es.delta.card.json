@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Lo que hace un clic en un activo: abre la ventana con sus detalles o su página de TradingView, lo muestra en una tarjeta Detalles, o lleva a otra vista. Sin símbolo de TradingView es la ventana.",
+  "tapDetail": "Mostrar en tarjeta Detalles",
+  "edLink": "Vínculo",
+  "edLinkPlaceholder": "p. ej. watchlist",
+  "edLinkHelp": "Un nombre a tu elección. Un clic muestra el activo en todas las tarjetas Detalles de la vista que llevan el mismo nombre.",
+  "edLinkDetailHelp": "Un nombre a tu elección. La tarjeta muestra el activo en el que se hace clic en una tarjeta con el mismo nombre, si es uno de los suyos.",
+  "tkChoose": "Elegir activo"
+}

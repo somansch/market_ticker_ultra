@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Co udělá kliknutí na instrument: otevře vyskakovací okno s detaily nebo jeho stránku na TradingView, zobrazí jej v kartě Detaily, nebo vede na jiný pohled. Bez symbolu TradingView je to vyskakovací okno.",
+  "tapDetail": "Zobrazit v kartě Detaily",
+  "edLink": "Propojení",
+  "edLinkPlaceholder": "např. watchlist",
+  "edLinkHelp": "Libovolný název. Kliknutí zobrazí instrument v každé kartě Detaily v pohledu, která má stejný název.",
+  "edLinkDetailHelp": "Libovolný název. Karta zobrazí instrument, na který se klikne v kartě se stejným názvem, pokud patří mezi její vlastní.",
+  "tkChoose": "Vybrat instrument"
+}

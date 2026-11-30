@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Mitä arvopaperin napsautus tekee: avaa sen tiedot ponnahdusikkunassa tai sen TradingView-sivun, näyttää sen Tiedot-kortissa tai vie toiseen näkymään. Ilman TradingView-symbolia avautuu ponnahdusikkuna.",
+  "tapDetail": "Näytä Tiedot-kortissa",
+  "edLink": "Linkitys",
+  "edLinkPlaceholder": "esim. watchlist",
+  "edLinkHelp": "Vapaasti valittava nimi. Napsautus näyttää arvopaperin kaikissa näkymän Tiedot-korteissa, joilla on sama nimi.",
+  "edLinkDetailHelp": "Vapaasti valittava nimi. Kortti näyttää arvopaperin, jota napsautetaan samannimisessä kortissa, jos se kuuluu kortin omiin.",
+  "tkChoose": "Valitse arvopaperi"
+}

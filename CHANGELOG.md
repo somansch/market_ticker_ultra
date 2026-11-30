@@ -2,6 +2,14 @@
 
 All notable changes to this integration are documented here.
 
+## v2.1.0
+
+Two ways to get to an instrument faster. Nothing has to be changed after the update.
+
+### Added
+- **Linked cards.** A click on an instrument can show it in a Details card beside it, instead of opening the pop-up: **On click → Show in Details card**, and a **Link** - a name of your choice - that the card and the Details card share. The instrument on show is marked in the card it was chosen in, and the mark follows when the Details card is stepped with its arrows. Cards with different names are different pairs, so a watchlist and a portfolio on the same view each have their own Details card. See [Linked cards](README.md#linked-cards).
+- **A list of the instruments in the details.** The count between the arrows - "2 / 17" - opens a list of all instruments by name, in the pop-up and in the Details format: one step to any of them, where the arrows take one at a time.
+
 ## v2.0.0
 
 A seventh format, the table, and with it a view of all portfolios at once. Nothing has to be changed after the update: existing cards and entries keep working as they are.

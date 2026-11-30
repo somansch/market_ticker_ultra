@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Bir enstrümana tıklamanın yaptığı şey: ayrıntılar penceresini veya TradingView sayfasını açar, onu bir Ayrıntılar kartında gösterir ya da başka bir görünüme götürür. TradingView sembolü yoksa pencere açılır.",
+  "tapDetail": "Ayrıntılar kartında göster",
+  "edLink": "Bağlantı",
+  "edLinkPlaceholder": "örn. watchlist",
+  "edLinkHelp": "Seçtiğiniz bir ad. Tıklama, enstrümanı görünümde aynı adı taşıyan her Ayrıntılar kartında gösterir.",
+  "edLinkDetailHelp": "Seçtiğiniz bir ad. Kart, aynı adı taşıyan bir kartta tıklanan enstrümanı, kendi enstrümanları arasındaysa gösterir.",
+  "tkChoose": "Enstrüman seç"
+}

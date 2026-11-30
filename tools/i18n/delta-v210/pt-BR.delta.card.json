@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "O que um clique num ativo faz: abre o pop-up de detalhes ou a página dele no TradingView, mostra-o num cartão Detalhes, ou leva a outra vista. Sem símbolo do TradingView, é o pop-up.",
+  "tapDetail": "Mostrar no cartão Detalhes",
+  "edLink": "Vínculo",
+  "edLinkPlaceholder": "ex.: watchlist",
+  "edLinkHelp": "Um nome à sua escolha. Um clique mostra o ativo em todos os cartões Detalhes da vista que têm o mesmo nome.",
+  "edLinkDetailHelp": "Um nome à sua escolha. O cartão mostra o ativo clicado num cartão com o mesmo nome, se for um dos seus.",
+  "tkChoose": "Escolher ativo"
+}

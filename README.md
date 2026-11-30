@@ -25,6 +25,7 @@ Typical reasons to use it:
 - **Get told when a price is reached** - [price alerts](#price-alerts) as binary sensors, announced through your phone, a messenger, a mail service or read out on a Sonos speaker, with texts you write yourself.
 - **Read the news about what you hold** - the newest headlines for each instrument and for a whole portfolio, with the ones you have not seen yet counted and marked ([News](#news)).
 - **Know when the next quarterly figures are due** - the earnings date in the details, marked where it is only an estimate.
+- **A list beside its details** - a click in a table, a ticker, a portfolio or the price alerts shows the instrument in a Details card next to it; each list has its own ([Linked cards](#linked-cards)).
 - **Everything from the card** - add, change and remove instruments, enter a purchase or set an alert without leaving the dashboard ([Live editing](#live-editing)).
 - **Make the card your own without YAML** - the same visual editor as the [Annuals](https://github.com/somansch/annuals) and [TomTom](https://github.com/somansch/tomtom) cards: every colour, font, symbol and background is set in the interface, no YAML and no card-mod required ([The visual editor](#the-visual-editor)).
 
@@ -70,6 +71,7 @@ That's the whole setup - everything below covers the individual features and opt
   - [The table format](#the-table-format) - columns, starting points, portfolios as rows
   - [The price alerts format](#the-price-alerts-format)
   - [Details and the pop-up](#details-and-the-pop-up)
+  - [Linked cards](#linked-cards) - a click in one card, the details in another
   - [Live editing](#live-editing)
   - [The visual editor](#the-visual-editor)
   - [Making it your own](#making-it-your-own)
@@ -338,7 +340,7 @@ Add it the normal way - search for "Market Ticker Ultra" in the card picker - or
 | **Table** | Instruments - or whole portfolios - as rows, with the columns you choose. |
 | **Price alerts** | Every instrument with its limits, and where the price stands between them. |
 
-A click on an instrument opens its details in a pop-up. **On click** can make it open the instrument's page at TradingView instead, or **Navigate** to a dashboard or a view of your choice. Which instruments a card shows is chosen by **Groups** - one, several or all - or one by one under **Instruments**, in your own order. **Order** sorts them as listed, by name or by today's change; a table starts sorted by name, every other format as listed.
+A click on an instrument opens its details in a pop-up. **On click** can make it open the instrument's page at TradingView instead, show it in a Details card beside it ([Linked cards](#linked-cards)), or **Navigate** to a dashboard or a view of your choice. Which instruments a card shows is chosen by **Groups** - one, several or all - or one by one under **Instruments**, in your own order. **Order** sorts them as listed, by name or by today's change; a table starts sorted by name, every other format as listed.
 
 In the ticker, the compact row and the carousel, **Entries** can be set to **Portfolios**: one entry per portfolio, with its value in the base currency in the place of the price, today's change, and - where the format draws one - the curve of its performance over the day. A click on a portfolio opens the details of its first position, and the pop-up's arrows then lead through the positions of that portfolio.
 
@@ -404,6 +406,7 @@ Every instrument of the card in a line: the alert symbol, its logo and name, the
 
 The details - on the card in the Details format, in the pop-up in every other - show:
 
+- **The arrows and the list**, where the card has more than one instrument: the arrows step to the next and the one before, and the count between them - "2 / 17" - opens a list of all of them by name.
 - **The head**: logo, name, symbol, exchange and whether the market is open, closed, in pre-market or in after hours; the price and the change for the period shown.
 - **The chart**, from one day to the whole history, as **Candlesticks** or a **Line** - **Automatic** draws candlesticks up to one year and a line beyond - with the volume as bars, **SMA 20**, **SMA 50** and **EMA 9** as lines and the **RSI 14** as a strip. Each of the four can be hidden from the chart with its eye. Your **purchases and sales** are marked in it - a triangle pointing up for a purchase, down for a sale, at its day and price - with a dashed line at the average price paid. A week is drawn day by day: every day is as wide as the next, and each price stands at its time of day, so a listing with few prices shows them where they were.
 - **The key figures**: price alerts, open, high and low, previous close, the 52-week range, volume against its three-month average, market cap, P/E, EPS and the next earnings date. Each has its own switch and its own place in the list.
@@ -419,6 +422,19 @@ Moving the pointer over the chart shows a box with the date, the price and the v
 
 **Hide amounts** (Settings → General) hides quantity, value and gain in money everywhere on the card - prices and percentages stay. Handy for a dashboard others can see.
 
+### Linked cards
+
+A list on the left, the details of whatever is clicked on the right: a card in any format with entries to click - the table, the ticker, the compact row, the carousel, the portfolio, the price alerts - can hand its instrument to a card in the Details format instead of opening the pop-up.
+
+1. In the list's card, set **On click** to **Show in Details card** and give it a **Link**: a name of your choice, such as `watchlist`.
+2. In the Details card, enter the same name under **Link**.
+
+<img src="https://raw.githubusercontent.com/somansch/market_ticker_ultra/main/docs/market-ticker-card-link-cards.gif" alt="A table of a watchlist on the left and a Details card on the right: each click on a row marks it and shows that instrument's chart, key figures and news in the Details card" width="90%">
+
+The instrument on show is marked in the list, and the mark follows when the Details card is stepped with its arrows or its list. Cards with different names are different pairs: a watchlist with its Details card and, under it, a portfolio with another one, each under its own name. Several Details cards may carry the same name, and so may several lists.
+
+The Details card shows an instrument that is one of its own - give it the same **Groups** or **Instruments** as the list. What was chosen holds for as long as the page is open; after a reload the Details card starts with the instrument set in its editor.
+
 ### Live editing
 
 For administrators, the card carries three buttons: a **+** to add an instrument, a **pencil** to change one - its whole [menu](#changing-an-instrument), from purchases to alerts - and a **trash can** to remove one after asking once. They appear while the pointer is over an instrument, and stand at the top right of the details. Each can be switched off, and has its own symbol, colour and size.
@@ -429,7 +445,7 @@ The editor is the one the [Annuals card](https://github.com/somansch/annuals#cus
 
 | Panel | Tab | What it holds |
 |---|---|---|
-| **Settings** | **General** | Card title, format, groups or portfolio, instruments, entries, order, on click, hide amounts, and which [live editing](#live-editing) buttons the card has. |
+| **Settings** | **General** | Card title, format, groups or portfolio, instruments, entries, order, on click and the [link](#linked-cards) to a Details card, hide amounts, and which [live editing](#live-editing) buttons the card has. |
 | | **Content** | What an entry shows, the table's rows and columns, what the details and the portfolio show, the chart's periods and type, and the news. |
 | | **Animation** | Automatic change, effect, duration, seconds per instrument, endless loop. |
 | **Layout** | **General** | The distance to the frame, the card title, the card's and the tiles' background, the gain and loss colours, the price alert symbols, and the live editing buttons' looks. |

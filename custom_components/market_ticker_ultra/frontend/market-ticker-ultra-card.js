@@ -50,8 +50,13 @@
       sortName: "By name",
       sortChange: "By change",
       edTap: "On click",
-      edTapHelp: "What a click on an instrument does: opens its details pop-up or its TradingView page, or leads to another view. Without a TradingView symbol it is the pop-up.",
+      edTapHelp: "What a click on an instrument does: opens its details pop-up or its TradingView page, shows it in a Details card, or leads to another view. Without a TradingView symbol it is the pop-up.",
       tapNavigate: "Navigate",
+      tapDetail: "Show in Details card",
+      edLink: "Link",
+      edLinkPlaceholder: "e.g. watchlist",
+      edLinkHelp: "A name of your choice. A click shows the instrument in every Details card of the view that carries the same name.",
+      edLinkDetailHelp: "A name of your choice. The card shows the instrument clicked in a card with the same name, if it is one of its own.",
       edTapPath: "Path",
       edTapPathHelp: "Where a click leads: a dashboard or a view, e.g. /lovelace/home.",
       tapPopup: "Details pop-up",
@@ -153,6 +158,7 @@
       presetBlueGrey: "Blue grey",
       tkPrev: "Previous",
       tkNext: "Next",
+      tkChoose: "Choose instrument",
       tkPickEvery: "All",
       tkPickNone: "None",
       tkPickApply: "Apply",
@@ -778,8 +784,13 @@
       sortName: "Nach Name",
       sortChange: "Nach Veränderung",
       edTap: "Beim Klick",
-      edTapHelp: "Was ein Klick auf einen Wert tut: Er öffnet das Pop-up mit seinen Details oder seine TradingView-Seite, oder er führt zu einer anderen Ansicht. Ohne TradingView-Symbol ist es das Pop-up.",
+      edTapHelp: "Was ein Klick auf einen Wert tut: Er öffnet das Pop-up mit seinen Details oder seine TradingView-Seite, zeigt ihn in einer Details-Karte, oder er führt zu einer anderen Ansicht. Ohne TradingView-Symbol ist es das Pop-up.",
       tapNavigate: "Navigieren",
+      tapDetail: "In Details-Karte zeigen",
+      edLink: "Verknüpfung",
+      edLinkPlaceholder: "z. B. watchlist",
+      edLinkHelp: "Ein frei gewählter Name. Ein Klick zeigt den Wert in jeder Details-Karte der Ansicht, die denselben Namen trägt.",
+      edLinkDetailHelp: "Ein frei gewählter Name. Die Karte zeigt den Wert, der in einer Karte mit demselben Namen angeklickt wird, sofern er zu ihren eigenen gehört.",
       edTapPath: "Pfad",
       edTapPathHelp: "Wohin ein Klick führt: ein Dashboard oder eine Ansicht, z. B. /lovelace/home.",
       tapPopup: "Details-Pop-up",
@@ -881,6 +892,7 @@
       presetBlueGrey: "Blaugrau",
       tkPrev: "Vorherige",
       tkNext: "Nächste",
+      tkChoose: "Instrument auswählen",
       tkPickEvery: "Alle",
       tkPickNone: "Keine",
       tkPickApply: "Übernehmen",
@@ -1505,8 +1517,13 @@
       sortName: "Podle názvu",
       sortChange: "Podle změny",
       edTap: "Při kliknutí",
-      edTapHelp: "Co udělá kliknutí na instrument: otevře vyskakovací okno s detaily nebo jeho stránku na TradingView, nebo vede na jiný pohled. Bez symbolu TradingView je to vyskakovací okno.",
+      edTapHelp: "Co udělá kliknutí na instrument: otevře vyskakovací okno s detaily nebo jeho stránku na TradingView, zobrazí jej v kartě Detaily, nebo vede na jiný pohled. Bez symbolu TradingView je to vyskakovací okno.",
       tapNavigate: "Navigace",
+      tapDetail: "Zobrazit v kartě Detaily",
+      edLink: "Propojení",
+      edLinkPlaceholder: "např. watchlist",
+      edLinkHelp: "Libovolný název. Kliknutí zobrazí instrument v každé kartě Detaily v pohledu, která má stejný název.",
+      edLinkDetailHelp: "Libovolný název. Karta zobrazí instrument, na který se klikne v kartě se stejným názvem, pokud patří mezi její vlastní.",
       edTapPath: "Cesta",
       edTapPathHelp: "Kam kliknutí vede: na ovládací panel nebo pohled, např. /lovelace/home.",
       tapPopup: "Okno s detaily",
@@ -1608,6 +1625,7 @@
       presetBlueGrey: "Modrošedá",
       tkPrev: "Předchozí",
       tkNext: "Další",
+      tkChoose: "Vybrat instrument",
       tkPickEvery: "Vše",
       tkPickNone: "Nic",
       tkPickApply: "Použít",
@@ -2241,8 +2259,13 @@
       sortName: "Efter navn",
       sortChange: "Efter ændring",
       edTap: "Ved klik",
-      edTapHelp: "Hvad et klik på et instrument gør: åbner dets detalje-pop-up eller dets side på TradingView, eller fører til en anden visning. Uden et TradingView-symbol er det pop-up'en.",
+      edTapHelp: "Hvad et klik på et instrument gør: åbner dets detalje-pop-up eller dets side på TradingView, viser det i et Detaljer-kort, eller fører til en anden visning. Uden et TradingView-symbol er det pop-up'en.",
       tapNavigate: "Gå til",
+      tapDetail: "Vis i Detaljer-kort",
+      edLink: "Kobling",
+      edLinkPlaceholder: "f.eks. watchlist",
+      edLinkHelp: "Et navn efter eget valg. Et klik viser instrumentet i alle Detaljer-kort i visningen, der har samme navn.",
+      edLinkDetailHelp: "Et navn efter eget valg. Kortet viser det instrument, der klikkes på i et kort med samme navn, hvis det er et af kortets egne.",
       edTapPath: "Sti",
       edTapPathHelp: "Hvor et klik fører hen: et betjeningspanel eller en visning, f.eks. /lovelace/home.",
       tapPopup: "Detalje-pop-up",
@@ -2344,6 +2367,7 @@
       presetBlueGrey: "Blågrå",
       tkPrev: "Forrige",
       tkNext: "Næste",
+      tkChoose: "Vælg instrument",
       tkPickEvery: "Alle",
       tkPickNone: "Ingen",
       tkPickApply: "Anvend",
@@ -2977,8 +3001,13 @@
       sortName: "Por nombre",
       sortChange: "Por variación",
       edTap: "Al hacer clic",
-      edTapHelp: "Lo que hace un clic en un activo: abre la ventana con sus detalles o su página de TradingView, o lleva a otra vista. Sin símbolo de TradingView es la ventana.",
+      edTapHelp: "Lo que hace un clic en un activo: abre la ventana con sus detalles o su página de TradingView, lo muestra en una tarjeta Detalles, o lleva a otra vista. Sin símbolo de TradingView es la ventana.",
       tapNavigate: "Navegar",
+      tapDetail: "Mostrar en tarjeta Detalles",
+      edLink: "Vínculo",
+      edLinkPlaceholder: "p. ej. watchlist",
+      edLinkHelp: "Un nombre a tu elección. Un clic muestra el activo en todas las tarjetas Detalles de la vista que llevan el mismo nombre.",
+      edLinkDetailHelp: "Un nombre a tu elección. La tarjeta muestra el activo en el que se hace clic en una tarjeta con el mismo nombre, si es uno de los suyos.",
       edTapPath: "Ruta",
       edTapPathHelp: "Adónde lleva un clic: un panel de control o una vista, p. ej. /lovelace/home.",
       tapPopup: "Ventana de detalles",
@@ -3080,6 +3109,7 @@
       presetBlueGrey: "Gris azulado",
       tkPrev: "Anterior",
       tkNext: "Siguiente",
+      tkChoose: "Elegir activo",
       tkPickEvery: "Todos",
       tkPickNone: "Ninguno",
       tkPickApply: "Aplicar",
@@ -3713,8 +3743,13 @@
       sortName: "Nimen mukaan",
       sortChange: "Muutoksen mukaan",
       edTap: "Napsautettaessa",
-      edTapHelp: "Mitä arvopaperin napsautus tekee: avaa sen tiedot ponnahdusikkunassa tai sen TradingView-sivun tai vie toiseen näkymään. Ilman TradingView-symbolia avautuu ponnahdusikkuna.",
+      edTapHelp: "Mitä arvopaperin napsautus tekee: avaa sen tiedot ponnahdusikkunassa tai sen TradingView-sivun, näyttää sen Tiedot-kortissa tai vie toiseen näkymään. Ilman TradingView-symbolia avautuu ponnahdusikkuna.",
       tapNavigate: "Siirry",
+      tapDetail: "Näytä Tiedot-kortissa",
+      edLink: "Linkitys",
+      edLinkPlaceholder: "esim. watchlist",
+      edLinkHelp: "Vapaasti valittava nimi. Napsautus näyttää arvopaperin kaikissa näkymän Tiedot-korteissa, joilla on sama nimi.",
+      edLinkDetailHelp: "Vapaasti valittava nimi. Kortti näyttää arvopaperin, jota napsautetaan samannimisessä kortissa, jos se kuuluu kortin omiin.",
       edTapPath: "Polku",
       edTapPathHelp: "Minne napsautus vie: kojelautaan tai näkymään, esim. /lovelace/home.",
       tapPopup: "Tiedot-ikkuna",
@@ -3816,6 +3851,7 @@
       presetBlueGrey: "Siniharmaa",
       tkPrev: "Edellinen",
       tkNext: "Seuraava",
+      tkChoose: "Valitse arvopaperi",
       tkPickEvery: "Kaikki",
       tkPickNone: "Ei mitään",
       tkPickApply: "Käytä",
@@ -4449,8 +4485,13 @@
       sortName: "Par nom",
       sortChange: "Par variation",
       edTap: "Au clic",
-      edTapHelp: "Ce que fait un clic sur un instrument : il ouvre son pop-up de détails ou sa page TradingView, ou mène à une autre vue. Sans symbole TradingView, c'est le pop-up.",
+      edTapHelp: "Ce que fait un clic sur un instrument : il ouvre son pop-up de détails ou sa page TradingView, l'affiche dans une carte Détails, ou mène à une autre vue. Sans symbole TradingView, c'est le pop-up.",
       tapNavigate: "Naviguer",
+      tapDetail: "Afficher dans la carte Détails",
+      edLink: "Liaison",
+      edLinkPlaceholder: "p. ex. watchlist",
+      edLinkHelp: "Un nom de votre choix. Un clic affiche l'instrument dans chaque carte Détails de la vue qui porte le même nom.",
+      edLinkDetailHelp: "Un nom de votre choix. La carte affiche l'instrument sur lequel on clique dans une carte du même nom, s'il fait partie des siens.",
       edTapPath: "Chemin",
       edTapPathHelp: "Où mène un clic : un tableau de bord ou une vue, p. ex. /lovelace/home.",
       tapPopup: "Pop-up de détails",
@@ -4552,6 +4593,7 @@
       presetBlueGrey: "Gris bleu",
       tkPrev: "Précédent",
       tkNext: "Suivant",
+      tkChoose: "Choisir l'instrument",
       tkPickEvery: "Tous",
       tkPickNone: "Aucun",
       tkPickApply: "Appliquer",
@@ -5185,8 +5227,13 @@
       sortName: "Per nome",
       sortChange: "Per variazione",
       edTap: "Al clic",
-      edTapHelp: "Cosa fa un clic su un titolo: apre il pop-up dei dettagli o la sua pagina TradingView, oppure porta a un'altra vista. Senza simbolo TradingView è il pop-up.",
+      edTapHelp: "Cosa fa un clic su un titolo: apre il pop-up dei dettagli o la sua pagina TradingView, lo mostra in una scheda Dettagli, oppure porta a un'altra vista. Senza simbolo TradingView è il pop-up.",
       tapNavigate: "Vai a",
+      tapDetail: "Mostra nella scheda Dettagli",
+      edLink: "Collegamento",
+      edLinkPlaceholder: "es. watchlist",
+      edLinkHelp: "Un nome a scelta. Un clic mostra il titolo in ogni scheda Dettagli della vista che ha lo stesso nome.",
+      edLinkDetailHelp: "Un nome a scelta. La scheda mostra il titolo su cui si fa clic in una scheda con lo stesso nome, se è uno dei suoi.",
       edTapPath: "Percorso",
       edTapPathHelp: "Dove porta un clic: una plancia o una vista, es. /lovelace/home.",
       tapPopup: "Pop-up dettagli",
@@ -5288,6 +5335,7 @@
       presetBlueGrey: "Grigio blu",
       tkPrev: "Precedente",
       tkNext: "Successivo",
+      tkChoose: "Scegli titolo",
       tkPickEvery: "Tutti",
       tkPickNone: "Nessuno",
       tkPickApply: "Applica",
@@ -5921,8 +5969,13 @@
       sortName: "名前順",
       sortChange: "騰落率順",
       edTap: "クリック時",
-      edTapHelp: "銘柄をクリックしたときの動作: 詳細ポップアップか TradingView のページを開くか、別のビューへ移動します。TradingView シンボルがない場合はポップアップです。",
+      edTapHelp: "銘柄をクリックしたときの動作: 詳細ポップアップか TradingView のページを開くか、詳細カードに表示するか、別のビューへ移動します。TradingView シンボルがない場合はポップアップです。",
       tapNavigate: "ナビゲート",
+      tapDetail: "詳細カードに表示",
+      edLink: "リンク",
+      edLinkPlaceholder: "例: watchlist",
+      edLinkHelp: "自由に付ける名前です。クリックすると、ビュー内で同じ名前を持つすべての詳細カードにその銘柄が表示されます。",
+      edLinkDetailHelp: "自由に付ける名前です。同じ名前のカードでクリックされた銘柄を表示します。このカードの銘柄に含まれている場合に限ります。",
       edTapPath: "パス",
       edTapPathHelp: "クリックで移動する先: ダッシュボードまたはビューです。例: /lovelace/home。",
       tapPopup: "詳細ポップアップ",
@@ -6024,6 +6077,7 @@
       presetBlueGrey: "ブルーグレー",
       tkPrev: "前へ",
       tkNext: "次へ",
+      tkChoose: "銘柄を選択",
       tkPickEvery: "すべて",
       tkPickNone: "なし",
       tkPickApply: "適用",
@@ -6657,8 +6711,13 @@
       sortName: "Pagal pavadinimą",
       sortChange: "Pagal pokytį",
       edTap: "Spustelėjus",
-      edTapHelp: "Ką daro spustelėjimas ant priemonės: atveria jos išsamios informacijos langą arba jos TradingView puslapį, arba veda į kitą rodinį. Be TradingView simbolio atsiveria langas.",
+      edTapHelp: "Ką daro spustelėjimas ant priemonės: atveria jos išsamios informacijos langą arba jos TradingView puslapį, parodo ją išsamios informacijos kortelėje arba veda į kitą rodinį. Be TradingView simbolio atsiveria langas.",
       tapNavigate: "Naršyti",
+      tapDetail: "Rodyti išsamios informacijos kortelėje",
+      edLink: "Susiejimas",
+      edLinkPlaceholder: "pvz., watchlist",
+      edLinkHelp: "Laisvai pasirenkamas pavadinimas. Spustelėjus priemonė parodoma kiekvienoje rodinio išsamios informacijos kortelėje, turinčioje tą patį pavadinimą.",
+      edLinkDetailHelp: "Laisvai pasirenkamas pavadinimas. Kortelė rodo priemonę, kuri spustelėjama kortelėje tuo pačiu pavadinimu, jei ji yra tarp jos pačios priemonių.",
       edTapPath: "Kelias",
       edTapPathHelp: "Kur veda spustelėjimas: į prietaisų skydelį arba rodinį, pvz., /lovelace/home.",
       tapPopup: "Išsamios informacijos langas",
@@ -6760,6 +6819,7 @@
       presetBlueGrey: "Melsvai pilka",
       tkPrev: "Ankstesnė",
       tkNext: "Kita",
+      tkChoose: "Pasirinkti priemonę",
       tkPickEvery: "Visos",
       tkPickNone: "Nė vienos",
       tkPickApply: "Taikyti",
@@ -7393,8 +7453,13 @@
       sortName: "Etter navn",
       sortChange: "Etter endring",
       edTap: "Ved klikk",
-      edTapHelp: "Hva et klikk på et instrument gjør: åpner detaljpopupen eller siden i TradingView, eller fører til en annen visning. Uten TradingView-symbol er det popupen.",
+      edTapHelp: "Hva et klikk på et instrument gjør: åpner detaljpopupen eller siden i TradingView, viser det i et Detaljer-kort, eller fører til en annen visning. Uten TradingView-symbol er det popupen.",
       tapNavigate: "Navigere",
+      tapDetail: "Vis i Detaljer-kort",
+      edLink: "Kobling",
+      edLinkPlaceholder: "f.eks. watchlist",
+      edLinkHelp: "Et navn du velger selv. Et klikk viser instrumentet i alle Detaljer-kort i visningen som har samme navn.",
+      edLinkDetailHelp: "Et navn du velger selv. Kortet viser instrumentet som klikkes på i et kort med samme navn, hvis det er et av kortets egne.",
       edTapPath: "Navigasjonsbane",
       edTapPathHelp: "Hvor et klikk fører: et dashbord eller en visning, f.eks. /lovelace/home.",
       tapPopup: "Detaljpopup",
@@ -7496,6 +7561,7 @@
       presetBlueGrey: "Blågrå",
       tkPrev: "Forrige",
       tkNext: "Neste",
+      tkChoose: "Velg instrument",
       tkPickEvery: "Alle",
       tkPickNone: "Ingen",
       tkPickApply: "Bruk",
@@ -8129,8 +8195,13 @@
       sortName: "Op naam",
       sortChange: "Op verandering",
       edTap: "Bij klikken",
-      edTapHelp: "Wat een klik op een instrument doet: de pop-up met details of de TradingView-pagina openen, of naar een andere weergave navigeren. Zonder TradingView-symbool is het de pop-up.",
+      edTapHelp: "Wat een klik op een instrument doet: de pop-up met details of de TradingView-pagina openen, het in een Details-kaart tonen, of naar een andere weergave navigeren. Zonder TradingView-symbool is het de pop-up.",
       tapNavigate: "Navigeer",
+      tapDetail: "Tonen in Details-kaart",
+      edLink: "Koppeling",
+      edLinkPlaceholder: "bijv. watchlist",
+      edLinkHelp: "Een naam naar keuze. Een klik toont het instrument in elke Details-kaart van de weergave die dezelfde naam heeft.",
+      edLinkDetailHelp: "Een naam naar keuze. De kaart toont het instrument waarop wordt geklikt in een kaart met dezelfde naam, als het een van haar eigen instrumenten is.",
       edTapPath: "Pad",
       edTapPathHelp: "Waar een klik naartoe leidt: een dashboard of een weergave, bijv. /lovelace/home.",
       tapPopup: "Details-pop-up",
@@ -8232,6 +8303,7 @@
       presetBlueGrey: "Blauwgrijs",
       tkPrev: "Vorige",
       tkNext: "Volgende",
+      tkChoose: "Instrument kiezen",
       tkPickEvery: "Alle",
       tkPickNone: "Geen",
       tkPickApply: "Toepassen",
@@ -8865,8 +8937,13 @@
       sortName: "Według nazwy",
       sortChange: "Według zmiany",
       edTap: "Po kliknięciu",
-      edTapHelp: "Co robi kliknięcie instrumentu: otwiera okno szczegółów lub jego stronę w TradingView albo prowadzi do innego widoku. Bez symbolu TradingView otwiera się okno.",
+      edTapHelp: "Co robi kliknięcie instrumentu: otwiera okno szczegółów lub jego stronę w TradingView, pokazuje go w karcie Szczegóły albo prowadzi do innego widoku. Bez symbolu TradingView otwiera się okno.",
       tapNavigate: "Przejdź",
+      tapDetail: "Pokaż w karcie Szczegóły",
+      edLink: "Powiązanie",
+      edLinkPlaceholder: "np. watchlist",
+      edLinkHelp: "Dowolna nazwa. Kliknięcie pokazuje instrument w każdej karcie Szczegóły w widoku, która ma tę samą nazwę.",
+      edLinkDetailHelp: "Dowolna nazwa. Karta pokazuje instrument kliknięty w karcie o tej samej nazwie, jeśli należy do jej własnych.",
       edTapPath: "Ścieżka",
       edTapPathHelp: "Dokąd prowadzi kliknięcie: panel lub widok, np. /lovelace/home.",
       tapPopup: "Okno szczegółów",
@@ -8968,6 +9045,7 @@
       presetBlueGrey: "Niebieskoszary",
       tkPrev: "Poprzedni",
       tkNext: "Następny",
+      tkChoose: "Wybierz instrument",
       tkPickEvery: "Wszystkie",
       tkPickNone: "Żadne",
       tkPickApply: "Zastosuj",
@@ -9601,8 +9679,13 @@
       sortName: "Por nome",
       sortChange: "Por variação",
       edTap: "Ao clicar",
-      edTapHelp: "O que um clique num ativo faz: abre o pop-up de detalhes ou a página dele no TradingView, ou leva a outra vista. Sem símbolo do TradingView, é o pop-up.",
+      edTapHelp: "O que um clique num ativo faz: abre o pop-up de detalhes ou a página dele no TradingView, mostra-o num cartão Detalhes, ou leva a outra vista. Sem símbolo do TradingView, é o pop-up.",
       tapNavigate: "Navegar",
+      tapDetail: "Mostrar no cartão Detalhes",
+      edLink: "Vínculo",
+      edLinkPlaceholder: "ex.: watchlist",
+      edLinkHelp: "Um nome à sua escolha. Um clique mostra o ativo em todos os cartões Detalhes da vista que têm o mesmo nome.",
+      edLinkDetailHelp: "Um nome à sua escolha. O cartão mostra o ativo clicado num cartão com o mesmo nome, se for um dos seus.",
       edTapPath: "Caminho",
       edTapPathHelp: "Aonde um clique leva: um dashboard ou uma vista, ex.: /lovelace/home.",
       tapPopup: "Pop-up de detalhes",
@@ -9704,6 +9787,7 @@
       presetBlueGrey: "Cinza-azulado",
       tkPrev: "Anterior",
       tkNext: "Próximo",
+      tkChoose: "Escolher ativo",
       tkPickEvery: "Todos",
       tkPickNone: "Nenhum",
       tkPickApply: "Aplicar",
@@ -10337,8 +10421,13 @@
       sortName: "По названию",
       sortChange: "По изменению",
       edTap: "При нажатии",
-      edTapHelp: "Что делает нажатие на инструмент: открывает всплывающее окно с подробностями или его страницу в TradingView либо ведёт на другую вкладку. Без символа TradingView открывается окно.",
+      edTapHelp: "Что делает нажатие на инструмент: открывает всплывающее окно с подробностями или его страницу в TradingView, показывает его в карточке «Подробности» либо ведёт на другую вкладку. Без символа TradingView открывается окно.",
       tapNavigate: "Перейти на страницу",
+      tapDetail: "Показать в карточке «Подробности»",
+      edLink: "Связь",
+      edLinkPlaceholder: "напр. watchlist",
+      edLinkHelp: "Произвольное имя. Нажатие показывает инструмент в каждой карточке «Подробности» на вкладке, у которой то же имя.",
+      edLinkDetailHelp: "Произвольное имя. Карточка показывает инструмент, на который нажали в карточке с тем же именем, если он есть среди её собственных.",
       edTapPath: "Путь",
       edTapPathHelp: "Куда ведёт нажатие: панель или вкладка, напр. /lovelace/home.",
       tapPopup: "Окно подробностей",
@@ -10440,6 +10529,7 @@
       presetBlueGrey: "Сине-серый",
       tkPrev: "Назад",
       tkNext: "Вперёд",
+      tkChoose: "Выбрать инструмент",
       tkPickEvery: "Все",
       tkPickNone: "Ничего",
       tkPickApply: "Применить",
@@ -11073,8 +11163,13 @@
       sortName: "Podľa názvu",
       sortChange: "Podľa zmeny",
       edTap: "Po kliknutí",
-      edTapHelp: "Čo urobí kliknutie na inštrument: otvorí okno s detailmi alebo jeho stránku na TradingView, alebo vedie na iné zobrazenie. Bez symbolu TradingView je to okno s detailmi.",
+      edTapHelp: "Čo urobí kliknutie na inštrument: otvorí okno s detailmi alebo jeho stránku na TradingView, zobrazí ho v karte Detaily, alebo vedie na iné zobrazenie. Bez symbolu TradingView je to okno s detailmi.",
       tapNavigate: "Navigovať",
+      tapDetail: "Zobraziť v karte Detaily",
+      edLink: "Prepojenie",
+      edLinkPlaceholder: "napr. watchlist",
+      edLinkHelp: "Ľubovoľný názov. Kliknutie zobrazí inštrument v každej karte Detaily v zobrazení, ktorá má rovnaký názov.",
+      edLinkDetailHelp: "Ľubovoľný názov. Karta zobrazí inštrument, na ktorý sa klikne v karte s rovnakým názvom, ak patrí medzi jej vlastné.",
       edTapPath: "Cesta",
       edTapPathHelp: "Kam kliknutie vedie: na panel alebo zobrazenie, napr. /lovelace/home.",
       tapPopup: "Okno s detailmi",
@@ -11176,6 +11271,7 @@
       presetBlueGrey: "Modrosivá",
       tkPrev: "Predchádzajúci",
       tkNext: "Ďalší",
+      tkChoose: "Vybrať inštrument",
       tkPickEvery: "Všetky",
       tkPickNone: "Žiadne",
       tkPickApply: "Použiť",
@@ -11809,8 +11905,13 @@
       sortName: "Efter namn",
       sortChange: "Efter förändring",
       edTap: "Vid klick",
-      edTapHelp: "Vad ett klick på ett instrument gör: öppnar dess detaljpopup eller dess sida på TradingView, eller leder till en annan vy. Utan TradingView-symbol är det popupen.",
+      edTapHelp: "Vad ett klick på ett instrument gör: öppnar dess detaljpopup eller dess sida på TradingView, visar det i ett Detaljer-kort, eller leder till en annan vy. Utan TradingView-symbol är det popupen.",
       tapNavigate: "Navigera",
+      tapDetail: "Visa i Detaljer-kort",
+      edLink: "Koppling",
+      edLinkPlaceholder: "t.ex. watchlist",
+      edLinkHelp: "Ett valfritt namn. Ett klick visar instrumentet i alla Detaljer-kort i vyn som har samma namn.",
+      edLinkDetailHelp: "Ett valfritt namn. Kortet visar instrumentet som klickas på i ett kort med samma namn, om det är ett av kortets egna.",
       edTapPath: "Sökväg",
       edTapPathHelp: "Vart ett klick leder: en kontrollpanel eller en vy, t.ex. /lovelace/home.",
       tapPopup: "Detaljpopup",
@@ -11912,6 +12013,7 @@
       presetBlueGrey: "Blågrå",
       tkPrev: "Föregående",
       tkNext: "Nästa",
+      tkChoose: "Välj instrument",
       tkPickEvery: "Alla",
       tkPickNone: "Inga",
       tkPickApply: "Tillämpa",
@@ -12545,8 +12647,13 @@
       sortName: "Ada göre",
       sortChange: "Değişime göre",
       edTap: "Tıklayınca",
-      edTapHelp: "Bir enstrümana tıklamanın yaptığı şey: ayrıntılar penceresini veya TradingView sayfasını açar ya da başka bir görünüme götürür. TradingView sembolü yoksa pencere açılır.",
+      edTapHelp: "Bir enstrümana tıklamanın yaptığı şey: ayrıntılar penceresini veya TradingView sayfasını açar, onu bir Ayrıntılar kartında gösterir ya da başka bir görünüme götürür. TradingView sembolü yoksa pencere açılır.",
       tapNavigate: "Gezinme",
+      tapDetail: "Ayrıntılar kartında göster",
+      edLink: "Bağlantı",
+      edLinkPlaceholder: "örn. watchlist",
+      edLinkHelp: "Seçtiğiniz bir ad. Tıklama, enstrümanı görünümde aynı adı taşıyan her Ayrıntılar kartında gösterir.",
+      edLinkDetailHelp: "Seçtiğiniz bir ad. Kart, aynı adı taşıyan bir kartta tıklanan enstrümanı, kendi enstrümanları arasındaysa gösterir.",
       edTapPath: "Yol",
       edTapPathHelp: "Tıklamanın götürdüğü yer: bir gösterge paneli veya görünüm, örn. /lovelace/home.",
       tapPopup: "Ayrıntılar penceresi",
@@ -12648,6 +12755,7 @@
       presetBlueGrey: "Mavi gri",
       tkPrev: "Önceki",
       tkNext: "Sonraki",
+      tkChoose: "Enstrüman seç",
       tkPickEvery: "Tümü",
       tkPickNone: "Hiçbiri",
       tkPickApply: "Uygula",
@@ -13281,8 +13389,13 @@
       sortName: "按名称",
       sortChange: "按涨跌幅",
       edTap: "点击时",
-      edTapHelp: "点击标的时的操作：打开其详情弹窗或 TradingView 页面，或前往其他视图。没有 TradingView 代码时打开弹窗。",
+      edTapHelp: "点击标的时的操作：打开其详情弹窗或 TradingView 页面，在详情卡片中显示，或前往其他视图。没有 TradingView 代码时打开弹窗。",
       tapNavigate: "前往",
+      tapDetail: "在详情卡片中显示",
+      edLink: "关联",
+      edLinkPlaceholder: "例如 watchlist",
+      edLinkHelp: "自定义的名称。点击后，视图中所有使用相同名称的详情卡片都会显示该标的。",
+      edLinkDetailHelp: "自定义的名称。卡片会显示在同名卡片中点击的标的，前提是该标的属于本卡片。",
       edTapPath: "路径",
       edTapPathHelp: "点击后前往的位置：仪表盘或视图，例如 /lovelace/home。",
       tapPopup: "详情弹窗",
@@ -13384,6 +13497,7 @@
       presetBlueGrey: "蓝灰色",
       tkPrev: "上一个",
       tkNext: "下一个",
+      tkChoose: "选择标的",
       tkPickEvery: "全部",
       tkPickNone: "无",
       tkPickApply: "应用",
@@ -14167,10 +14281,14 @@
     // Empty: as the format has it by itself - see sortOf.
     sort: "",
     // What a click on an instrument opens: "popup", its details over the
-    // dashboard, or "tradingview", its page at TradingView in a new tab.
+    // dashboard, "tradingview", its page at TradingView in a new tab, or
+    // "detail", the Details cards that carry this card's link.
     tap_action: "popup",
     // Where a click leads with "navigate": a path inside Home Assistant.
     navigation_path: "",
+    // The name that ties cards together: with "detail" as the click, the
+    // instrument clicked is shown by every Details card of the same name.
+    link: "",
     // Nothing that says how much is held: see _positionHtml.
     hide_amounts: false,
     // What an entry is made of.
@@ -14958,6 +15076,19 @@
   // Everything in here is asked for through the newest hass object any card
   // was handed. One captured earlier is a snapshot: its states stand still.
   const LISTENERS = new Set();
+
+  // Cards tied together by a name - the config's "link": the instrument
+  // last chosen under each name, for as long as the page stands. A click
+  // in one card is told to every card on the page that carries the name;
+  // a Details card shows it, the others mark it.
+  const LINKED = new Map();
+  const linkOf = (config) => String((config && config.link) || "").trim();
+  function chooseLinked(link, id) {
+    LINKED.set(link, id);
+    for (const listener of [...LISTENERS]) {
+      if (listener._linkChosen && linkOf(listener._config) === link) listener._linkChosen(id);
+    }
+  }
   let liveHass = null;
 
   const INSTRUMENTS = {
@@ -18024,6 +18155,7 @@
       if (detail) this._detail = null;
       if (shown) this._drawPage(page, shown, items, str, false);
       this._tkRenderPopup(str, this._popItems(items));
+      this._linkMark();
     }
 
     // The buttons over the instrument under the pointer, in the three
@@ -18095,9 +18227,11 @@
     }
 
     // The instrument the Details format shows: the one the reader stepped
-    // to, else the one set in the editor, else the first of the list.
+    // to, else the one last chosen under the card's link, else the one set
+    // in the editor, else the first of the list.
     _pageItem(items) {
-      const wanted = [this._pageId, this._config.detail_instrument];
+      const link = linkOf(this._config);
+      const wanted = [this._pageId, link ? LINKED.get(link) : null, this._config.detail_instrument];
       for (const id of wanted) {
         const item = id ? items.find((entry) => entry.id === id) : null;
         if (item) return item;
@@ -18427,6 +18561,8 @@
         if (ev.target === dialog) this._tkClose();
       });
       dialog.addEventListener("keydown", (ev) => {
+        // In the list of instruments the arrows are the list's own.
+        if (ev.target && ev.target.classList && ev.target.classList.contains("tk-choose")) return;
         if (ev.key === "ArrowLeft") this._tkPopStep(-1);
         else if (ev.key === "ArrowRight") this._tkPopStep(1);
       });
@@ -18837,6 +18973,14 @@
         this._popGroup = id;
         id = first.id;
       }
+      // Set to show it in a Details card: told to the cards that carry
+      // this card's link. Without a name there is none to tell - the
+      // details as ever.
+      const link = linkOf(this._config);
+      if (!inside && this._config.tap_action === "detail" && link) {
+        chooseLinked(link, id);
+        return;
+      }
       // Set to lead elsewhere: another view of Home Assistant, without the
       // page being loaded anew. Without a path it is the details as ever.
       const path = String(this._config.navigation_path || "").trim();
@@ -18891,10 +19035,56 @@
         this._tkBodyTop = true;
       } else if (this._config.layout === "detail") {
         this._pageId = next(items.indexOf(this._pageItem(items)));
+        if (this._linkTell()) return;
       } else {
         return;
       }
       this._render();
+    }
+
+    // Straight to one instrument of those the arrows leaf through: the one
+    // chosen from the list between them.
+    _tkPopGo(id) {
+      if (!this._popItems().some((item) => item.id === id)) return;
+      if (this._detail) {
+        if (this._detail === id) return;
+        this._detail = id;
+        this._tkBodyTop = true;
+      } else if (this._config.layout === "detail") {
+        this._pageId = id;
+        if (this._linkTell()) return;
+      } else {
+        return;
+      }
+      this._render();
+    }
+
+    // A Details card with a link went to another instrument by itself:
+    // the cards of the same name hear of it, and this one with them.
+    _linkTell() {
+      const link = linkOf(this._config);
+      if (!link || !this.isConnected) return false;
+      chooseLinked(link, this._pageId);
+      return true;
+    }
+
+    // An instrument was chosen under this card's link: the Details format
+    // goes to it, every other format marks it.
+    _linkChosen(id) {
+      if (!this._config || !this._hass) return;
+      if (this._config.layout === "detail") this._pageId = id;
+      this._render();
+    }
+
+    // The mark on the entry last chosen for the Details cards - only where
+    // a click is set to choose.
+    _linkMark() {
+      const config = this._config;
+      const link = linkOf(config);
+      const id = link && config.tap_action === "detail" && config.layout !== "detail" ? LINKED.get(link) : null;
+      for (const el of this.shadowRoot.querySelectorAll('[data-action="tk-open"][data-id]')) {
+        el.classList.toggle("linked", !!id && el.dataset.id === id);
+      }
     }
 
     // The instrument whose details are on show, in the pop-up or on the card.
@@ -19000,14 +19190,32 @@
       const removes = config.show_remove_button !== false && this._isAdmin(hass);
       const tvPage = config.show_detail_tradingview !== false ? tradingViewUrl(hass, item.tradingview) : null;
       const dark = !!(hass.themes && hass.themes.darkMode);
-      draw("nav", JSON.stringify([common, at, items.length, edits, popup, adds, removes, tvPage, dark]), () => {
+      // The count between the arrows is a list as well: every instrument by
+      // name, the one on show chosen - the way to any of them in one step.
+      // The list is the browser's own, lying unseen over the count.
+      const names = items.length > 1 ? items.map((entry) => [entry.id, entry.name, entry.symbol]) : null;
+      draw("nav", JSON.stringify([common, at, names, edits, popup, adds, removes, tvPage, dark]), () => {
         const nav = wrap.querySelector(".tk-nav");
+        // The list just used with the keyboard keeps the keyboard.
+        const chose = this.shadowRoot.activeElement;
+        const choosing = !!chose && chose.classList.contains("tk-choose") && nav.contains(chose);
         const button = (action, icon, label) =>
           `<button type="button" data-action="${action}" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}"><ha-icon icon="${icon}"></ha-icon></button>`;
         nav.innerHTML =
           (items.length > 1
             ? button("tk-prev", "mdi:chevron-left", str.tkPrev) +
-              `<span class="tk-count">${at + 1} / ${items.length}</span>` +
+              `<label class="tk-count"><span>${at + 1} / ${items.length}</span><ha-icon icon="mdi:menu-down"></ha-icon>` +
+              `<select class="tk-choose" title="${escapeHtml(str.tkChoose)}" aria-label="${escapeHtml(str.tkChoose)}">` +
+              items
+                .map((entry) => {
+                  // By name; the symbol only where two share a name.
+                  const name = entry.name || entry.symbol || entry.id;
+                  const twice = items.some((other) => other !== entry && (other.name || other.symbol || other.id) === name);
+                  const text = twice && entry.symbol && entry.symbol !== name ? `${name} (${entry.symbol})` : name;
+                  return `<option value="${escapeHtml(entry.id)}"${entry.id === item.id ? " selected" : ""}>${escapeHtml(text)}</option>`;
+                })
+                .join("") +
+              `</select></label>` +
               button("tk-next", "mdi:chevron-right", str.tkNext)
             : "") +
           `<span class="tk-gap"></span>` +
@@ -19021,6 +19229,11 @@
             : "") +
           (popup ? button("tk-close", "mdi:close", str.close) : "");
         nav.hidden = !popup && items.length < 2 && !edits && !adds && !removes && !tvPage;
+        const choose = nav.querySelector(".tk-choose");
+        if (choose) {
+          choose.addEventListener("change", () => this._tkPopGo(choose.value));
+          if (choosing) choose.focus();
+        }
       });
 
       // The change under the price is the period's: the head follows the
@@ -22258,6 +22471,10 @@
         const single = this._fieldRow(str.edDetailInstrument, str.edDetailInstrumentHelp, this._select("detail_instrument", []));
         single.dataset.tkDetail = "";
         body.appendChild(single);
+        // The name under which other cards choose this one's instrument.
+        const linked = this._fieldRow(str.edLink, str.edLinkDetailHelp, this._textInput("link", str.edLinkPlaceholder));
+        linked.dataset.tkDetail = "";
+        body.appendChild(linked);
         // Not in the Portfolio format, which lists the largest share first.
         // Not a plain field: what it shows while nothing is chosen depends
         // on the format, and choosing just that writes nothing.
@@ -22290,11 +22507,17 @@
           this._select("tap_action", [
             { value: "popup", label: str.tapPopup },
             { value: "tradingview", label: str.tapTradingView },
+            { value: "detail", label: str.tapDetail },
             { value: "navigate", label: str.tapNavigate },
           ]));
-        // In a table too: its rows are clicked like a ticker's entries.
+        // In a table, a portfolio and the price alerts too: their rows are
+        // clicked like a ticker's entries.
         tap.dataset.tkTap = "";
         body.appendChild(tap);
+        // With "Show in Details card": the name those cards carry.
+        const tapLink = this._fieldRow(str.edLink, str.edLinkHelp, this._textInput("link", str.edLinkPlaceholder), true);
+        tapLink.dataset.tkTapLink = "";
+        body.appendChild(tapLink);
         // Where "Navigate" leads: Home Assistant's own list of dashboards
         // and views, or a path typed in.
         const path = this._fieldRow(str.edTapPath, str.edTapPathHelp, this._picker("navigation_path", { navigation: {} }), true);
@@ -23687,9 +23910,12 @@
         }
       });
       each("[data-tk-rows]", (block) => (block.hidden = flat));
-      const noTap = flat && layout !== "table";
+      // Every format with entries to click has the row; the Details format
+      // has none.
+      const noTap = detail;
       each("[data-tk-tap]", (row) => (row.hidden = noTap));
       each("[data-tk-tap-path]", (row) => (row.hidden = noTap || config.tap_action !== "navigate"));
+      each("[data-tk-tap-link]", (row) => (row.hidden = noTap || config.tap_action !== "detail"));
       // The note that a tab has nothing to set: under Animation in both
       // formats without motion, under the entries' looks in the Details
       // format only - the Portfolio format has looks of its own there.
@@ -24951,6 +25177,13 @@
     .tb th.c, .tb td.c { text-align: center; }
     .tb tbody tr { cursor: pointer; }
     .tb tbody tr:hover { background-color: rgba(127, 127, 127, 0.08); }
+    /* The entry on show in the Details cards this card is linked to. */
+    /* Only the entries that are rows or tiles of their own: a ring's arc
+       and a bar's segment keep the colour that says whose they are. */
+    tr.linked, .tk-item.linked, .tk-mini.linked, .al-row.linked, .aa-row.linked {
+      background-color: color-mix(in srgb, var(--primary-color) 16%, transparent) !important; }
+    .tk-item.linked, .tk-mini.linked { border-radius: 8px; }
+    .al-tile.linked { outline: 2px solid var(--primary-color); outline-offset: -2px; z-index: 1; }
     .tb tbody tr:last-child td { border-bottom: 0; }
     .tb tfoot td { border-bottom: 0; border-top: var(--dw) solid transparent; }
     .tb b { font-weight: 500; }
@@ -25094,7 +25327,13 @@
     dialog.tk-pop::backdrop { background: rgba(0, 0, 0, 0.55); }
     .tk-wrap { display: flex; flex-direction: column; max-height: calc(100vh - 32px); }
     .tk-nav { flex: none; display: flex; align-items: center; gap: 4px; padding: 10px 12px 2px; }
-    .tk-nav .tk-count { color: var(--secondary-text-color); margin: 0 4px; }
+    .tk-nav .tk-count { position: relative; display: inline-flex; align-items: center; height: 36px; padding: 0 2px 0 8px;
+                        border-radius: 18px; color: var(--secondary-text-color); cursor: pointer; white-space: nowrap;
+                        --mdc-icon-size: 20px; }
+    .tk-nav .tk-count:hover, .tk-nav .tk-count:focus-within { background: rgba(127, 127, 127, 0.15); }
+    .tk-nav .tk-choose { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0;
+                         opacity: 0; cursor: pointer; font: inherit; color: var(--primary-text-color);
+                         background: var(--card-background-color, #1c1c1c); }
     .tk-nav .tk-gap { flex: 1 1 auto; }
     .tk-nav button { all: unset; cursor: pointer; width: 36px; height: 36px; display: inline-flex; align-items: center;
                      justify-content: center; border-radius: 50%; color: var(--primary-text-color); --mdc-icon-size: 24px; }

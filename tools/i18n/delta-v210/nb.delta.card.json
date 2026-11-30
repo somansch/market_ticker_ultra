@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "Hva et klikk på et instrument gjør: åpner detaljpopupen eller siden i TradingView, viser det i et Detaljer-kort, eller fører til en annen visning. Uten TradingView-symbol er det popupen.",
+  "tapDetail": "Vis i Detaljer-kort",
+  "edLink": "Kobling",
+  "edLinkPlaceholder": "f.eks. watchlist",
+  "edLinkHelp": "Et navn du velger selv. Et klikk viser instrumentet i alle Detaljer-kort i visningen som har samme navn.",
+  "edLinkDetailHelp": "Et navn du velger selv. Kortet viser instrumentet som klikkes på i et kort med samme navn, hvis det er et av kortets egne.",
+  "tkChoose": "Velg instrument"
+}

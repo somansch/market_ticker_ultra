@@ -1,0 +1,9 @@
+{
+  "edTapHelp": "What a click on an instrument does: opens its details pop-up or its TradingView page, shows it in a Details card, or leads to another view. Without a TradingView symbol it is the pop-up.",
+  "tapDetail": "Show in Details card",
+  "edLink": "Link",
+  "edLinkPlaceholder": "e.g. watchlist",
+  "edLinkHelp": "A name of your choice. A click shows the instrument in every Details card of the view that carries the same name.",
+  "edLinkDetailHelp": "A name of your choice. The card shows the instrument clicked in a card with the same name, if it is one of its own.",
+  "tkChoose": "Choose instrument"
+}
