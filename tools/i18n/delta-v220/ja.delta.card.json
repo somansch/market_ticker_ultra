@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "ポップアップの背景",
+  "edElPopBgHelp": "詳細ポップアップに、テーマの代わりに独自の色と不透明度を使います。",
+  "edPopBgEnableHelp": "下の色と不透明度を使用します。",
+  "edPopBgColorHelp": "ポップアップの背景色です。空欄の場合はテーマの色です。",
+  "edPopBgOpacityHelp": "ポップアップの背景の不透明度(%)です。0 は完全に透明です。",
+  "edFormatHelp": "カードでの銘柄の表示方法: 流れるティッカー、コンパクト行、タイルのカルーセル、1銘柄の詳細、ポートフォリオ、価格アラート、テーブル、または値動きの比較です。",
+  "formatCompare": "比較",
+  "perfLineToggle": "この線を表示または非表示",
+  "edPerfLines": "線",
+  "edPerfLinesHelp": "チャートに描く内容: ポートフォリオ全体、または各ポジションをそれぞれの色で描きます。",
+  "perfLinesPortfolio": "ポートフォリオ全体",
+  "perfLinesPositions": "個別のポジション"
+}

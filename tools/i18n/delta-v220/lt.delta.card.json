@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Iššokančio lango fonas",
+  "edElPopBgHelp": "Sava spalva ir nepermatomumas išsamios informacijos langui vietoj temos.",
+  "edPopBgEnableHelp": "Naudoja žemiau nurodytą spalvą ir nepermatomumą.",
+  "edPopBgColorHelp": "Iššokančio lango fono spalva. Tuščia palieka temos spalvą.",
+  "edPopBgOpacityHelp": "Kiek nepermatomas iššokančio lango fonas, procentais. 0 – visiškai permatomas.",
+  "edFormatHelp": "Kaip kortelė rodo priemones: bėganti eilutė, kompaktiška eilutė, plytelių karuselė, vienos priemonės išsami informacija, portfelis, kainos įspėjimai, lentelė arba jų pokyčių palyginimas.",
+  "formatCompare": "Palyginimas",
+  "perfLineToggle": "Rodyti arba slėpti šią liniją",
+  "edPerfLines": "Linijos",
+  "edPerfLinesHelp": "Ką braižo diagrama: visą portfelį arba kiekvieną jo poziciją sava spalva.",
+  "perfLinesPortfolio": "Visas portfelis",
+  "perfLinesPositions": "Atskiros pozicijos"
+}

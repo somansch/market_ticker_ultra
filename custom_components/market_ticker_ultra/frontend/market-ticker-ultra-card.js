@@ -78,6 +78,11 @@
       fxStagger: "Staggered fade-in",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Duration",
+      edElPopBg: "Pop-up background",
+      edElPopBgHelp: "A colour and an opacity of your own for the details pop-up, in the place of the theme's.",
+      edPopBgEnableHelp: "Uses the colour and the opacity below.",
+      edPopBgColorHelp: "Background colour of the pop-up. Empty keeps the theme's.",
+      edPopBgOpacityHelp: "How solid the pop-up's background is, in percent. 0 is fully transparent.",
       edElTileBg: "Tile background",
       edElTileBgHelp: "A colour and an image of your own behind each tile of the carousel.",
       edTileBgEnableHelp: "Draws the colour and the image below.",
@@ -267,10 +272,12 @@
       amountHidden: "•••",
       edTitleHelp: "A line of its own at the top of the card. Empty shows none.",
       edTitlePlaceholder: "e.g. Wall Street",
-      edFormatHelp: "How the card shows the instruments: a running ticker, a compact row, a carousel of tiles, one instrument's details, a portfolio, or the price alerts.",
+      edFormatHelp: "How the card shows the instruments: a running ticker, a compact row, a carousel of tiles, one instrument's details, a portfolio, the price alerts, a table, or a comparison of their changes.",
       formatDetail: "Details",
       formatAlloc: "Portfolio",
       formatAlerts: "Price alerts",
+      formatCompare: "Comparison",
+      perfLineToggle: "Show or hide this line",
       formatTable: "Table",
       tbCol_name: "Name",
       tbCol_name_only: "Name",
@@ -487,6 +494,10 @@
       edShowAllocValueHelp: "Each position's value in the base currency.",
       edShowPerfIndex: "Index",
       edShowPerfIndexHelp: "The index set for the portfolio, as a second line.",
+      edPerfLines: "Lines",
+      edPerfLinesHelp: "What the chart draws: the portfolio as a whole, or each of its positions in its own colour.",
+      perfLinesPortfolio: "Whole portfolio",
+      perfLinesPositions: "Single positions",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "The sum of all positions.",
       edElAllocName: "Name",
@@ -812,6 +823,11 @@
       fxStagger: "Gestaffelt einblenden",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Dauer",
+      edElPopBg: "Pop-up-Hintergrund",
+      edElPopBgHelp: "Eigene Farbe und Deckkraft für das Details-Pop-up, anstelle der des Themes.",
+      edPopBgEnableHelp: "Verwendet die Farbe und die Deckkraft darunter.",
+      edPopBgColorHelp: "Hintergrundfarbe des Pop-ups. Leer bleibt die des Themes.",
+      edPopBgOpacityHelp: "Wie deckend der Hintergrund des Pop-ups ist, in Prozent. 0 ist vollständig transparent.",
       edElTileBg: "Kachel-Hintergrund",
       edElTileBgHelp: "Eine eigene Farbe und ein Bild hinter jeder Kachel des Karussells.",
       edTileBgEnableHelp: "Zeichnet die Farbe und das Bild darunter.",
@@ -1001,10 +1017,12 @@
       amountHidden: "•••",
       edTitleHelp: "Eine eigene Zeile oben auf der Karte. Leer zeigt keine.",
       edTitlePlaceholder: "z. B. Wall Street",
-      edFormatHelp: "Wie die Karte die Werte zeigt: als Laufband, kompakte Zeile, Karussell aus Kacheln, als Details eines Werts, als Depot oder als Kursalarme.",
+      edFormatHelp: "Wie die Karte die Werte zeigt: als Laufband, kompakte Zeile, Karussell aus Kacheln, als Details eines Werts, als Depot, als Kursalarme, als Tabelle oder als Vergleich ihrer Kursänderungen.",
       formatDetail: "Details",
       formatAlloc: "Depot",
       formatAlerts: "Kursalarme",
+      formatCompare: "Vergleich",
+      perfLineToggle: "Linie ein- oder ausblenden",
       formatTable: "Tabelle",
       tbCol_name: "Name",
       tbCol_name_only: "Name",
@@ -1219,6 +1237,10 @@
       edShowAllocValueHelp: "Der Wert jeder Position in der Basiswährung.",
       edShowPerfIndex: "Vergleichsindex",
       edShowPerfIndexHelp: "Der für das Depot gesetzte Index als zweite Linie.",
+      edPerfLines: "Linien",
+      edPerfLinesHelp: "Was das Diagramm zeichnet: das Depot als Ganzes oder jede Position in ihrer eigenen Farbe.",
+      perfLinesPortfolio: "Depot gesamt",
+      perfLinesPositions: "Einzelne Positionen",
       edElAllocTotal: "Gesamtsumme",
       edElAllocTotalHelp: "Die Summe aller Positionen.",
       edElAllocName: "Name",
@@ -1545,6 +1567,11 @@
       fxStagger: "Postupné zobrazení",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Délka",
+      edElPopBg: "Pozadí vyskakovacího okna",
+      edElPopBgHelp: "Vlastní barva a krytí pro vyskakovací okno s detaily, namísto těch z motivu.",
+      edPopBgEnableHelp: "Použije barvu a krytí níže.",
+      edPopBgColorHelp: "Barva pozadí vyskakovacího okna. Prázdné ponechá barvu motivu.",
+      edPopBgOpacityHelp: "Jak moc pozadí vyskakovacího okna kryje, v procentech. 0 je zcela průhledné.",
       edElTileBg: "Pozadí dlaždice",
       edElTileBgHelp: "Vlastní barva a obrázek za každou dlaždicí karuselu.",
       edTileBgEnableHelp: "Vykreslí barvu a obrázek níže.",
@@ -1744,10 +1771,12 @@
       amountHidden: "•••",
       edTitleHelp: "Samostatný řádek nahoře na kartě. Prázdné nezobrazí žádný.",
       edTitlePlaceholder: "např. Wall Street",
-      edFormatHelp: "Jak karta zobrazuje instrumenty: běžící pás, kompaktní řádek, karusel dlaždic, detaily jednoho instrumentu, portfolio nebo cenové alarmy.",
+      edFormatHelp: "Jak karta zobrazuje instrumenty: běžící pás, kompaktní řádek, karusel dlaždic, detaily jednoho instrumentu, portfolio, cenové alarmy, tabulka nebo srovnání jejich změn.",
       formatDetail: "Detaily",
       formatAlloc: "Portfolio",
       formatAlerts: "Cenové alarmy",
+      formatCompare: "Srovnání",
+      perfLineToggle: "Zobrazit nebo skrýt tuto čáru",
       formatTable: "Tabulka",
       tbCol_name: "Název",
       tbCol_name_only: "Název",
@@ -1962,6 +1991,10 @@
       edShowAllocValueHelp: "Hodnota každé pozice v základní měně.",
       edShowPerfIndex: "Index",
       edShowPerfIndexHelp: "Index nastavený pro portfolio jako druhá čára.",
+      edPerfLines: "Čáry",
+      edPerfLinesHelp: "Co graf kreslí: portfolio jako celek, nebo každou jeho pozici vlastní barvou.",
+      perfLinesPortfolio: "Celé portfolio",
+      perfLinesPositions: "Jednotlivé pozice",
       edElAllocTotal: "Celkem",
       edElAllocTotalHelp: "Součet všech pozic.",
       edElAllocName: "Název",
@@ -2287,6 +2320,11 @@
       fxStagger: "Forskudt indtoning",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Varighed",
+      edElPopBg: "Pop-up-baggrund",
+      edElPopBgHelp: "Din egen farve og dækkevne til detalje-pop-up'en, i stedet for temaets.",
+      edPopBgEnableHelp: "Bruger farven og dækkevnen nedenfor.",
+      edPopBgColorHelp: "Baggrundsfarve for pop-up'en. Tom beholder temaets.",
+      edPopBgOpacityHelp: "Hvor dækkende pop-up'ens baggrund er, i procent. 0 er helt gennemsigtig.",
       edElTileBg: "Flisebaggrund",
       edElTileBgHelp: "En farve og et billede efter eget valg bag hver flise i karrusellen.",
       edTileBgEnableHelp: "Tegner farven og billedet nedenfor.",
@@ -2486,10 +2524,12 @@
       amountHidden: "•••",
       edTitleHelp: "En linje for sig selv øverst på kortet. Tom viser ingen.",
       edTitlePlaceholder: "f.eks. Wall Street",
-      edFormatHelp: "Hvordan kortet viser instrumenterne: som en løbende ticker, en kompakt række, en karrusel af fliser, ét instruments detaljer, en portefølje eller kursalarmerne.",
+      edFormatHelp: "Hvordan kortet viser instrumenterne: som en løbende ticker, en kompakt række, en karrusel af fliser, ét instruments detaljer, en portefølje, kursalarmerne, en tabel eller en sammenligning af deres ændringer.",
       formatDetail: "Detaljer",
       formatAlloc: "Portefølje",
       formatAlerts: "Kursalarmer",
+      formatCompare: "Sammenligning",
+      perfLineToggle: "Vis eller skjul denne linje",
       formatTable: "Tabel",
       tbCol_name: "Navn",
       tbCol_name_only: "Navn",
@@ -2704,6 +2744,10 @@
       edShowAllocValueHelp: "Hver positions værdi i basisvalutaen.",
       edShowPerfIndex: "Indeks",
       edShowPerfIndexHelp: "Det indeks, der er valgt for porteføljen, som en ekstra linje.",
+      edPerfLines: "Linjer",
+      edPerfLinesHelp: "Hvad diagrammet tegner: porteføljen som helhed eller hver af dens positioner i sin egen farve.",
+      perfLinesPortfolio: "Hele porteføljen",
+      perfLinesPositions: "Enkelte positioner",
       edElAllocTotal: "I alt",
       edElAllocTotalHelp: "Summen af alle positioner.",
       edElAllocName: "Navn",
@@ -3029,6 +3073,11 @@
       fxStagger: "Aparición escalonada",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Duración",
+      edElPopBg: "Fondo de la ventana emergente",
+      edElPopBgHelp: "Un color y una opacidad propios para la ventana de detalles, en lugar de los del tema.",
+      edPopBgEnableHelp: "Usa el color y la opacidad de abajo.",
+      edPopBgColorHelp: "Color de fondo de la ventana emergente. Vacío mantiene el del tema.",
+      edPopBgOpacityHelp: "Cuánto cubre el fondo de la ventana emergente, en porcentaje. 0 es totalmente transparente.",
       edElTileBg: "Fondo de mosaico",
       edElTileBgHelp: "Un color y una imagen propios detrás de cada mosaico del carrusel.",
       edTileBgEnableHelp: "Dibuja el color y la imagen de abajo.",
@@ -3228,10 +3277,12 @@
       amountHidden: "•••",
       edTitleHelp: "Una línea propia arriba en la tarjeta. Vacío no muestra ninguna.",
       edTitlePlaceholder: "p. ej. Wall Street",
-      edFormatHelp: "Cómo muestra la tarjeta los activos: una cinta en movimiento, una fila compacta, un carrusel de mosaicos, los detalles de un activo, una cartera o las alertas de precio.",
+      edFormatHelp: "Cómo muestra la tarjeta los activos: una cinta en movimiento, una fila compacta, un carrusel de mosaicos, los detalles de un activo, una cartera, las alertas de precio, una tabla o una comparación de sus variaciones.",
       formatDetail: "Detalles",
       formatAlloc: "Cartera",
       formatAlerts: "Alertas de precio",
+      formatCompare: "Comparación",
+      perfLineToggle: "Mostrar u ocultar esta línea",
       formatTable: "Tabla",
       tbCol_name: "Nombre",
       tbCol_name_only: "Nombre",
@@ -3446,6 +3497,10 @@
       edShowAllocValueHelp: "El valor de cada posición en la moneda base.",
       edShowPerfIndex: "Índice",
       edShowPerfIndexHelp: "El índice fijado para la cartera, como segunda línea.",
+      edPerfLines: "Líneas",
+      edPerfLinesHelp: "Lo que dibuja el gráfico: la cartera en conjunto o cada una de sus posiciones con su propio color.",
+      perfLinesPortfolio: "Cartera completa",
+      perfLinesPositions: "Posiciones individuales",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "La suma de todas las posiciones.",
       edElAllocName: "Nombre",
@@ -3771,6 +3826,11 @@
       fxStagger: "Porrastettu ilmestyminen",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Kesto",
+      edElPopBg: "Ponnahdusikkunan tausta",
+      edElPopBgHelp: "Oma väri ja peittävyys tietojen ponnahdusikkunalle teeman omien tilalle.",
+      edPopBgEnableHelp: "Käyttää alla olevaa väriä ja peittävyyttä.",
+      edPopBgColorHelp: "Ponnahdusikkunan taustaväri. Tyhjänä säilyy teeman väri.",
+      edPopBgOpacityHelp: "Kuinka peittävä ponnahdusikkunan tausta on, prosentteina. 0 on täysin läpinäkyvä.",
       edElTileBg: "Ruudun tausta",
       edElTileBgHelp: "Oma väri ja kuva karusellin jokaisen ruudun taakse.",
       edTileBgEnableHelp: "Piirtää alla olevan värin ja kuvan.",
@@ -3970,10 +4030,12 @@
       amountHidden: "•••",
       edTitleHelp: "Oma rivi kortin yläosassa. Tyhjänä riviä ei näytetä.",
       edTitlePlaceholder: "esim. Wall Street",
-      edFormatHelp: "Miten kortti näyttää arvopaperit: juoksevana kurssinauhana, tiiviinä rivinä, ruutujen karusellina, yhden arvopaperin tietoina, salkkuna tai hintahälytyksinä.",
+      edFormatHelp: "Miten kortti näyttää arvopaperit: juoksevana kurssinauhana, tiiviinä rivinä, ruutujen karusellina, yhden arvopaperin tietoina, salkkuna, hintahälytyksinä, taulukkona tai niiden muutosten vertailuna.",
       formatDetail: "Tiedot",
       formatAlloc: "Salkku",
       formatAlerts: "Hintahälytykset",
+      formatCompare: "Vertailu",
+      perfLineToggle: "Näytä tai piilota tämä viiva",
       formatTable: "Taulukko",
       tbCol_name: "Nimi",
       tbCol_name_only: "Nimi",
@@ -4188,6 +4250,10 @@
       edShowAllocValueHelp: "Jokaisen omistuksen arvo perusvaluutassa.",
       edShowPerfIndex: "Indeksi",
       edShowPerfIndexHelp: "Salkulle asetettu indeksi toisena viivana.",
+      edPerfLines: "Viivat",
+      edPerfLinesHelp: "Mitä kaavio piirtää: salkun kokonaisuutena tai jokaisen sen position omalla värillään.",
+      perfLinesPortfolio: "Koko salkku",
+      perfLinesPositions: "Yksittäiset positiot",
       edElAllocTotal: "Yhteensä",
       edElAllocTotalHelp: "Kaikkien omistusten summa.",
       edElAllocName: "Nimi",
@@ -4513,6 +4579,11 @@
       fxStagger: "Apparition échelonnée",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Durée",
+      edElPopBg: "Fond du pop-up",
+      edElPopBgHelp: "Une couleur et une opacité à vous pour le pop-up de détails, à la place de celles du thème.",
+      edPopBgEnableHelp: "Utilise la couleur et l'opacité ci-dessous.",
+      edPopBgColorHelp: "Couleur de fond du pop-up. Vide, celle du thème est conservée.",
+      edPopBgOpacityHelp: "Le degré d'opacité du fond du pop-up, en pourcentage. 0 est entièrement transparent.",
       edElTileBg: "Fond des tuiles",
       edElTileBgHelp: "Une couleur et une image personnelles derrière chaque tuile du carrousel.",
       edTileBgEnableHelp: "Affiche la couleur et l'image ci-dessous.",
@@ -4712,10 +4783,12 @@
       amountHidden: "•••",
       edTitleHelp: "Une ligne à part en haut de la carte. Vide, aucune n'est affichée.",
       edTitlePlaceholder: "p. ex. Wall Street",
-      edFormatHelp: "Comment la carte affiche les instruments : un bandeau défilant, une ligne compacte, un carrousel de tuiles, les détails d'un instrument, un portefeuille ou les alertes de cours.",
+      edFormatHelp: "Comment la carte affiche les instruments : un bandeau défilant, une ligne compacte, un carrousel de tuiles, les détails d'un instrument, un portefeuille, les alertes de cours, un tableau ou une comparaison de leurs variations.",
       formatDetail: "Détails",
       formatAlloc: "Portefeuille",
       formatAlerts: "Alertes de cours",
+      formatCompare: "Comparaison",
+      perfLineToggle: "Afficher ou masquer cette ligne",
       formatTable: "Tableau",
       tbCol_name: "Nom",
       tbCol_name_only: "Nom",
@@ -4930,6 +5003,10 @@
       edShowAllocValueHelp: "La valeur de chaque position dans la devise de référence.",
       edShowPerfIndex: "Indice",
       edShowPerfIndexHelp: "L'indice défini pour le portefeuille, en seconde ligne.",
+      edPerfLines: "Lignes",
+      edPerfLinesHelp: "Ce que trace le graphique : le portefeuille dans son ensemble, ou chacune de ses positions dans sa propre couleur.",
+      perfLinesPortfolio: "Portefeuille entier",
+      perfLinesPositions: "Positions individuelles",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "La somme de toutes les positions.",
       edElAllocName: "Nom",
@@ -5255,6 +5332,11 @@
       fxStagger: "Comparsa scaglionata",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Durata",
+      edElPopBg: "Sfondo del pop-up",
+      edElPopBgHelp: "Un colore e un'opacità tuoi per il pop-up dei dettagli, al posto di quelli del tema.",
+      edPopBgEnableHelp: "Usa il colore e l'opacità qui sotto.",
+      edPopBgColorHelp: "Colore di sfondo del pop-up. Vuoto mantiene quello del tema.",
+      edPopBgOpacityHelp: "Quanto è coprente lo sfondo del pop-up, in percentuale. 0 è completamente trasparente.",
       edElTileBg: "Sfondo del riquadro",
       edElTileBgHelp: "Un colore e un'immagine a tua scelta dietro ogni riquadro del carosello.",
       edTileBgEnableHelp: "Disegna il colore e l'immagine qui sotto.",
@@ -5454,10 +5536,12 @@
       amountHidden: "•••",
       edTitleHelp: "Una riga a sé in cima alla scheda. Vuoto non ne mostra nessuna.",
       edTitlePlaceholder: "es. Wall Street",
-      edFormatHelp: "Come la scheda mostra i titoli: un ticker scorrevole, una riga compatta, un carosello di riquadri, i dettagli di un titolo, un portafoglio o gli avvisi di prezzo.",
+      edFormatHelp: "Come la scheda mostra i titoli: un ticker scorrevole, una riga compatta, un carosello di riquadri, i dettagli di un titolo, un portafoglio, gli avvisi di prezzo, una tabella o un confronto delle loro variazioni.",
       formatDetail: "Dettagli",
       formatAlloc: "Portafoglio",
       formatAlerts: "Avvisi di prezzo",
+      formatCompare: "Confronto",
+      perfLineToggle: "Mostra o nascondi questa linea",
       formatTable: "Tabella",
       tbCol_name: "Nome",
       tbCol_name_only: "Nome",
@@ -5672,6 +5756,10 @@
       edShowAllocValueHelp: "Il valore di ogni posizione nella valuta di base.",
       edShowPerfIndex: "Indice",
       edShowPerfIndexHelp: "L'indice impostato per il portafoglio, come seconda linea.",
+      edPerfLines: "Linee",
+      edPerfLinesHelp: "Cosa disegna il grafico: il portafoglio nel suo insieme oppure ogni sua posizione nel proprio colore.",
+      perfLinesPortfolio: "Intero portafoglio",
+      perfLinesPositions: "Singole posizioni",
       edElAllocTotal: "Totale",
       edElAllocTotalHelp: "La somma di tutte le posizioni.",
       edElAllocName: "Nome",
@@ -5997,6 +6085,11 @@
       fxStagger: "時差フェードイン",
       fxCoverflow: "カバーフロー",
       edEffectDuration: "時間",
+      edElPopBg: "ポップアップの背景",
+      edElPopBgHelp: "詳細ポップアップに、テーマの代わりに独自の色と不透明度を使います。",
+      edPopBgEnableHelp: "下の色と不透明度を使用します。",
+      edPopBgColorHelp: "ポップアップの背景色です。空欄の場合はテーマの色です。",
+      edPopBgOpacityHelp: "ポップアップの背景の不透明度(%)です。0 は完全に透明です。",
       edElTileBg: "タイルの背景",
       edElTileBgHelp: "カルーセルの各タイルの背後に置く独自の色と画像です。",
       edTileBgEnableHelp: "下の色と画像を描画します。",
@@ -6196,10 +6289,12 @@
       amountHidden: "•••",
       edTitleHelp: "カード上部の独立した行です。空欄の場合は表示しません。",
       edTitlePlaceholder: "例: Wall Street",
-      edFormatHelp: "カードでの銘柄の表示方法: 流れるティッカー、コンパクト行、タイルのカルーセル、1銘柄の詳細、ポートフォリオ、または価格アラートです。",
+      edFormatHelp: "カードでの銘柄の表示方法: 流れるティッカー、コンパクト行、タイルのカルーセル、1銘柄の詳細、ポートフォリオ、価格アラート、テーブル、または値動きの比較です。",
       formatDetail: "詳細",
       formatAlloc: "ポートフォリオ",
       formatAlerts: "価格アラート",
+      formatCompare: "比較",
+      perfLineToggle: "この線を表示または非表示",
       formatTable: "テーブル",
       tbCol_name: "名前",
       tbCol_name_only: "名前",
@@ -6414,6 +6509,10 @@
       edShowAllocValueHelp: "各ポジションの評価額を基準通貨で表示します。",
       edShowPerfIndex: "インデックス",
       edShowPerfIndexHelp: "ポートフォリオに設定したインデックスを2本目の線で表示します。",
+      edPerfLines: "線",
+      edPerfLinesHelp: "チャートに描く内容: ポートフォリオ全体、または各ポジションをそれぞれの色で描きます。",
+      perfLinesPortfolio: "ポートフォリオ全体",
+      perfLinesPositions: "個別のポジション",
       edElAllocTotal: "合計",
       edElAllocTotalHelp: "すべてのポジションの合計です。",
       edElAllocName: "名前",
@@ -6739,6 +6838,11 @@
       fxStagger: "Pakopinis atsiradimas",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Trukmė",
+      edElPopBg: "Iššokančio lango fonas",
+      edElPopBgHelp: "Sava spalva ir nepermatomumas išsamios informacijos langui vietoj temos.",
+      edPopBgEnableHelp: "Naudoja žemiau nurodytą spalvą ir nepermatomumą.",
+      edPopBgColorHelp: "Iššokančio lango fono spalva. Tuščia palieka temos spalvą.",
+      edPopBgOpacityHelp: "Kiek nepermatomas iššokančio lango fonas, procentais. 0 – visiškai permatomas.",
       edElTileBg: "Plytelės fonas",
       edElTileBgHelp: "Jūsų pasirinkta spalva ir paveikslėlis už kiekvienos karuselės plytelės.",
       edTileBgEnableHelp: "Nupiešia toliau nurodytą spalvą ir paveikslėlį.",
@@ -6938,10 +7042,12 @@
       amountHidden: "•••",
       edTitleHelp: "Atskira eilutė kortelės viršuje. Tuščia – jokios.",
       edTitlePlaceholder: "pvz., Wall Street",
-      edFormatHelp: "Kaip kortelė rodo priemones: bėganti eilutė, kompaktiška eilutė, plytelių karuselė, vienos priemonės išsami informacija, portfelis arba kainos įspėjimai.",
+      edFormatHelp: "Kaip kortelė rodo priemones: bėganti eilutė, kompaktiška eilutė, plytelių karuselė, vienos priemonės išsami informacija, portfelis, kainos įspėjimai, lentelė arba jų pokyčių palyginimas.",
       formatDetail: "Išsami informacija",
       formatAlloc: "Portfelis",
       formatAlerts: "Kainos įspėjimai",
+      formatCompare: "Palyginimas",
+      perfLineToggle: "Rodyti arba slėpti šią liniją",
       formatTable: "Lentelė",
       tbCol_name: "Pavadinimas",
       tbCol_name_only: "Pavadinimas",
@@ -7156,6 +7262,10 @@
       edShowAllocValueHelp: "Kiekvienos pozicijos vertė bazine valiuta.",
       edShowPerfIndex: "Indeksas",
       edShowPerfIndexHelp: "Portfeliui nustatytas indeksas kaip antra linija.",
+      edPerfLines: "Linijos",
+      edPerfLinesHelp: "Ką braižo diagrama: visą portfelį arba kiekvieną jo poziciją sava spalva.",
+      perfLinesPortfolio: "Visas portfelis",
+      perfLinesPositions: "Atskiros pozicijos",
       edElAllocTotal: "Iš viso",
       edElAllocTotalHelp: "Visų pozicijų suma.",
       edElAllocName: "Pavadinimas",
@@ -7481,6 +7591,11 @@
       fxStagger: "Forskjøvet inntoning",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Varighet",
+      edElPopBg: "Popup-bakgrunn",
+      edElPopBgHelp: "Din egen farge og dekkevne for detaljpopupen, i stedet for temaets.",
+      edPopBgEnableHelp: "Bruker fargen og dekkevnen nedenfor.",
+      edPopBgColorHelp: "Bakgrunnsfarge for popupen. Tom beholder temaets.",
+      edPopBgOpacityHelp: "Hvor dekkende bakgrunnen i popupen er, i prosent. 0 er helt gjennomsiktig.",
       edElTileBg: "Flisbakgrunn",
       edElTileBgHelp: "En egen farge og et eget bilde bak hver flis i karusellen.",
       edTileBgEnableHelp: "Tegner fargen og bildet nedenfor.",
@@ -7680,10 +7795,12 @@
       amountHidden: "•••",
       edTitleHelp: "En egen linje øverst på kortet. Tom viser ingen.",
       edTitlePlaceholder: "f.eks. Wall Street",
-      edFormatHelp: "Hvordan kortet viser instrumentene: en løpende ticker, en kompakt rad, en karusell av fliser, ett instruments detaljer, en portefølje eller kursvarslene.",
+      edFormatHelp: "Hvordan kortet viser instrumentene: en løpende ticker, en kompakt rad, en karusell av fliser, ett instruments detaljer, en portefølje, kursvarslene, en tabell eller en sammenligning av endringene deres.",
       formatDetail: "Detaljer",
       formatAlloc: "Portefølje",
       formatAlerts: "Kursvarsler",
+      formatCompare: "Sammenligning",
+      perfLineToggle: "Vis eller skjul denne linjen",
       formatTable: "Tabell",
       tbCol_name: "Navn",
       tbCol_name_only: "Navn",
@@ -7898,6 +8015,10 @@
       edShowAllocValueHelp: "Hver posisjons verdi i basisvalutaen.",
       edShowPerfIndex: "Indeks",
       edShowPerfIndexHelp: "Indeksen som er satt for porteføljen, som en ekstra linje.",
+      edPerfLines: "Linjer",
+      edPerfLinesHelp: "Hva diagrammet tegner: porteføljen som helhet, eller hver av posisjonene i sin egen farge.",
+      perfLinesPortfolio: "Hele porteføljen",
+      perfLinesPositions: "Enkeltposisjoner",
       edElAllocTotal: "Totalt",
       edElAllocTotalHelp: "Summen av alle posisjoner.",
       edElAllocName: "Navn",
@@ -8223,6 +8344,11 @@
       fxStagger: "Gespreid infaden",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Duur",
+      edElPopBg: "Pop-upachtergrond",
+      edElPopBgHelp: "Een eigen kleur en dekking voor de pop-up met details, in plaats van die van het thema.",
+      edPopBgEnableHelp: "Gebruikt de kleur en de dekking hieronder.",
+      edPopBgColorHelp: "Achtergrondkleur van de pop-up. Leeg behoudt die van het thema.",
+      edPopBgOpacityHelp: "Hoe dekkend de achtergrond van de pop-up is, in procenten. 0 is volledig transparant.",
       edElTileBg: "Tegelachtergrond",
       edElTileBgHelp: "Een eigen kleur en afbeelding achter elke tegel van de carrousel.",
       edTileBgEnableHelp: "Tekent de kleur en de afbeelding hieronder.",
@@ -8422,10 +8548,12 @@
       amountHidden: "•••",
       edTitleHelp: "Een eigen regel bovenaan de kaart. Leeg toont er geen.",
       edTitlePlaceholder: "bijv. Wall Street",
-      edFormatHelp: "Hoe de kaart de instrumenten toont: een lopende ticker, een compacte rij, een carrousel van tegels, de details van één instrument, een portefeuille of de koersalarmen.",
+      edFormatHelp: "Hoe de kaart de instrumenten toont: een lopende ticker, een compacte rij, een carrousel van tegels, de details van één instrument, een portefeuille, de koersalarmen, een tabel of een vergelijking van hun koersveranderingen.",
       formatDetail: "Details",
       formatAlloc: "Portefeuille",
       formatAlerts: "Koersalarmen",
+      formatCompare: "Vergelijking",
+      perfLineToggle: "Deze lijn tonen of verbergen",
       formatTable: "Tabel",
       tbCol_name: "Naam",
       tbCol_name_only: "Naam",
@@ -8640,6 +8768,10 @@
       edShowAllocValueHelp: "De waarde van elke positie in de basisvaluta.",
       edShowPerfIndex: "Index",
       edShowPerfIndexHelp: "De index die voor de portefeuille is ingesteld, als tweede lijn.",
+      edPerfLines: "Lijnen",
+      edPerfLinesHelp: "Wat de grafiek tekent: de portefeuille als geheel, of elke positie in haar eigen kleur.",
+      perfLinesPortfolio: "Hele portefeuille",
+      perfLinesPositions: "Afzonderlijke posities",
       edElAllocTotal: "Totaal",
       edElAllocTotalHelp: "De som van alle posities.",
       edElAllocName: "Naam",
@@ -8965,6 +9097,11 @@
       fxStagger: "Stopniowe pojawianie",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Czas trwania",
+      edElPopBg: "Tło okna",
+      edElPopBgHelp: "Własny kolor i krycie okna szczegółów zamiast tych z motywu.",
+      edPopBgEnableHelp: "Używa koloru i krycia poniżej.",
+      edPopBgColorHelp: "Kolor tła okna. Puste pole zachowuje kolor motywu.",
+      edPopBgOpacityHelp: "Jak bardzo kryjące jest tło okna, w procentach. 0 to pełna przezroczystość.",
       edElTileBg: "Tło kafelka",
       edElTileBgHelp: "Własny kolor i obraz za każdym kafelkiem karuzeli.",
       edTileBgEnableHelp: "Rysuje poniższy kolor i obraz.",
@@ -9164,10 +9301,12 @@
       amountHidden: "•••",
       edTitleHelp: "Osobny wiersz na górze karty. Puste pole oznacza brak tytułu.",
       edTitlePlaceholder: "np. Wall Street",
-      edFormatHelp: "Jak karta pokazuje instrumenty: przewijany pasek, wiersz kompaktowy, karuzela kafelków, szczegóły jednego instrumentu, portfel lub alerty cenowe.",
+      edFormatHelp: "Jak karta pokazuje instrumenty: przewijany pasek, wiersz kompaktowy, karuzela kafelków, szczegóły jednego instrumentu, portfel, alerty cenowe, tabela lub porównanie ich zmian.",
       formatDetail: "Szczegóły",
       formatAlloc: "Portfel",
       formatAlerts: "Alerty cenowe",
+      formatCompare: "Porównanie",
+      perfLineToggle: "Pokaż lub ukryj tę linię",
       formatTable: "Tabela",
       tbCol_name: "Nazwa",
       tbCol_name_only: "Nazwa",
@@ -9382,6 +9521,10 @@
       edShowAllocValueHelp: "Wartość każdej pozycji w walucie bazowej.",
       edShowPerfIndex: "Indeks",
       edShowPerfIndexHelp: "Indeks ustawiony dla portfela, jako druga linia.",
+      edPerfLines: "Linie",
+      edPerfLinesHelp: "Co rysuje wykres: portfel jako całość albo każdą jego pozycję we własnym kolorze.",
+      perfLinesPortfolio: "Cały portfel",
+      perfLinesPositions: "Pojedyncze pozycje",
       edElAllocTotal: "Suma",
       edElAllocTotalHelp: "Suma wszystkich pozycji.",
       edElAllocName: "Nazwa",
@@ -9707,6 +9850,11 @@
       fxStagger: "Entrada escalonada",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Duração",
+      edElPopBg: "Fundo do pop-up",
+      edElPopBgHelp: "Uma cor e uma opacidade próprias para o pop-up de detalhes, no lugar das do tema.",
+      edPopBgEnableHelp: "Usa a cor e a opacidade abaixo.",
+      edPopBgColorHelp: "Cor de fundo do pop-up. Vazio mantém a do tema.",
+      edPopBgOpacityHelp: "O quanto o fundo do pop-up é opaco, em porcentagem. 0 é totalmente transparente.",
       edElTileBg: "Fundo do bloco",
       edElTileBgHelp: "Uma cor e uma imagem próprias atrás de cada bloco do carrossel.",
       edTileBgEnableHelp: "Desenha a cor e a imagem abaixo.",
@@ -9906,10 +10054,12 @@
       amountHidden: "•••",
       edTitleHelp: "Uma linha própria no topo do cartão. Vazio não mostra nenhuma.",
       edTitlePlaceholder: "ex.: Wall Street",
-      edFormatHelp: "Como o cartão mostra os ativos: um ticker em movimento, uma linha compacta, um carrossel de blocos, os detalhes de um ativo, uma carteira ou os alertas de preço.",
+      edFormatHelp: "Como o cartão mostra os ativos: um ticker em movimento, uma linha compacta, um carrossel de blocos, os detalhes de um ativo, uma carteira, os alertas de preço, uma tabela ou uma comparação das variações deles.",
       formatDetail: "Detalhes",
       formatAlloc: "Carteira",
       formatAlerts: "Alertas de preço",
+      formatCompare: "Comparação",
+      perfLineToggle: "Mostrar ou ocultar esta linha",
       formatTable: "Tabela",
       tbCol_name: "Nome",
       tbCol_name_only: "Nome",
@@ -10124,6 +10274,10 @@
       edShowAllocValueHelp: "O valor de cada posição na moeda base.",
       edShowPerfIndex: "Índice",
       edShowPerfIndexHelp: "O índice definido para a carteira, como segunda linha.",
+      edPerfLines: "Linhas",
+      edPerfLinesHelp: "O que o gráfico desenha: a carteira como um todo ou cada uma das posições na própria cor.",
+      perfLinesPortfolio: "Carteira inteira",
+      perfLinesPositions: "Posições individuais",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "A soma de todas as posições.",
       edElAllocName: "Nome",
@@ -10449,6 +10603,11 @@
       fxStagger: "Поочерёдное появление",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Длительность",
+      edElPopBg: "Фон всплывающего окна",
+      edElPopBgHelp: "Свой цвет и непрозрачность для окна с подробностями вместо заданных темой.",
+      edPopBgEnableHelp: "Использует цвет и непрозрачность ниже.",
+      edPopBgColorHelp: "Цвет фона всплывающего окна. Пусто — цвет темы.",
+      edPopBgOpacityHelp: "Насколько непрозрачен фон всплывающего окна, в процентах. 0 — полностью прозрачный.",
       edElTileBg: "Фон плитки",
       edElTileBgHelp: "Свой цвет и своё изображение за каждой плиткой карусели.",
       edTileBgEnableHelp: "Рисует цвет и изображение ниже.",
@@ -10648,10 +10807,12 @@
       amountHidden: "•••",
       edTitleHelp: "Отдельная строка вверху карточки. Пусто — без заголовка.",
       edTitlePlaceholder: "напр. Wall Street",
-      edFormatHelp: "Как карточка показывает инструменты: бегущая строка, компактная строка, карусель плиток, подробности одного инструмента, портфель или ценовые оповещения.",
+      edFormatHelp: "Как карточка показывает инструменты: бегущая строка, компактная строка, карусель плиток, подробности одного инструмента, портфель, ценовые оповещения, таблица или сравнение их изменений.",
       formatDetail: "Подробности",
       formatAlloc: "Портфель",
       formatAlerts: "Ценовые оповещения",
+      formatCompare: "Сравнение",
+      perfLineToggle: "Показать или скрыть эту линию",
       formatTable: "Таблица",
       tbCol_name: "Название",
       tbCol_name_only: "Название",
@@ -10866,6 +11027,10 @@
       edShowAllocValueHelp: "Стоимость каждой позиции в базовой валюте.",
       edShowPerfIndex: "Индекс",
       edShowPerfIndexHelp: "Индекс, заданный для портфеля, второй линией.",
+      edPerfLines: "Линии",
+      edPerfLinesHelp: "Что рисует график: портфель целиком или каждую его позицию своим цветом.",
+      perfLinesPortfolio: "Весь портфель",
+      perfLinesPositions: "Отдельные позиции",
       edElAllocTotal: "Итого",
       edElAllocTotalHelp: "Сумма всех позиций.",
       edElAllocName: "Название",
@@ -11191,6 +11356,11 @@
       fxStagger: "Postupné objavenie",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Trvanie",
+      edElPopBg: "Pozadie vyskakovacieho okna",
+      edElPopBgHelp: "Vlastná farba a krytie pre okno s detailmi namiesto tých z témy.",
+      edPopBgEnableHelp: "Použije farbu a krytie nižšie.",
+      edPopBgColorHelp: "Farba pozadia vyskakovacieho okna. Prázdne pole ponechá farbu témy.",
+      edPopBgOpacityHelp: "Ako veľmi pozadie vyskakovacieho okna kryje, v percentách. 0 je úplne priehľadné.",
       edElTileBg: "Pozadie dlaždice",
       edElTileBgHelp: "Vlastná farba a obrázok za každou dlaždicou karuselu.",
       edTileBgEnableHelp: "Vykreslí farbu a obrázok nastavené nižšie.",
@@ -11390,10 +11560,12 @@
       amountHidden: "•••",
       edTitleHelp: "Samostatný riadok hore na karte. Prázdne pole nezobrazí žiadny.",
       edTitlePlaceholder: "napr. Wall Street",
-      edFormatHelp: "Ako karta zobrazuje inštrumenty: bežiaci ticker, kompaktný riadok, karusel dlaždíc, detaily jedného inštrumentu, portfólio alebo cenové upozornenia.",
+      edFormatHelp: "Ako karta zobrazuje inštrumenty: bežiaci ticker, kompaktný riadok, karusel dlaždíc, detaily jedného inštrumentu, portfólio, cenové upozornenia, tabuľka alebo porovnanie ich zmien.",
       formatDetail: "Detaily",
       formatAlloc: "Portfólio",
       formatAlerts: "Cenové upozornenia",
+      formatCompare: "Porovnanie",
+      perfLineToggle: "Zobraziť alebo skryť túto čiaru",
       formatTable: "Tabuľka",
       tbCol_name: "Názov",
       tbCol_name_only: "Názov",
@@ -11608,6 +11780,10 @@
       edShowAllocValueHelp: "Hodnota každej pozície v základnej mene.",
       edShowPerfIndex: "Index",
       edShowPerfIndexHelp: "Index nastavený pre portfólio ako druhá čiara.",
+      edPerfLines: "Čiary",
+      edPerfLinesHelp: "Čo graf kreslí: portfólio ako celok alebo každú jeho pozíciu vlastnou farbou.",
+      perfLinesPortfolio: "Celé portfólio",
+      perfLinesPositions: "Jednotlivé pozície",
       edElAllocTotal: "Spolu",
       edElAllocTotalHelp: "Súčet všetkých pozícií.",
       edElAllocName: "Názov",
@@ -11933,6 +12109,11 @@
       fxStagger: "Stegvis intoning",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Varaktighet",
+      edElPopBg: "Popupbakgrund",
+      edElPopBgHelp: "En egen färg och opacitet för detaljpopupen, i stället för temats.",
+      edPopBgEnableHelp: "Använder färgen och opaciteten nedan.",
+      edPopBgColorHelp: "Bakgrundsfärg för popupen. Tomt behåller temats.",
+      edPopBgOpacityHelp: "Hur täckande popupens bakgrund är, i procent. 0 är helt genomskinlig.",
       edElTileBg: "Panelbakgrund",
       edElTileBgHelp: "En egen färg och en egen bild bakom varje panel i karusellen.",
       edTileBgEnableHelp: "Ritar färgen och bilden nedan.",
@@ -12132,10 +12313,12 @@
       amountHidden: "•••",
       edTitleHelp: "En egen rad överst på kortet. Tomt visar ingen.",
       edTitlePlaceholder: "t.ex. Wall Street",
-      edFormatHelp: "Hur kortet visar instrumenten: som löpande ticker, kompakt rad, karusell av paneler, ett instruments detaljer, en portfölj eller kurslarmen.",
+      edFormatHelp: "Hur kortet visar instrumenten: som löpande ticker, kompakt rad, karusell av paneler, ett instruments detaljer, en portfölj, kurslarmen, en tabell eller en jämförelse av deras förändringar.",
       formatDetail: "Detaljer",
       formatAlloc: "Portfölj",
       formatAlerts: "Kurslarm",
+      formatCompare: "Jämförelse",
+      perfLineToggle: "Visa eller dölj den här linjen",
       formatTable: "Tabell",
       tbCol_name: "Namn",
       tbCol_name_only: "Namn",
@@ -12350,6 +12533,10 @@
       edShowAllocValueHelp: "Varje innehavs värde i basvalutan.",
       edShowPerfIndex: "Index",
       edShowPerfIndexHelp: "Indexet som är inställt för portföljen, som en andra linje.",
+      edPerfLines: "Linjer",
+      edPerfLinesHelp: "Vad diagrammet ritar: portföljen som helhet, eller var och en av positionerna i sin egen färg.",
+      perfLinesPortfolio: "Hela portföljen",
+      perfLinesPositions: "Enskilda positioner",
       edElAllocTotal: "Totalt",
       edElAllocTotalHelp: "Summan av alla innehav.",
       edElAllocName: "Namn",
@@ -12675,6 +12862,11 @@
       fxStagger: "Kademeli belirme",
       fxCoverflow: "Coverflow",
       edEffectDuration: "Süre",
+      edElPopBg: "Açılır pencere arka planı",
+      edElPopBgHelp: "Ayrıntılar penceresi için temanınkilerin yerine kendi renginiz ve opaklığınız.",
+      edPopBgEnableHelp: "Aşağıdaki rengi ve opaklığı kullanır.",
+      edPopBgColorHelp: "Açılır pencerenin arka plan rengi. Boş bırakılırsa temanınki kalır.",
+      edPopBgOpacityHelp: "Açılır pencere arka planının ne kadar opak olduğu, yüzde olarak. 0 tamamen saydamdır.",
       edElTileBg: "Kutucuk arka planı",
       edElTileBgHelp: "Karuseldeki her kutucuğun arkasında kendi renginiz ve görseliniz.",
       edTileBgEnableHelp: "Aşağıdaki rengi ve görseli çizer.",
@@ -12874,10 +13066,12 @@
       amountHidden: "•••",
       edTitleHelp: "Kartın en üstünde ayrı bir satır. Boş bırakılırsa gösterilmez.",
       edTitlePlaceholder: "örn. Wall Street",
-      edFormatHelp: "Kartın enstrümanları nasıl gösterdiği: kayan şerit, kompakt satır, kutucuk karuseli, tek bir enstrümanın ayrıntıları, bir portföy veya fiyat alarmları.",
+      edFormatHelp: "Kartın enstrümanları nasıl gösterdiği: kayan şerit, kompakt satır, kutucuk karuseli, tek bir enstrümanın ayrıntıları, bir portföy, fiyat alarmları, bir tablo veya değişimlerinin karşılaştırması.",
       formatDetail: "Ayrıntılar",
       formatAlloc: "Portföy",
       formatAlerts: "Fiyat alarmları",
+      formatCompare: "Karşılaştırma",
+      perfLineToggle: "Bu çizgiyi göster veya gizle",
       formatTable: "Tablo",
       tbCol_name: "Ad",
       tbCol_name_only: "Ad",
@@ -13092,6 +13286,10 @@
       edShowAllocValueHelp: "Her pozisyonun temel para birimindeki değeri.",
       edShowPerfIndex: "Endeks",
       edShowPerfIndexHelp: "Portföy için ayarlanan endeks, ikinci bir çizgi olarak.",
+      edPerfLines: "Çizgiler",
+      edPerfLinesHelp: "Grafiğin çizdiği şey: portföyün tamamı veya her bir pozisyon kendi renginde.",
+      perfLinesPortfolio: "Tüm portföy",
+      perfLinesPositions: "Tek tek pozisyonlar",
       edElAllocTotal: "Toplam",
       edElAllocTotalHelp: "Tüm pozisyonların toplamı.",
       edElAllocName: "Ad",
@@ -13417,6 +13615,11 @@
       fxStagger: "交错淡入",
       fxCoverflow: "封面流",
       edEffectDuration: "时长",
+      edElPopBg: "弹窗背景",
+      edElPopBgHelp: "为详情弹窗设置自己的颜色和不透明度，取代主题的设置。",
+      edPopBgEnableHelp: "使用下方的颜色和不透明度。",
+      edPopBgColorHelp: "弹窗的背景颜色。留空则保持主题的颜色。",
+      edPopBgOpacityHelp: "弹窗背景的不透明程度，以百分比表示。0 为完全透明。",
       edElTileBg: "磁贴背景",
       edElTileBgHelp: "轮播中每个磁贴背后的自定义颜色和图片。",
       edTileBgEnableHelp: "绘制下方的颜色和图片。",
@@ -13616,10 +13819,12 @@
       amountHidden: "•••",
       edTitleHelp: "卡片顶部单独的一行。留空则不显示。",
       edTitlePlaceholder: "例如 Wall Street",
-      edFormatHelp: "卡片如何显示标的：滚动行情、紧凑行、磁贴轮播、单个标的的详情、投资组合或价格提醒。",
+      edFormatHelp: "卡片如何显示标的：滚动行情、紧凑行、磁贴轮播、单个标的的详情、投资组合、价格提醒、表格或涨跌幅对比。",
       formatDetail: "详情",
       formatAlloc: "投资组合",
       formatAlerts: "价格提醒",
+      formatCompare: "对比",
+      perfLineToggle: "显示或隐藏这条线",
       formatTable: "表格",
       tbCol_name: "名称",
       tbCol_name_only: "名称",
@@ -13834,6 +14039,10 @@
       edShowAllocValueHelp: "每个持仓以基准货币计的市值。",
       edShowPerfIndex: "指数",
       edShowPerfIndexHelp: "为投资组合设置的指数，作为第二条线。",
+      edPerfLines: "线条",
+      edPerfLinesHelp: "图表绘制的内容：整个投资组合，或以各自颜色绘制每个持仓。",
+      perfLinesPortfolio: "整个投资组合",
+      perfLinesPositions: "单个持仓",
       edElAllocTotal: "总计",
       edElAllocTotalHelp: "所有持仓的总和。",
       edElAllocName: "名称",
@@ -14193,6 +14402,9 @@
     show_alloc_share: true,
     show_alloc_value: true,
     show_performance: true,
+    // What the performance draws: "portfolio", the portfolio's one line,
+    // or "positions", a line for each position in its own colour.
+    perf_lines: "portfolio",
     show_perf_index: true,
     // The performance's heading - empty for the card's own word -, the
     // periods it offers and the one it starts with. Its own, not the
@@ -14376,6 +14588,11 @@
     tile_background_image: "",
     tile_background_size: "cover",
     tile_background_opacity: 100,
+    // The details pop-up's background in the theme's place: a colour -
+    // empty keeps the theme's - and how solid it is, down to nothing.
+    popup_background: false,
+    popup_background_color: "",
+    popup_background_opacity: 100,
     // Empty keeps the card's own green and red.
     gain_color: "",
     loss_color: "",
@@ -15580,6 +15797,26 @@
     return entry;
   }
 
+  // The instruments of a card, each as its price's change over a period -
+  // the Comparison format's lines.
+  function compareOf(ids, range) {
+    const key = `compare|${ids.join(",")}|${range}`;
+    let entry = PERFORMANCE.get(key);
+    if (!entry) {
+      entry = { data: null, at: 0, error: false, errorAt: 0, asking: false };
+      PERFORMANCE.set(key, entry);
+    }
+    if (!isFresh(entry, 120)) {
+      ask(entry, { type: `${DOMAIN}/compare`, instruments: ids, range }, (answer) => answer || {}, true);
+    }
+    return entry;
+  }
+
+  // Where the performance's chart is on the card: in the Portfolio format
+  // with its switch on, and always in the Comparison format.
+  const perfShown = (config) =>
+    config.layout === "compare" || (config.layout === "allocation" && config.show_performance !== false);
+
   // The news about an instrument: asked for when its details are opened.
   // The integration keeps them half an hour itself.
   const NEWS = new Map();
@@ -16636,7 +16873,7 @@
     getCardSize() {
       const config = this._config || {};
       if (config.layout === "allocation") return 4;
-      if (config.layout === "alerts" || config.layout === "table") return 3;
+      if (config.layout === "alerts" || config.layout === "table" || config.layout === "compare") return 3;
       if (config.layout !== "detail") return config.layout === "carousel" ? 3 : 1;
       // Two columns side by side where the card is wide enough for them,
       // which makes it much less tall; a card not yet on the page is taken
@@ -16823,6 +17060,9 @@
         part.color = free.splice(Math.max(0, clear), 1)[0];
         taken.push(rgbOf(part.color));
       });
+      // Kept for the performance's lines: a position has one colour on the
+      // card, in the order of the shares.
+      this._allocColors = new Map(parts.map((part) => [part.item.id, part.color]));
       // The ring: one arc per position, from the top, clockwise.
       const round = 2 * Math.PI * 40;
       let from = 0;
@@ -17523,18 +17763,61 @@
           `</div>`
         : "";
       const config = this._config;
+      const compare = config.layout === "compare";
+      const boxClass = compare ? "pf-box cmp" : "pf-box";
       const head =
         `<div class="pf-head"><span class="pf-title" style="${elementStyle(config, "perf_title")}">` +
         `${escapeHtml(config.perf_heading || str.perfTitle)}</span>${tabs}</div>`;
-      const say = (text) => `<div class="pf-box">${head}<div class="pf-msg">${escapeHtml(text)}</div></div>`;
-      if (!group) return say(str.perfChoose);
-      const entry = performanceOf(group.id, range);
+      const say = (text) => `<div class="${boxClass}">${head}<div class="pf-msg">${escapeHtml(text)}</div></div>`;
+      if (!compare && !group) return say(str.perfChoose);
+      const shown = compare ? this._tkItems().map((item) => item.id) : [];
+      const entry = compare ? compareOf(shown, range) : performanceOf(group.id, range);
       const data = entry.data;
       if (!data) return say(entry.error ? str.noData : str.loading);
-      const own = Array.isArray(data.portfolio) ? data.portfolio : [];
-      if (own.length < 2) return say(str.perfEmpty);
-      const index = config.show_perf_index !== false && Array.isArray(data.benchmark) ? data.benchmark : null;
-      const all = own.concat(index ? index.filter(isNumber) : []);
+      const days = Array.isArray(data.days) ? data.days : [];
+      // The Comparison format has no line of the whole: its moments stand
+      // in for it, so that everything below counts the same.
+      const own = compare ? days.map(() => null) : Array.isArray(data.portfolio) ? data.portfolio : [];
+      if (own.length < 2) return say(compare ? str.noData : str.perfEmpty);
+      // The lines switched off in the legend: the card's own, for as long
+      // as it stands on the page.
+      const hidden = this._perfHidden || (this._perfHidden = new Set());
+      const indexAll = !compare && config.show_perf_index !== false && Array.isArray(data.benchmark) ? data.benchmark : null;
+      const index = indexAll && !hidden.has("index") ? indexAll : null;
+      // A line for each position in the portfolio's place, where the card
+      // is set to: in the colour and the order its share has above. One
+      // no longer held has no share - it follows, in a colour of the
+      // card's.
+      const colours = compare ? new Map() : this._allocColors || new Map();
+      const order = compare ? shown : [...colours.keys()];
+      // More lines than the card has colours: further ones around the
+      // colour wheel, each a good step from the last.
+      const spare = (at) => (at < ALLOC_COLORS.length ? ALLOC_COLORS[at] : `hsl(${(at * 47) % 360} 65% 60%)`);
+      const lines =
+        (compare || config.perf_lines === "positions") && Array.isArray(data.positions) && data.positions.length
+          ? data.positions
+              .filter((position) => Array.isArray(position.series))
+              .map((position, at) => {
+                const item = (INSTRUMENTS.list || []).find((entry) => entry.id === position.id);
+                const rank = order.includes(position.id) ? order.indexOf(position.id) : order.length + at;
+                return {
+                  id: position.id,
+                  name: (item && item.name) || position.name || "",
+                  color: colours.get(position.id) || (item && ownColor(item.color) ? item.color : "") || spare(rank),
+                  values: position.series,
+                  result: position.return,
+                  rank,
+                };
+              })
+              .sort((a, b) => a.rank - b.rank)
+          : null;
+      // The Comparison format is its lines: without any there is nothing.
+      if (compare && !lines) return say(str.noData);
+      const drawnLines = lines ? lines.filter((line) => !hidden.has(line.id)) : null;
+      const ownShown = !lines && !hidden.has("own");
+      const all = (drawnLines ? drawnLines.flatMap((line) => line.values.filter(isNumber)) : ownShown ? own : []).concat(
+        index ? index.filter(isNumber) : []
+      );
       const low = Math.min(0, ...all);
       const high = Math.max(0, ...all);
       const span = high - low || 1;
@@ -17577,8 +17860,7 @@
       const digits = step < 1 ? 1 : 0;
       const tickText = (value) =>
         numberFormat(hass, { minimumFractionDigits: digits, maximumFractionDigits: digits, signDisplay: "exceptZero" }).format(value) + "%";
-      const days = Array.isArray(data.days) ? data.days : [];
-      const left = Array.isArray(data.left_out) ? data.left_out : [];
+      const left = compare ? [] : Array.isArray(data.left_out) ? data.left_out : [];
       // The portfolio's line drawn twice, each drawing cut to its side of
       // the starting value: above it in the gain colour, below it in the
       // loss colour - as the price's line is.
@@ -17591,19 +17873,29 @@
       this._perfSeries = {
         days,
         own,
+        ownShown,
+        lines: drawnLines,
         index,
         tops: own.map((value) => (isNumber(value) ? (Number(y(value)) / 40) * 100 : null)),
-        name: group.name,
+        name: group ? group.name : "",
         indexName: data.benchmark_name || "",
         when: day,
       };
+      const entryOf = (kind, key, off, mark, name, result) =>
+        `<span class="${kind}${off ? " off" : ""}" data-action="perf-line" data-key="${escapeHtml(key)}" role="button" tabindex="0"` +
+        ` aria-pressed="${off ? "false" : "true"}" title="${escapeHtml(str.perfLineToggle)}"><i${mark}></i>${escapeHtml(name)} ${figure(result)}</span>`;
+      const legend =
+        `<div class="pf-legend" style="${elementStyle(config, "perf_legend")}">` +
+        (lines
+          ? lines
+              .map((line) => entryOf("pf-pos", line.id, hidden.has(line.id), ` style="background: ${escapeHtml(line.color)}"`, line.name, line.result))
+              .join("")
+          : entryOf(`pf-own ${isNumber(data.return) && data.return < 0 ? "loss" : "gain"}`, "own", hidden.has("own"), "", group.name, data.return)) +
+        (indexAll ? entryOf("pf-index", "index", hidden.has("index"), "", data.benchmark_name || "", data.benchmark_return) : "") +
+        `</div>`;
       return (
-        `<div class="pf-box">${head}` +
-        `<div class="pf-legend" style="${elementStyle(config, "perf_legend")}"><span class="pf-own ${isNumber(data.return) && data.return < 0 ? "loss" : "gain"}"><i></i>${escapeHtml(group.name)} ${figure(data.return)}</span>` +
-        (index
-          ? `<span class="pf-index"><i></i>${escapeHtml(data.benchmark_name || "")} ${figure(data.benchmark_return)}</span>`
-          : "") +
-        `</div>` +
+        `<div class="${boxClass}">${head}` +
+        legend +
         `<div class="pf-chart"><div class="pf-plot"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">` +
         ticks
           .map((tick) => `<line class="pf-grid" x1="0" x2="100" y1="${y(tick)}" y2="${y(tick)}" vector-effect="non-scaling-stroke"/>`)
@@ -17611,9 +17903,14 @@
         (index ? `<path class="pf-line index" d="${path(index)}"${still}/>` : "") +
         `<defs><clipPath id="${clip}-up"><rect x="-10" y="-10" width="120" height="${(edge + 10).toFixed(2)}"/></clipPath>` +
         `<clipPath id="${clip}-down"><rect x="-10" y="${edge.toFixed(2)}" width="120" height="${(50 - edge).toFixed(2)}"/></clipPath></defs>` +
-        drawn("up") +
-        drawn("down") +
-        `</svg><div class="cursor" hidden><div class="dot"></div></div><div class="tip" hidden></div></div>` +
+        (drawnLines
+          ? drawnLines
+              .map((line) => `<path class="pf-line pos" stroke="${escapeHtml(line.color)}" d="${path(line.values)}" stroke-linecap="round"${still}/>`)
+              .join("")
+          : ownShown
+            ? drawn("up") + drawn("down")
+            : "") +
+        `</svg><div class="cursor${ownShown ? "" : " plain"}" hidden><div class="dot"></div></div><div class="tip${drawnLines ? " lines" : ""}${drawnLines && drawnLines.length > 6 ? " many" : ""}" hidden></div></div>` +
         `<div class="pf-axis" style="${elementStyle(config, "perf_axis")}">` +
         `<i>${escapeHtml(ticks.map(tickText).reduce((a, b) => (b.length > a.length ? b : a), ""))}</i>` +
         ticks.map((tick) => `<span style="top: ${((Number(y(tick)) / 40) * 100).toFixed(2)}%">${escapeHtml(tickText(tick))}</span>`).join("") +
@@ -17637,8 +17934,21 @@
       const last = series.own.length - 1;
       const at = Math.max(0, Math.min(last, Math.round(((ev.clientX - rect.left) / rect.width) * last)));
       const value = series.own[at];
-      if (!isNumber(value)) return;
+      if (!series.lines && !isNumber(value)) return;
       const left = (at / last) * 100;
+      // With a line for each position: each one's return at that moment,
+      // the best first, in the place of the portfolio's.
+      const each = series.lines
+        ? series.lines
+            .filter((line) => isNumber(line.values[at]))
+            .sort((a, b) => b.values[at] - a.values[at])
+            .map(
+              (line) =>
+                `<span class="avg pf-pos ${gainClass(line.values[at])}"><i style="background: ${escapeHtml(line.color)}"></i>${escapeHtml(line.name)} ` +
+                `<b>${escapeHtml(percent(this._hass, line.values[at]))}</b></span>`
+            )
+            .join("")
+        : null;
       const cursor = plot.querySelector(".cursor");
       const tip = plot.querySelector(".tip");
       cursor.hidden = false;
@@ -17652,11 +17962,25 @@
       // The moment is escaped where it is put into words.
       tip.innerHTML =
         `<span class="when">${series.when(series.days[at] || "")}</span>` +
-        row("pf-own", series.name, value) +
+        (each === null ? (series.ownShown ? row("pf-own", series.name, value) : "") : each) +
         (isNumber(beside) ? row("pf-index", series.indexName, beside) : "");
       // Beside the line, on whichever side has the room.
       tip.style.left = left > 50 ? "auto" : `calc(${left}% + 8px)`;
       tip.style.right = left > 50 ? `calc(${100 - left}% + 8px)` : "auto";
+      // A box with a row for each line can be wider than the room beside
+      // the cursor: it stays inside the chart, over the cursor if it must.
+      // Two columns wider than the chart itself - a narrow card - become
+      // one, and no row is wider than the chart.
+      if (tip.classList.contains("many") && tip.offsetWidth > rect.width) tip.classList.remove("many");
+      tip.style.maxWidth = `${Math.floor(rect.width)}px`;
+      const box = tip.getBoundingClientRect();
+      if (box.left < rect.left) {
+        tip.style.left = "0";
+        tip.style.right = "auto";
+      } else if (box.right > rect.right) {
+        tip.style.left = "auto";
+        tip.style.right = "0";
+      }
     }
 
     _perfOut(ev) {
@@ -17673,7 +17997,7 @@
       this._tkTimer = null;
       this._tkStopGlide();
       if (!this._config || !this.isConnected) return;
-      if (this._config.auto_advance === false || ["ticker", "detail", "allocation", "alerts", "table"].includes(this._config.layout)) return;
+      if (this._config.auto_advance === false || ["ticker", "detail", "allocation", "alerts", "table", "compare"].includes(this._config.layout)) return;
       if (this._tkEffect() === "glide") {
         this._tkStartGlide();
         return;
@@ -18034,7 +18358,7 @@
         // A portfolio opened from a table of portfolios: its name is the
         // title, with the way back before it.
         const opened = this._tableDrill();
-        const named = opened ? opened.name || "" : ["detail", "allocation", "alerts", "table"].includes(config.layout) ? config.title || "" : "";
+        const named = opened ? opened.name || "" : ["detail", "allocation", "alerts", "table", "compare"].includes(config.layout) ? config.title || "" : "";
         const back = opened
           ? `<button type="button" class="mt-back" data-action="table-back" title="${escapeHtml(str.tbBack)}"` +
             ` aria-label="${escapeHtml(str.tbBack)}"><ha-icon icon="mdi:arrow-left"></ha-icon></button>`
@@ -18089,6 +18413,13 @@
         } else if (config.layout === "allocation") {
           // Drawn anew whenever a share has changed: it is little.
           const html = this._allocHtml(items, str);
+          if (html !== this._tkBuilt) {
+            this._tkBuilt = html;
+            strip.innerHTML = html;
+          }
+        } else if (config.layout === "compare") {
+          // The performance's chart by itself, a line for each instrument.
+          const html = this._perfHtml(str);
           if (html !== this._tkBuilt) {
             this._tkBuilt = html;
             strip.innerHTML = html;
@@ -18149,7 +18480,7 @@
       const shown = detail && items.length ? this._pageItem(items) : null;
       drawHead(items.length > 0);
       // No buttons over a portfolio's entry: they change an instrument.
-      this._toolsDraw(str, detail || ["allocation", "alerts", "table"].includes(config.layout) || tickerByGroup(config) ? [] : items);
+      this._toolsDraw(str, detail || ["allocation", "alerts", "table", "compare"].includes(config.layout) || tickerByGroup(config) ? [] : items);
       strip.hidden = !!shown;
       page.hidden = !shown;
       if (detail) this._detail = null;
@@ -18378,6 +18709,28 @@
       setVar("--mt-tb-arrow", CSS.supports("width", config.table_arrow_size) ? config.table_arrow_size : "");
       this._applyBackground();
       const style = card.style;
+      for (const name of ["base", "theme", "color", "tint", "opacity"]) {
+        style.removeProperty(`--tk-pop-${name}`);
+      }
+      if (config.popup_background === true) {
+        // In the theme's place, not over it: the dialog and its page let
+        // go of theirs, and one layer draws the colour - the one set, or
+        // the theme's - as solid as asked.
+        style.setProperty("--tk-pop-base", "transparent");
+        style.setProperty("--tk-pop-theme", "none");
+        // The theme's own look is two layers - its plain card colour and,
+        // over it, what it gives its cards, which may be see-through. Both
+        // are kept where no colour is set.
+        if (config.popup_background_color) {
+          style.setProperty("--tk-pop-color", config.popup_background_color);
+        } else {
+          style.setProperty("--tk-pop-color", "var(--card-background-color, #1c1c1c)");
+          style.setProperty("--tk-pop-tint", "var(--ha-card-background, none)");
+        }
+        const popPercentage = Number(config.popup_background_opacity);
+        const popOpacity = Number.isFinite(popPercentage) ? Math.max(0, Math.min(100, popPercentage)) : 100;
+        style.setProperty("--tk-pop-opacity", String(popOpacity / 100));
+      }
       for (const name of ["base", "color", "image", "size", "repeat", "opacity"]) {
         style.removeProperty(`--tk-tile-${name}`);
       }
@@ -20086,6 +20439,18 @@
         this._render();
         return;
       }
+      if (action === "perf-line") {
+        // A line of the performance, off and on again from its legend.
+        const off = this._perfHidden || (this._perfHidden = new Set());
+        const key = el.dataset.key;
+        if (off.has(key)) off.delete(key);
+        else off.add(key);
+        this._render();
+        // The entry is a new one after the drawing: the keyboard stays.
+        const again = [...this.shadowRoot.querySelectorAll('[data-action="perf-line"]')].find((entry) => entry.dataset.key === key);
+        if (again && ev && ev.type === "keydown") again.focus();
+        return;
+      }
       if (action === "range") {
         this._popRange = rangeOf(el.dataset.key);
         this._render();
@@ -20864,7 +21229,7 @@
       help: "edElTitleHelp",
       // The Details format's alone - a ticker has no title line - and
       // there only while a title is set under Settings -> General.
-      hidden: (config) => !["detail", "allocation", "alerts", "table"].includes(config.layout) || !config.title,
+      hidden: (config) => !["detail", "allocation", "alerts", "table", "compare"].includes(config.layout) || !config.title,
       colorHelp: "edColorHelp",
       fontHelp: "edFontHelp",
       fallback: "var(--primary-text-color)",
@@ -21109,7 +21474,7 @@
       colorHelp: "edColorHelp",
       fontHelp: "edFontHelp",
       fallback: "var(--primary-text-color)",
-      hidden: (config) => config.layout !== "allocation" || config.show_performance === false,
+      hidden: (config) => !perfShown(config),
     },
     perf_range_off: {
       label: "edElRangeOff",
@@ -21131,7 +21496,7 @@
       colorHelp: "edColorHelp",
       fontHelp: "edFontHelp",
       fallback: "var(--secondary-text-color)",
-      hidden: (config) => config.layout !== "allocation" || config.show_performance === false,
+      hidden: (config) => !perfShown(config),
     },
     perf_legend: {
       label: "edElPerfLegend",
@@ -21139,7 +21504,7 @@
       colorHelp: "edColorHelp",
       fontHelp: "edFontHelp",
       fallback: "var(--secondary-text-color)",
-      hidden: (config) => config.layout !== "allocation" || config.show_performance === false,
+      hidden: (config) => !perfShown(config),
     },
     pos_box: {
       label: "edElPosBox",
@@ -22457,6 +22822,7 @@
               { value: "allocation", label: str.formatAlloc },
               { value: "alerts", label: str.formatAlerts },
               { value: "table", label: str.formatTable },
+              { value: "compare", label: str.formatCompare },
             ]))
         );
         // Which group the card shows; its entries are the integration's
@@ -22569,6 +22935,13 @@
         index.dataset.withPerf = "";
         const heading = this._fieldRow(str.edPerfHeading, str.edPerfHeadingHelp, this._textInput("perf_heading", str.perfTitle), true);
         heading.dataset.withPerf = "";
+        // The portfolio's one line, or a line for each position.
+        const perfLines = this._fieldRow(str.edPerfLines, str.edPerfLinesHelp,
+          this._select("perf_lines", [
+            { value: "portfolio", label: str.perfLinesPortfolio },
+            { value: "positions", label: str.perfLinesPositions },
+          ]), true);
+        perfLines.dataset.withPerf = "";
         const periods = this._perfRangeRow(str);
         periods.classList.add("sub-field-row");
         periods.dataset.withPerf = "";
@@ -22577,7 +22950,14 @@
         const portfolio = document.createElement("div");
         portfolio.className = "content-column";
         portfolio.dataset.tkAlloc = "";
-        portfolio.appendChild(
+        // Not in the Comparison format, which has the performance alone.
+        const allocOnly = (block) => {
+          block.dataset.allocOnly = "";
+          return block;
+        };
+        perfLines.dataset.notCompare = "";
+        index.dataset.notCompare = "";
+        portfolio.appendChild(allocOnly(
           this._contentBlock(str.formatAlloc, str.edBlockAllocHelp, [
             this._toggleRow("show_alloc_total", str.edShowAllocTotal, str.edShowAllocTotalHelp),
             this._fieldRow(
@@ -22616,21 +22996,22 @@
               return row;
             }),
           ])
-        );
+        ));
         portfolio.appendChild(
           this._contentBlock(str.perfTitle, str.edBlockPerfHelp, [
-            this._toggleRow("show_performance", str.edShowPerf, str.edShowPerfHelp),
+            allocOnly(this._toggleRow("show_performance", str.edShowPerf, str.edShowPerfHelp)),
             heading,
+            perfLines,
             index,
             periods,
           ])
         );
-        portfolio.appendChild(
+        portfolio.appendChild(allocOnly(
           this._contentBlock(str.newsTitle, str.edBlockAllocNewsHelp, [
             this._toggleRow("show_alloc_news", str.edShowAllocNews, str.edShowAllocNewsHelp),
             ...this._newsRows("alloc", "show_alloc_news", str),
           ])
-        );
+        ));
         pair.appendChild(portfolio);
         pair.appendChild(
           this._contentBlock(str.edBlockPopup, str.edBlockPopupHelp, [
@@ -22931,6 +23312,8 @@
         }
       }
       if (groupKey === "popup") {
+        // The pop-up's own background, ahead of its parts.
+        body.appendChild(this._popBgBlock(str));
         // A part of the pop-up under its name.
         const part = (key, title, rows) => {
           const group = document.createElement("div");
@@ -23735,6 +24118,32 @@
       return block;
     }
 
+    // The details pop-up's background: a colour and how solid it is, in
+    // the theme's place.
+    _popBgBlock(str) {
+      const block = document.createElement("div");
+      block.className = "design-element";
+      block.dataset.design = "popup_background";
+      block.appendChild(this._groupLabelRow(str.edElPopBg, str.edElPopBgHelp));
+      const on = this._toggleRow("popup_background", str.edCardBgEnable, str.edPopBgEnableHelp);
+      on.classList.add("sub-field-row", "sub-toggle-row");
+      block.appendChild(on);
+      const add = (row) => {
+        row.dataset.withPopBg = "";
+        block.appendChild(row);
+      };
+      add(this._colorRow("popup_background_color", str.edCardBgColor, str.edPopBgColorHelp, str));
+      const opacity = document.createElement("div");
+      opacity.className = "unit-input-wrap";
+      opacity.appendChild(this._numberInput("popup_background_opacity", 0, 100));
+      const suffix = document.createElement("span");
+      suffix.className = "unit-suffix";
+      suffix.textContent = "%";
+      opacity.appendChild(suffix);
+      add(this._fieldRow(str.edCardBgOpacity, str.edPopBgOpacityHelp, opacity, true));
+      return block;
+    }
+
     // A block under a heading in capitals, like a part of the pop-up.
     _tkSection(block) {
       block.classList.add("part-group");
@@ -23855,13 +24264,20 @@
       const detail = layout === "detail";
       // The allocation, like the Details format, has neither entries nor
       // motion - and, like it, a title.
-      const flat = detail || layout === "allocation" || layout === "alerts" || layout === "table";
+      const compare = layout === "compare";
+      const flat = detail || layout === "allocation" || layout === "alerts" || layout === "table" || compare;
       each("[data-tk-detail]", (row) => (row.hidden = !detail));
       each("[data-tk-title]", (row) => (row.hidden = !flat));
       const alloc = layout === "allocation";
-      each("[data-tk-alloc]", (row) => (row.hidden = !alloc));
+      // The column of the Portfolio format's parts: in the Comparison
+      // format too, for the performance in it - and that alone.
+      each("[data-tk-alloc]", (row) => (row.hidden = !alloc && !compare));
+      each("[data-alloc-only]", (row) => (row.hidden = compare));
       each("[data-tk-sort]", (row) => (row.hidden = alloc));
-      each("[data-with-perf]", (row) => (row.hidden = config.show_performance === false));
+      each("[data-with-perf]", (row) => (row.hidden = !compare && config.show_performance === false));
+      each("[data-not-compare]", (row) => {
+        if (compare) row.hidden = true;
+      });
       // The Portfolio block's rows: each only with the view it belongs to.
       const allocShown = allocView(config);
       // Only the list of gains, with no button that leads to the other.
@@ -23884,13 +24300,18 @@
             ? str.formatAlerts
             : layout === "table"
               ? str.formatTable
-              : str.edGroupList;
+              : compare
+                ? str.formatCompare
+                : str.edGroupList;
       });
       each("[data-perf-line]", (block) => {
-        block.hidden =
-          !alloc ||
-          config.show_performance === false ||
-          (block.dataset.perfLine === "perf_index" && config.show_perf_index === false);
+        // The Comparison format has the grid alone: its lines are the
+        // instruments', in their own colours.
+        block.hidden = compare
+          ? block.dataset.perfLine !== "perf_grid"
+          : !alloc ||
+            config.show_performance === false ||
+            (block.dataset.perfLine === "perf_index" && config.show_perf_index === false);
       });
       this._syncColorRow("perf_line_up_color", config.perf_line_up_color || "", config.gain_color || GAIN, str);
       this._syncColorRow("perf_line_down_color", config.perf_line_down_color || "", config.loss_color || LOSS, str);
@@ -23912,7 +24333,7 @@
       each("[data-tk-rows]", (block) => (block.hidden = flat));
       // Every format with entries to click has the row; the Details format
       // has none.
-      const noTap = detail;
+      const noTap = detail || compare;
       each("[data-tk-tap]", (row) => (row.hidden = noTap));
       each("[data-tk-tap-path]", (row) => (row.hidden = noTap || config.tap_action !== "navigate"));
       each("[data-tk-tap-link]", (row) => (row.hidden = noTap || config.tap_action !== "detail"));
@@ -23946,6 +24367,10 @@
       each('.tab[data-key="popup"] span', (span) => {
         span.textContent = detail ? str.formatDetail : str.edGroupPopup;
       });
+      // The Comparison format opens no details: neither the block nor the
+      // tab that describe them.
+      each("[data-tk-page]", (block) => (block.hidden = compare));
+      each('.tab[data-key="popup"]', (tab) => (tab.style.display = compare ? "none" : ""));
       each("[data-tk-curve]", (row) => (row.hidden = layout === "ticker"));
       each("[data-with-chart]", (row) => (row.hidden = config.show_detail_chart === false));
       each("[data-with-facts]", (row) => (row.hidden = config.show_detail_facts === false));
@@ -24003,7 +24428,7 @@
       each("input[data-range]", (toggle) => (toggle.checked = offered.has(toggle.dataset.range)));
       const perfOffered = new Set(perfRanges(config));
       each("input[data-perf-range]", (toggle) => (toggle.checked = perfOffered.has(toggle.dataset.perfRange)));
-      each("[data-perf-part]", (block) => (block.hidden = config.layout !== "allocation" || config.show_performance === false));
+      each("[data-perf-part]", (block) => (block.hidden = !perfShown(config)));
       each("[data-alloc-switch-part]", (block) => {
         block.hidden = config.layout !== "allocation" || allocView(config) !== "none" || config.show_alloc_switch === false;
       });
@@ -24035,6 +24460,15 @@
       }
       each("[data-with-tile-bg]", (row) => (row.hidden = config.tile_background !== true));
       each('[data-design="tile_background"]', (block) => (block.hidden = layout !== "carousel"));
+      // The pop-up's: not in the Details format, which has no pop-up.
+      this._syncColorRow(
+        "popup_background_color",
+        config.popup_background_color || "",
+        "var(--ha-card-background, var(--card-background-color))",
+        str
+      );
+      each("[data-with-pop-bg]", (row) => (row.hidden = config.popup_background !== true));
+      each('[data-design="popup_background"]', (block) => (block.hidden = detail));
       // Every swatch previews the colour the card draws while its field is
       // empty.
       this._syncColorRow("add_color", config.add_color || "", ADD_COLOR, str);
@@ -25097,6 +25531,15 @@
     .pf-legend { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; font-size: 13px;
                  color: var(--secondary-text-color); }
     .pf-legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    /* Each entry switches its line off and on. */
+    .pf-legend span[data-action] { cursor: pointer; border-radius: 4px; outline: none; }
+    .pf-legend span[data-action]:focus-visible { box-shadow: 0 0 0 2px var(--primary-color); }
+    .pf-legend span.off { opacity: 0.45; text-decoration: line-through; }
+    .pf-legend span.off i { background: var(--secondary-text-color) !important; }
+    /* The chart by itself, in the Comparison format: no line above it. */
+    .pf-box.cmp { border-top: none; padding-top: 8px; }
+    .pf-box.cmp .pf-chart { height: 180px; grid-template-rows: 180px; }
+    .pf-box.cmp .pf-chart svg { height: 180px; }
     .pf-legend i { flex: none; width: 10px; height: 3px; border-radius: 2px;
                    background: var(--mt-perf-up, var(--mt-gain)); }
     .pf-legend .pf-own.loss i { background: var(--mt-perf-down, var(--mt-loss)); }
@@ -25125,6 +25568,18 @@
     .pf-line.own { stroke-width: var(--mt-perf-line, 2px); }
     .pf-line.own.up { stroke: var(--mt-perf-up, var(--mt-gain)); }
     .pf-line.own.down { stroke: var(--mt-perf-down, var(--mt-loss)); }
+    .pf-line.pos { stroke-width: var(--mt-perf-line, 2px); }
+    /* Several lines have no one dot to put on the cursor. */
+    .pf-plot .cursor.plain .dot { display: none; }
+    .tip .avg.pf-pos { color: var(--primary-text-color); }
+    /* A row for each position: the box grows upwards from the chart's
+       foot, over the legend, rather than out of the card - and in two
+       columns where there are many. */
+    .pf-plot .tip.lines { top: auto; bottom: 4px; }
+    .pf-plot .tip.lines { box-sizing: border-box; overflow: hidden; }
+    .pf-plot .tip.many { display: grid; grid-template-columns: auto auto; column-gap: 16px; }
+    .pf-plot .tip.many[hidden] { display: none; }
+    .pf-plot .tip.many .when { grid-column: 1 / -1; }
     .pf-line.index { stroke: var(--mt-perf-index, var(--secondary-text-color));
                      stroke-width: var(--mt-perf-index-line, 1px);
                      stroke-dasharray: var(--mt-perf-index-dash, none); }
@@ -25322,8 +25777,23 @@
     .tk-slide .tk-spark { flex: 0 1 var(--mt-spark-width, 90px); min-width: 0; margin-top: 0; }
     .tk-flash { background: rgba(127, 127, 127, 0.25); border-radius: 4px; transition: background 0.6s; }
     dialog.tk-pop { width: min(880px, calc(100vw - 24px)); max-height: calc(100vh - 32px); box-sizing: border-box;
-                    padding: 0; border: none; border-radius: 16px; overflow: hidden;
-                    color: var(--primary-text-color); background: var(--card-background-color, #1c1c1c); }
+                    padding: 0; border: none; border-radius: var(--ha-card-border-radius, 16px); overflow: hidden;
+                    color: var(--primary-text-color);
+                    background: var(--tk-pop-base, var(--card-background-color, #1c1c1c)); }
+    /* The theme's own card background, as on the flow dialog - laid over
+       the plain card colour, so that a theme with see-through cards still
+       gives a pop-up the dashboard does not show through. Not over the
+       page's colour: themes with a picture behind the dashboard set that
+       to transparent. */
+    dialog.tk-pop > .tk-wrap { position: relative; isolation: isolate;
+                               background: var(--tk-pop-theme, var(--ha-card-background, var(--card-background-color, #1c1c1c))); }
+    /* The pop-up's own background, in the theme's place: a layer of its
+       own, so its opacity leaves the content alone. */
+    dialog.tk-pop > .tk-wrap::before,
+    dialog.tk-pop > .tk-wrap::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+                                      opacity: var(--tk-pop-opacity, 1); }
+    dialog.tk-pop > .tk-wrap::before { background: var(--tk-pop-color, transparent); }
+    dialog.tk-pop > .tk-wrap::after { background: var(--tk-pop-tint, none); }
     dialog.tk-pop::backdrop { background: rgba(0, 0, 0, 0.55); }
     .tk-wrap { display: flex; flex-direction: column; max-height: calc(100vh - 32px); }
     .tk-nav { flex: none; display: flex; align-items: center; gap: 4px; padding: 10px 12px 2px; }

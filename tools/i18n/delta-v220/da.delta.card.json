@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pop-up-baggrund",
+  "edElPopBgHelp": "Din egen farve og dækkevne til detalje-pop-up'en, i stedet for temaets.",
+  "edPopBgEnableHelp": "Bruger farven og dækkevnen nedenfor.",
+  "edPopBgColorHelp": "Baggrundsfarve for pop-up'en. Tom beholder temaets.",
+  "edPopBgOpacityHelp": "Hvor dækkende pop-up'ens baggrund er, i procent. 0 er helt gennemsigtig.",
+  "edFormatHelp": "Hvordan kortet viser instrumenterne: som en løbende ticker, en kompakt række, en karrusel af fliser, ét instruments detaljer, en portefølje, kursalarmerne, en tabel eller en sammenligning af deres ændringer.",
+  "formatCompare": "Sammenligning",
+  "perfLineToggle": "Vis eller skjul denne linje",
+  "edPerfLines": "Linjer",
+  "edPerfLinesHelp": "Hvad diagrammet tegner: porteføljen som helhed eller hver af dens positioner i sin egen farve.",
+  "perfLinesPortfolio": "Hele porteføljen",
+  "perfLinesPositions": "Enkelte positioner"
+}

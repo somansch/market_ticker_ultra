@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Açılır pencere arka planı",
+  "edElPopBgHelp": "Ayrıntılar penceresi için temanınkilerin yerine kendi renginiz ve opaklığınız.",
+  "edPopBgEnableHelp": "Aşağıdaki rengi ve opaklığı kullanır.",
+  "edPopBgColorHelp": "Açılır pencerenin arka plan rengi. Boş bırakılırsa temanınki kalır.",
+  "edPopBgOpacityHelp": "Açılır pencere arka planının ne kadar opak olduğu, yüzde olarak. 0 tamamen saydamdır.",
+  "edFormatHelp": "Kartın enstrümanları nasıl gösterdiği: kayan şerit, kompakt satır, kutucuk karuseli, tek bir enstrümanın ayrıntıları, bir portföy, fiyat alarmları, bir tablo veya değişimlerinin karşılaştırması.",
+  "formatCompare": "Karşılaştırma",
+  "perfLineToggle": "Bu çizgiyi göster veya gizle",
+  "edPerfLines": "Çizgiler",
+  "edPerfLinesHelp": "Grafiğin çizdiği şey: portföyün tamamı veya her bir pozisyon kendi renginde.",
+  "perfLinesPortfolio": "Tüm portföy",
+  "perfLinesPositions": "Tek tek pozisyonlar"
+}

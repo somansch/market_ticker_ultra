@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Tło okna",
+  "edElPopBgHelp": "Własny kolor i krycie okna szczegółów zamiast tych z motywu.",
+  "edPopBgEnableHelp": "Używa koloru i krycia poniżej.",
+  "edPopBgColorHelp": "Kolor tła okna. Puste pole zachowuje kolor motywu.",
+  "edPopBgOpacityHelp": "Jak bardzo kryjące jest tło okna, w procentach. 0 to pełna przezroczystość.",
+  "edFormatHelp": "Jak karta pokazuje instrumenty: przewijany pasek, wiersz kompaktowy, karuzela kafelków, szczegóły jednego instrumentu, portfel, alerty cenowe, tabela lub porównanie ich zmian.",
+  "formatCompare": "Porównanie",
+  "perfLineToggle": "Pokaż lub ukryj tę linię",
+  "edPerfLines": "Linie",
+  "edPerfLinesHelp": "Co rysuje wykres: portfel jako całość albo każdą jego pozycję we własnym kolorze.",
+  "perfLinesPortfolio": "Cały portfel",
+  "perfLinesPositions": "Pojedyncze pozycje"
+}

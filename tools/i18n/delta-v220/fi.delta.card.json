@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Ponnahdusikkunan tausta",
+  "edElPopBgHelp": "Oma väri ja peittävyys tietojen ponnahdusikkunalle teeman omien tilalle.",
+  "edPopBgEnableHelp": "Käyttää alla olevaa väriä ja peittävyyttä.",
+  "edPopBgColorHelp": "Ponnahdusikkunan taustaväri. Tyhjänä säilyy teeman väri.",
+  "edPopBgOpacityHelp": "Kuinka peittävä ponnahdusikkunan tausta on, prosentteina. 0 on täysin läpinäkyvä.",
+  "edFormatHelp": "Miten kortti näyttää arvopaperit: juoksevana kurssinauhana, tiiviinä rivinä, ruutujen karusellina, yhden arvopaperin tietoina, salkkuna, hintahälytyksinä, taulukkona tai niiden muutosten vertailuna.",
+  "formatCompare": "Vertailu",
+  "perfLineToggle": "Näytä tai piilota tämä viiva",
+  "edPerfLines": "Viivat",
+  "edPerfLinesHelp": "Mitä kaavio piirtää: salkun kokonaisuutena tai jokaisen sen position omalla värillään.",
+  "perfLinesPortfolio": "Koko salkku",
+  "perfLinesPositions": "Yksittäiset positiot"
+}

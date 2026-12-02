@@ -1,5 +1,5 @@
 // Takes a language's translation of what changed since the last release -
-// delta-v210/<code>.delta.card.json and <code>.delta.backend.json, with the
+// delta-v220/<code>.delta.card.json and <code>.delta.backend.json, with the
 // keys of delta.card.en.json and delta.backend.en.json beside them - checks it
 // and puts it into out/<code>.card.json and out/<code>.backend.json, in the
 // order of the English sources.
@@ -14,7 +14,7 @@ const path = require("path");
 const dir = __dirname;
 // The folder the delta lives in: the English and German delta of a release
 // and every language's translation of it.
-const DELTA = "delta-v210";
+const DELTA = "delta-v220";
 const read = (file) => JSON.parse(fs.readFileSync(path.join(dir, file), "utf8"));
 const write = (file, value, indent) => fs.writeFileSync(path.join(dir, file), JSON.stringify(value, null, indent) + "\n");
 const braces = (text) => (String(text).match(/\{[a-z_]+\}/g) || []).slice().sort().join(" ");

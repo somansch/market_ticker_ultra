@@ -74,6 +74,10 @@ class _Series:
             self._at += 1
         return self._last
 
+    def again(self) -> _Series:
+        """The same series from its beginning: one is read forwards, once."""
+        return _Series(self._points)
+
 
 def _moves(lots: Any) -> list[tuple[str | None, float, float]]:
     """The purchases and sales as (day, units, price), in their order - a
@@ -139,6 +143,75 @@ def time_weighted(
     return shown, series
 
 
+async def async_compare(
+    coordinator: MarketTickerUltraCoordinator, instrument_ids: list[str], range_: str
+) -> dict[str, Any]:
+    """Each instrument's price over the range, as its change in percent
+    since the period began - whatever is held of it, and in its own
+    currency: the figure its chart shows."""
+    cache: dict[tuple[str, str], tuple[float, dict[str, Any]]] = coordinator.performances
+    key = ("compare:" + ",".join(instrument_ids), range_)
+    kept = cache.get(key)
+    if kept and time.monotonic() - kept[0] < _TTL.get(range_, _TTL_LONG):
+        return kept[1]
+    by_minute = range_ in _INTRADAY
+
+    async def history_of(instrument: Instrument) -> History | None:
+        try:
+            return await coordinator.async_history(instrument, range_)
+        except ProviderError:
+            return None
+
+    known = [
+        instrument
+        for instrument in (coordinator.instrument(instrument_id) for instrument_id in instrument_ids)
+        if instrument is not None
+    ]
+    histories = await asyncio.gather(*(history_of(instrument) for instrument in known))
+
+    rows: list[tuple[str, _Series]] = []
+    left_out: list[str] = []
+    days: set[str] = set()
+    starts: list[str] = []
+    for instrument, history in zip(known, histories, strict=True):
+        if history is None or not _closes(history):
+            left_out.append(instrument.id)
+            continue
+        moments = _shown_days(history, by_minute)
+        days.update(moments)
+        if history.warmup and moments:
+            starts.append(moments[0])
+        rows.append((instrument.id, _Series(_closes(history, by_minute))))
+
+    # From the latest of the moments before the period, as the portfolio's
+    # performance is: no instrument is given more than the period.
+    begin = max(starts) if starts else ""
+    timeline = sorted(day for day in days if day >= begin)
+    singles: list[dict[str, Any]] = []
+    for instrument_id, closes in rows:
+        first: float | None = None
+        series: list[float | None] = []
+        for day in timeline:
+            close = closes.on(day)
+            # One that has no price yet when the period begins is measured
+            # from its first.
+            if not first and close is not None:
+                first = close
+            series.append(None if not first or close is None else round((close / first - 1) * 100, 3))
+        last = next((value for value in reversed(series) if value is not None), None)
+        singles.append(
+            {
+                "id": instrument_id,
+                "series": series,
+                "return": None if last is None else round(last, 2),
+            }
+        )
+
+    result = {"range": range_, "days": timeline, "positions": singles, "left_out": left_out}
+    cache[key] = (time.monotonic(), result)
+    return result
+
+
 async def async_performance(
     coordinator: MarketTickerUltraCoordinator, entry: ConfigEntry, range_: str
 ) -> dict[str, Any]:
@@ -190,6 +263,8 @@ async def async_performance(
         return currencies[code]
 
     positions = []
+    # Whose each position is, in the same order: its instrument and name.
+    owners: list[tuple[str, str]] = []
     left_out: list[str] = []
     days: set[str] = set()
     # The moment before its period, of each position: where its return is
@@ -209,6 +284,7 @@ async def async_performance(
         positions.append(
             (_moves(subentry.data.get(CONF_LOTS)), _Series(_closes(history, by_minute)), rates)
         )
+        owners.append((subentry_id, subentry.title))
 
     # The index it is set beside, where the group names one.
     symbol = str(entry.options.get(CONF_BENCHMARK) or "").strip().upper()
@@ -237,11 +313,29 @@ async def async_performance(
                 first = close
             compared.append(None if not first or close is None else (close / first - 1) * 100)
 
+    # Each position by itself, measured the same way and on the same
+    # moments: nothing before the first one it is held on.
+    singles: list[dict[str, Any]] = []
+    for (subentry_id, title), (moves, prices, rates) in zip(owners, positions, strict=True):
+        # The portfolio's pass has read these series to their end.
+        alone = (moves, prices.again(), rates.again() if isinstance(rates, _Series) else rates)
+        own_days, own_series = time_weighted(timeline, [alone])
+        at = dict(zip(own_days, own_series, strict=True))
+        singles.append(
+            {
+                "id": subentry_id,
+                "name": title,
+                "series": [None if day not in at else round(at[day], 3) for day in shown],
+                "return": round(own_series[-1], 2) if own_series else None,
+            }
+        )
+
     result = {
         "range": range_,
         "currency": base,
         "days": shown,
         "portfolio": [round(value, 3) for value in series],
+        "positions": singles,
         "benchmark": None if compared is None else [None if v is None else round(v, 3) for v in compared],
         "benchmark_symbol": symbol or None,
         "benchmark_name": BENCHMARKS.get(symbol, symbol) if symbol else None,

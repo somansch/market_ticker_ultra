@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pop-upachtergrond",
+  "edElPopBgHelp": "Een eigen kleur en dekking voor de pop-up met details, in plaats van die van het thema.",
+  "edPopBgEnableHelp": "Gebruikt de kleur en de dekking hieronder.",
+  "edPopBgColorHelp": "Achtergrondkleur van de pop-up. Leeg behoudt die van het thema.",
+  "edPopBgOpacityHelp": "Hoe dekkend de achtergrond van de pop-up is, in procenten. 0 is volledig transparant.",
+  "edFormatHelp": "Hoe de kaart de instrumenten toont: een lopende ticker, een compacte rij, een carrousel van tegels, de details van één instrument, een portefeuille, de koersalarmen, een tabel of een vergelijking van hun koersveranderingen.",
+  "formatCompare": "Vergelijking",
+  "perfLineToggle": "Deze lijn tonen of verbergen",
+  "edPerfLines": "Lijnen",
+  "edPerfLinesHelp": "Wat de grafiek tekent: de portefeuille als geheel, of elke positie in haar eigen kleur.",
+  "perfLinesPortfolio": "Hele portefeuille",
+  "perfLinesPositions": "Afzonderlijke posities"
+}

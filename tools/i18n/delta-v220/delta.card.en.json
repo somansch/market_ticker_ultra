@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pop-up background",
+  "edElPopBgHelp": "A colour and an opacity of your own for the details pop-up, in the place of the theme's.",
+  "edPopBgEnableHelp": "Uses the colour and the opacity below.",
+  "edPopBgColorHelp": "Background colour of the pop-up. Empty keeps the theme's.",
+  "edPopBgOpacityHelp": "How solid the pop-up's background is, in percent. 0 is fully transparent.",
+  "edFormatHelp": "How the card shows the instruments: a running ticker, a compact row, a carousel of tiles, one instrument's details, a portfolio, the price alerts, a table, or a comparison of their changes.",
+  "formatCompare": "Comparison",
+  "perfLineToggle": "Show or hide this line",
+  "edPerfLines": "Lines",
+  "edPerfLinesHelp": "What the chart draws: the portfolio as a whole, or each of its positions in its own colour.",
+  "perfLinesPortfolio": "Whole portfolio",
+  "perfLinesPositions": "Single positions"
+}

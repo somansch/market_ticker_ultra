@@ -26,6 +26,7 @@ Typical reasons to use it:
 - **Read the news about what you hold** - the newest headlines for each instrument and for a whole portfolio, with the ones you have not seen yet counted and marked ([News](#news)).
 - **Know when the next quarterly figures are due** - the earnings date in the details, marked where it is only an estimate.
 - **A list beside its details** - a click in a table, a ticker, a portfolio or the price alerts shows the instrument in a Details card next to it; each list has its own ([Linked cards](#linked-cards)).
+- **Compare what you watch** - every instrument of a watchlist or a portfolio as a line of its change over a period, each switched off and on from the legend ([The comparison format](#the-comparison-format)).
 - **Everything from the card** - add, change and remove instruments, enter a purchase or set an alert without leaving the dashboard ([Live editing](#live-editing)).
 - **Make the card your own without YAML** - the same visual editor as the [Annuals](https://github.com/somansch/annuals) and [TomTom](https://github.com/somansch/tomtom) cards: every colour, font, symbol and background is set in the interface, no YAML and no card-mod required ([The visual editor](#the-visual-editor)).
 
@@ -70,6 +71,7 @@ That's the whole setup - everything below covers the individual features and opt
   - [The portfolio format](#the-portfolio-format)
   - [The table format](#the-table-format) - columns, starting points, portfolios as rows
   - [The price alerts format](#the-price-alerts-format)
+  - [The comparison format](#the-comparison-format) - a watchlist or a portfolio as lines
   - [Details and the pop-up](#details-and-the-pop-up)
   - [Linked cards](#linked-cards) - a click in one card, the details in another
   - [Live editing](#live-editing)
@@ -339,6 +341,7 @@ Add it the normal way - search for "Market Ticker Ultra" in the card picker - or
 | **Portfolio** | One portfolio: its shares, its performance beside its index, and its news. |
 | **Table** | Instruments - or whole portfolios - as rows, with the columns you choose. |
 | **Price alerts** | Every instrument with its limits, and where the price stands between them. |
+| **Comparison** | Every instrument as a line: its change in percent over a period. |
 
 A click on an instrument opens its details in a pop-up. **On click** can make it open the instrument's page at TradingView instead, show it in a Details card beside it ([Linked cards](#linked-cards)), or **Navigate** to a dashboard or a view of your choice. Which instruments a card shows is chosen by **Groups** - one, several or all - or one by one under **Instruments**, in your own order. **Order** sorts them as listed, by name or by today's change; a table starts sorted by name, every other format as listed.
 
@@ -368,6 +371,12 @@ The portfolio format shows one portfolio - its total in the base currency, each 
 A click on a part of the ring, the bar or a tile opens that position's details.
 
 <img src="https://raw.githubusercontent.com/somansch/market_ticker_ultra/main/docs/market-ticker-card-portfolio.jpg" alt="The portfolio format four ways: the ring, the share bar, tiles, and the list without a visualisation, once with the allocation and once with the gains" width="90%">
+
+Under the shares stands the **performance**: the portfolio's return over the period chosen as a line, the index of its group as a second one. **Lines** (Content → Performance) can be set to **Single positions**: a line for each position in the place of the portfolio's, in the colour its share has above, with each position's return in the legend. Each is measured the way the portfolio is - time-weighted, so a purchase or a sale is no gain - and a position bought within the period begins where it was bought.
+
+<img src="https://raw.githubusercontent.com/somansch/market_ticker_ultra/main/docs/market-ticker-card-portfolio-performance.jpg" alt="The performance of a portfolio over one year with a line for each of its five positions, each in its own colour and with its return in the legend" width="60%">
+
+A click on an entry of the legend switches its line off, a second one on again - the portfolio, the index or a single position. The scale follows the lines that are left. The choice holds for as long as the page is open.
 
 ### The table format
 
@@ -401,6 +410,14 @@ Under **Layout → Table**, every part of the table has its own look: the refres
 ### The price alerts format
 
 Every instrument of the card in a line: the alert symbol, its logo and name, the lower limit, a track with a mark where the price stands, and the upper limit. The symbol has three looks - no alert set, an alert set, and an alert on - and a limit that is reached takes the alert's colour. Instruments without an alert are listed too, so an alert is set from here with one click on the symbol (administrators only).
+
+### The comparison format
+
+Every instrument of the card as a line: how its price has changed since the period began, in percent - all starting at nought, so instruments at very different prices can be read against one another. The card takes a watchlist as well as a portfolio or a choice of your own under **Instruments**; what is held plays no part, and each price counts in its instrument's own currency.
+
+<img src="https://raw.githubusercontent.com/somansch/market_ticker_ultra/main/docs/market-ticker-card-comparison.gif" alt="A comparison of four car makers over one year: a line for each, the periods above them, and the legend with each one's change - a click on an entry hides its line" width="70%">
+
+Above the chart stand the periods and the legend with each instrument's change over the period. A click on an entry of the legend switches its line off, a second one on again, and the scale follows the lines that are left - the way to read a few of many. Each instrument is drawn in its own [colour](#own-logo-colour-and-tradingview-link), where it has one. The heading, the periods offered and the one the card starts with are set under Content → Performance.
 
 ### Details and the pop-up
 
@@ -449,8 +466,8 @@ The editor is the one the [Annuals card](https://github.com/somansch/annuals#cus
 | | **Content** | What an entry shows, the table's rows and columns, what the details and the portfolio show, the chart's periods and type, and the news. |
 | | **Animation** | Automatic change, effect, duration, seconds per instrument, endless loop. |
 | **Layout** | **General** | The distance to the frame, the card title, the card's and the tiles' background, the gain and loss colours, the price alert symbols, and the live editing buttons' looks. |
-| | **List** / **Portfolio** / **Price alerts** / **Table** | How each part of an entry - or of the format - looks. |
-| | **Pop-up** / **Details** | How each part of the details looks, the chart's lines included. |
+| | **List** / **Portfolio** / **Price alerts** / **Table** / **Comparison** | How each part of an entry - or of the format - looks. |
+| | **Pop-up** / **Details** | The pop-up's own background - a colour and an opacity in the place of the theme's -, and how each part of the details looks, the chart's lines included. |
 
 The editor shows only what the chosen format can use. Every row carries an **"i"** with a sentence on what it does, and the logos are credited there: *Logos by [Elbstream](https://elbstream.com)*.
 

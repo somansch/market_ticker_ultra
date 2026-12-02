@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Sfondo del pop-up",
+  "edElPopBgHelp": "Un colore e un'opacità tuoi per il pop-up dei dettagli, al posto di quelli del tema.",
+  "edPopBgEnableHelp": "Usa il colore e l'opacità qui sotto.",
+  "edPopBgColorHelp": "Colore di sfondo del pop-up. Vuoto mantiene quello del tema.",
+  "edPopBgOpacityHelp": "Quanto è coprente lo sfondo del pop-up, in percentuale. 0 è completamente trasparente.",
+  "edFormatHelp": "Come la scheda mostra i titoli: un ticker scorrevole, una riga compatta, un carosello di riquadri, i dettagli di un titolo, un portafoglio, gli avvisi di prezzo, una tabella o un confronto delle loro variazioni.",
+  "formatCompare": "Confronto",
+  "perfLineToggle": "Mostra o nascondi questa linea",
+  "edPerfLines": "Linee",
+  "edPerfLinesHelp": "Cosa disegna il grafico: il portafoglio nel suo insieme oppure ogni sua posizione nel proprio colore.",
+  "perfLinesPortfolio": "Intero portafoglio",
+  "perfLinesPositions": "Singole posizioni"
+}

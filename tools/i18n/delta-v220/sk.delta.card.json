@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pozadie vyskakovacieho okna",
+  "edElPopBgHelp": "Vlastná farba a krytie pre okno s detailmi namiesto tých z témy.",
+  "edPopBgEnableHelp": "Použije farbu a krytie nižšie.",
+  "edPopBgColorHelp": "Farba pozadia vyskakovacieho okna. Prázdne pole ponechá farbu témy.",
+  "edPopBgOpacityHelp": "Ako veľmi pozadie vyskakovacieho okna kryje, v percentách. 0 je úplne priehľadné.",
+  "edFormatHelp": "Ako karta zobrazuje inštrumenty: bežiaci ticker, kompaktný riadok, karusel dlaždíc, detaily jedného inštrumentu, portfólio, cenové upozornenia, tabuľka alebo porovnanie ich zmien.",
+  "formatCompare": "Porovnanie",
+  "perfLineToggle": "Zobraziť alebo skryť túto čiaru",
+  "edPerfLines": "Čiary",
+  "edPerfLinesHelp": "Čo graf kreslí: portfólio ako celok alebo každú jeho pozíciu vlastnou farbou.",
+  "perfLinesPortfolio": "Celé portfólio",
+  "perfLinesPositions": "Jednotlivé pozície"
+}

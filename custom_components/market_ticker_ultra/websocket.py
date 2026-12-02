@@ -43,7 +43,7 @@ from .groups import groups_of, is_portfolio
 from .holdings import CONF_LOTS, holding_from_lots, ledger_from_lots, trades_from_lots
 from .logos import ATTRIBUTION, OWN_LOGO_RENEW, OWN_LOGO_VALID, logo_url
 from .news import async_group_news, async_news
-from .performance import PERFORMANCE_RANGES, async_performance
+from .performance import PERFORMANCE_RANGES, async_compare, async_performance
 from .providers import RANGES, ProviderError
 from .tradingview import clean_own_symbol, found_symbol, tradingview_symbol
 
@@ -253,6 +253,25 @@ async def websocket_details(
 
 @websocket_api.websocket_command(
     {
+        vol.Required("type"): f"{DOMAIN}/compare",
+        vol.Required("instruments"): vol.All([str], vol.Length(min=1, max=100)),
+        vol.Required("range"): vol.In(list(PERFORMANCE_RANGES)),
+    }
+)
+@websocket_api.async_response
+async def websocket_compare(
+    hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict[str, Any]
+) -> None:
+    """The instruments named, each as its price's change over a range."""
+    coordinator = _coordinator(hass)
+    if coordinator is None:
+        connection.send_error(msg["id"], "not_found", "Not set up")
+        return
+    connection.send_result(msg["id"], await async_compare(coordinator, msg["instruments"], msg["range"]))
+
+
+@websocket_api.websocket_command(
+    {
         vol.Required("type"): f"{DOMAIN}/performance",
         vol.Required("group"): str,
         vol.Required("range"): vol.In(list(PERFORMANCE_RANGES)),
@@ -343,6 +362,7 @@ def async_register(hass: HomeAssistant) -> None:
     websocket_api.async_register_command(hass, websocket_instruments)
     websocket_api.async_register_command(hass, websocket_history)
     websocket_api.async_register_command(hass, websocket_performance)
+    websocket_api.async_register_command(hass, websocket_compare)
     websocket_api.async_register_command(hass, websocket_details)
     websocket_api.async_register_command(hass, websocket_news)
     websocket_api.async_register_command(hass, websocket_card_version)

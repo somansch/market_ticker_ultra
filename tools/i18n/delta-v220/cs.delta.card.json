@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pozadí vyskakovacího okna",
+  "edElPopBgHelp": "Vlastní barva a krytí pro vyskakovací okno s detaily, namísto těch z motivu.",
+  "edPopBgEnableHelp": "Použije barvu a krytí níže.",
+  "edPopBgColorHelp": "Barva pozadí vyskakovacího okna. Prázdné ponechá barvu motivu.",
+  "edPopBgOpacityHelp": "Jak moc pozadí vyskakovacího okna kryje, v procentech. 0 je zcela průhledné.",
+  "edFormatHelp": "Jak karta zobrazuje instrumenty: běžící pás, kompaktní řádek, karusel dlaždic, detaily jednoho instrumentu, portfolio, cenové alarmy, tabulka nebo srovnání jejich změn.",
+  "formatCompare": "Srovnání",
+  "perfLineToggle": "Zobrazit nebo skrýt tuto čáru",
+  "edPerfLines": "Čáry",
+  "edPerfLinesHelp": "Co graf kreslí: portfolio jako celek, nebo každou jeho pozici vlastní barvou.",
+  "perfLinesPortfolio": "Celé portfolio",
+  "perfLinesPositions": "Jednotlivé pozice"
+}

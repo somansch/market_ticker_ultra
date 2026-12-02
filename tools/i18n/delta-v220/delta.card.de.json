@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Pop-up-Hintergrund",
+  "edElPopBgHelp": "Eigene Farbe und Deckkraft für das Details-Pop-up, anstelle der des Themes.",
+  "edPopBgEnableHelp": "Verwendet die Farbe und die Deckkraft darunter.",
+  "edPopBgColorHelp": "Hintergrundfarbe des Pop-ups. Leer bleibt die des Themes.",
+  "edPopBgOpacityHelp": "Wie deckend der Hintergrund des Pop-ups ist, in Prozent. 0 ist vollständig transparent.",
+  "edFormatHelp": "Wie die Karte die Werte zeigt: als Laufband, kompakte Zeile, Karussell aus Kacheln, als Details eines Werts, als Depot, als Kursalarme, als Tabelle oder als Vergleich ihrer Kursänderungen.",
+  "formatCompare": "Vergleich",
+  "perfLineToggle": "Linie ein- oder ausblenden",
+  "edPerfLines": "Linien",
+  "edPerfLinesHelp": "Was das Diagramm zeichnet: das Depot als Ganzes oder jede Position in ihrer eigenen Farbe.",
+  "perfLinesPortfolio": "Depot gesamt",
+  "perfLinesPositions": "Einzelne Positionen"
+}

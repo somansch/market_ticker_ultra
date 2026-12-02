@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Fond du pop-up",
+  "edElPopBgHelp": "Une couleur et une opacité à vous pour le pop-up de détails, à la place de celles du thème.",
+  "edPopBgEnableHelp": "Utilise la couleur et l'opacité ci-dessous.",
+  "edPopBgColorHelp": "Couleur de fond du pop-up. Vide, celle du thème est conservée.",
+  "edPopBgOpacityHelp": "Le degré d'opacité du fond du pop-up, en pourcentage. 0 est entièrement transparent.",
+  "edFormatHelp": "Comment la carte affiche les instruments : un bandeau défilant, une ligne compacte, un carrousel de tuiles, les détails d'un instrument, un portefeuille, les alertes de cours, un tableau ou une comparaison de leurs variations.",
+  "formatCompare": "Comparaison",
+  "perfLineToggle": "Afficher ou masquer cette ligne",
+  "edPerfLines": "Lignes",
+  "edPerfLinesHelp": "Ce que trace le graphique : le portefeuille dans son ensemble, ou chacune de ses positions dans sa propre couleur.",
+  "perfLinesPortfolio": "Portefeuille entier",
+  "perfLinesPositions": "Positions individuelles"
+}

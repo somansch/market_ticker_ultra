@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Fondo de la ventana emergente",
+  "edElPopBgHelp": "Un color y una opacidad propios para la ventana de detalles, en lugar de los del tema.",
+  "edPopBgEnableHelp": "Usa el color y la opacidad de abajo.",
+  "edPopBgColorHelp": "Color de fondo de la ventana emergente. Vacío mantiene el del tema.",
+  "edPopBgOpacityHelp": "Cuánto cubre el fondo de la ventana emergente, en porcentaje. 0 es totalmente transparente.",
+  "edFormatHelp": "Cómo muestra la tarjeta los activos: una cinta en movimiento, una fila compacta, un carrusel de mosaicos, los detalles de un activo, una cartera, las alertas de precio, una tabla o una comparación de sus variaciones.",
+  "formatCompare": "Comparación",
+  "perfLineToggle": "Mostrar u ocultar esta línea",
+  "edPerfLines": "Líneas",
+  "edPerfLinesHelp": "Lo que dibuja el gráfico: la cartera en conjunto o cada una de sus posiciones con su propio color.",
+  "perfLinesPortfolio": "Cartera completa",
+  "perfLinesPositions": "Posiciones individuales"
+}

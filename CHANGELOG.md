@@ -2,6 +2,19 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.0
+
+An eighth format, the comparison, and more to read off the portfolio's performance. Nothing has to be changed after the update.
+
+### Added
+- **The comparison format.** Every instrument of the card as a line: how its price has changed since the period began, in percent. It takes a watchlist as well as a portfolio or a choice of your own, and what is held plays no part. Each instrument is drawn in its own colour, where it has one. See [The comparison format](README.md#the-comparison-format).
+- **Each position in the portfolio's performance.** Content → Performance → **Lines** → **Single positions** draws a line for every position in the place of the portfolio's one, in the colour its share has in the ring, with each position's return in the legend. Each is measured like the portfolio - time-weighted, so a purchase or a sale is no gain - and one bought within the period begins where it was bought. See [The portfolio format](README.md#the-portfolio-format).
+- **Lines switched off and on from the legend.** A click on an entry of the performance's legend hides its line, a second one brings it back: the portfolio, its index, or a single position - and any instrument of a comparison. The scale follows what is left. The choice holds for as long as the page is open.
+- **The pop-up's own background.** Layout → Pop-up → **Pop-up background**: a colour and an opacity for the details pop-up, in the place of the theme's - down to fully transparent.
+
+### Changed
+- **The details pop-up follows the theme's cards.** Its corners take the radius the theme gives its cards, and its background the one the theme gives them, laid over the plain card colour. Until now the corners were always 16 px and the background the plain card colour alone. A theme that sets neither sees no difference.
+
 ## v2.1.0
 
 Two ways to get to an instrument faster. Nothing has to be changed after the update.

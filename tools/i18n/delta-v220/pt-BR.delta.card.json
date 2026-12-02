@@ -1,0 +1,14 @@
+{
+  "edElPopBg": "Fundo do pop-up",
+  "edElPopBgHelp": "Uma cor e uma opacidade próprias para o pop-up de detalhes, no lugar das do tema.",
+  "edPopBgEnableHelp": "Usa a cor e a opacidade abaixo.",
+  "edPopBgColorHelp": "Cor de fundo do pop-up. Vazio mantém a do tema.",
+  "edPopBgOpacityHelp": "O quanto o fundo do pop-up é opaco, em porcentagem. 0 é totalmente transparente.",
+  "edFormatHelp": "Como o cartão mostra os ativos: um ticker em movimento, uma linha compacta, um carrossel de blocos, os detalhes de um ativo, uma carteira, os alertas de preço, uma tabela ou uma comparação das variações deles.",
+  "formatCompare": "Comparação",
+  "perfLineToggle": "Mostrar ou ocultar esta linha",
+  "edPerfLines": "Linhas",
+  "edPerfLinesHelp": "O que o gráfico desenha: a carteira como um todo ou cada uma das posições na própria cor.",
+  "perfLinesPortfolio": "Carteira inteira",
+  "perfLinesPositions": "Posições individuais"
+}
