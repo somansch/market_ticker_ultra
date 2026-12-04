@@ -2,6 +2,12 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.1
+
+### Fixed
+- **The small curve of the day could contradict the change beside it.** An entry showed a gain in percent and a curve in the loss colour - or the other way round - whenever the price stood above the close of the day before but below the first price of the day. The curve was measured against the day's first price, the percentage against the close of the day before. Both now count from the close of the day before, in the entries and in a table's day curve. The large chart in the details was right all along.
+- **The small curve ends at the price shown beside it.** The curve and the quote are fetched a few minutes apart. With a price close to the close it is measured against, the curve could end just below it while the figure showed a small gain, or the other way round - on the day's curve and on a table's week and month curves. The last point of the curve is now the price the entry shows.
+
 ## v2.2.0
 
 An eighth format, the comparison, and more to read off the portfolio's performance. Nothing has to be changed after the update.

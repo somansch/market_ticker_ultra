@@ -1,3 +1,4 @@
+<!-- ha-marketplace:exclude-start -->
 # <img src="https://raw.githubusercontent.com/somansch/market_ticker_ultra/main/custom_components/market_ticker_ultra/brand/icon.png" width="40" height="40" align="top"> Market Ticker Ultra for Home Assistant - live quotes, portfolios and news, no account, no API key
 
 [![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Default-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=market_ticker_ultra&category=Integration)
@@ -5,7 +6,7 @@
 [![License](https://img.shields.io/github/license/somansch/market_ticker_ultra?style=for-the-badge)](https://github.com/somansch/market_ticker_ultra/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/somansch/market_ticker_ultra/total?style=for-the-badge&label=Downloads)](https://github.com/somansch/market_ticker_ultra/releases)
 [![Downloads latest](https://img.shields.io/github/downloads/somansch/market_ticker_ultra/latest/total?style=for-the-badge&label=Downloads%20latest)](https://github.com/somansch/market_ticker_ultra/releases/latest)
-[![Version](https://img.shields.io/github/v/release/somansch/market_ticker_ultra?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/market_ticker_ultra/releases/latest)
+[![Version](https://img.shields.io/github/v/release/somansch/market_ticker_ultra?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/market_ticker_ultra/releases/latest) <!-- ha-marketplace:exclude-end -->
 [![Buy me a coffee](https://img.shields.io/badge/-Buy%20me%20a%20%E2%98%95%2F%F0%9F%8D%BA-ff6b6b?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/ou4lgpvlju)
 
 **Available languages:** English, Deutsch, Français, Nederlands, Polski, Español, Italiano, Português (Brasil), Русский, Svenska, 简体中文, Čeština, Norsk bokmål, Dansk, Türkçe, Slovenčina, Lietuvių, Suomi, 日本語

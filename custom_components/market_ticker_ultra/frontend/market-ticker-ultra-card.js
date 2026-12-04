@@ -19028,9 +19028,24 @@
       const history = historyOf(item.id, range).data;
       if (!history || history.bars.length < 2) return "";
       const before = history.lead && history.lead.length ? history.lead[history.lead.length - 1].c : undefined;
-      return chartSvg(history.bars.map((bar) => bar.c), {
+      // The line ends at the price the entry shows: the last bar and the
+      // quote are fetched minutes apart, and a price close to the reference
+      // could otherwise end on the other side of it than the figure says.
+      const values = history.bars.map((bar) => bar.c);
+      const same = !history.currency || !item.currency || history.currency === item.currency;
+      if (isNumber(item.price) && same) values[values.length - 1] = item.price;
+      return chartSvg(values, {
         height: 30,
-        reference: range !== "1d" ? before : isNumber(history.previousClose) ? history.previousClose : undefined,
+        // The day's: the close the entry's change is counted from, so the
+        // line and the figure beside it never disagree.
+        reference:
+          range !== "1d"
+            ? before
+            : isNumber(history.previousClose)
+              ? history.previousClose
+              : isNumber(item.previousClose)
+                ? item.previousClose
+                : before,
         lineWidth: 1.25,
       });
     }
