@@ -3,7 +3,7 @@ title: "Aiuto e contributi"
 description: "Dove segnalare un problema, come contribuire, e l'avvertenza."
 ---
 
-Se trovi un problema, apri pure una [issue](https://github.com/somansch/market_ticker_ultra/issues) e farò del mio meglio per aiutarti. Se hai qualcosa con cui contribuire, il tuo aiuto è molto apprezzato! Se vuoi aggiungere una nuova funzione, apri prima una pull request così possiamo discutere i dettagli.
+Se trovi un problema, apri pure una [issue](https://github.com/somansch/market_ticker_ultra/issues) e farò del mio meglio per aiutarti. Se hai qualcosa con cui contribuire, il tuo aiuto è molto apprezzato! Se vuoi aggiungere una nuova funzione, apri prima una issue così possiamo discutere i dettagli.
 
 ## Avvertenza
 

@@ -3,7 +3,7 @@ title: "Pagalba ir prisidėjimas"
 description: "Kur pranešti apie problemą, kaip prisidėti ir atsakomybės apribojimas."
 ---
 
-Jei radote problemą, drąsiai sukurkite [issue](https://github.com/somansch/market_ticker_ultra/issues), ir aš pasistengsiu padėti. Jei turite kuo prisidėti, jūsų pagalba labai vertinama! Jei norite pridėti naują funkciją, pirmiausia atidarykite pull request, kad galėtume aptarti detales.
+Jei radote problemą, drąsiai sukurkite [issue](https://github.com/somansch/market_ticker_ultra/issues), ir aš pasistengsiu padėti. Jei turite kuo prisidėti, jūsų pagalba labai vertinama! Jei norite pridėti naują funkciją, pirmiausia sukurkite problemos įrašą, kad galėtume aptarti detales.
 
 ## Atsakomybės apribojimas
 

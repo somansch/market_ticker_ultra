@@ -3,7 +3,7 @@ title: "Hilfe und Mitwirkung"
 description: "Wo du ein Problem meldest, wie du mitwirken kannst, und der Haftungsausschluss."
 ---
 
-Wenn du ein Problem findest, kannst du gern ein [Issue](https://github.com/somansch/market_ticker_ultra/issues) eröffnen, und ich werde mein Bestes tun, um zu helfen. Wenn du etwas beitragen möchtest, ist deine Hilfe sehr willkommen! Wenn du eine neue Funktion hinzufügen möchtest, eröffne bitte zuerst einen Pull Request, damit wir die Einzelheiten besprechen können.
+Wenn du ein Problem findest, kannst du gern ein [Issue](https://github.com/somansch/market_ticker_ultra/issues) eröffnen, und ich werde mein Bestes tun, um zu helfen. Wenn du etwas beitragen möchtest, ist deine Hilfe sehr willkommen! Wenn du eine neue Funktion hinzufügen möchtest, eröffne bitte zuerst ein Issue, damit wir die Einzelheiten besprechen können.
 
 ## Haftungsausschluss
 

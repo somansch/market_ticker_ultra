@@ -3,7 +3,7 @@ title: "Pomoc a prispievanie"
 description: "Kde nahlásiť problém, ako prispieť, a vyhlásenie o odmietnutí zodpovednosti."
 ---
 
-Ak nájdete problém, pokojne otvorte [issue](https://github.com/somansch/market_ticker_ultra/issues) a urobím, čo bude v mojich silách, aby som pomohol. Ak chcete niečím prispieť, vašu pomoc si veľmi vážim! Ak chcete pridať novú funkciu, otvorte prosím najprv pull request, aby sme mohli prebrať podrobnosti.
+Ak nájdete problém, pokojne otvorte [issue](https://github.com/somansch/market_ticker_ultra/issues) a urobím, čo bude v mojich silách, aby som pomohol. Ak chcete niečím prispieť, vašu pomoc si veľmi vážim! Ak chcete pridať novú funkciu, otvorte prosím najprv issue, aby sme mohli prebrať podrobnosti.
 
 ## Vyhlásenie o odmietnutí zodpovednosti
 

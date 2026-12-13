@@ -3,7 +3,7 @@ title: "Ayuda y contribución"
 description: "Dónde informar de un problema, cómo contribuir y el aviso legal."
 ---
 
-Si encuentras un problema, no dudes en abrir una [incidencia](https://github.com/somansch/market_ticker_ultra/issues) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda se agradece mucho! Si quieres añadir una función nueva, abre primero una pull request para que podamos hablar de los detalles.
+Si encuentras un problema, no dudes en abrir una [incidencia](https://github.com/somansch/market_ticker_ultra/issues) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda se agradece mucho! Si quieres añadir una función nueva, abre primero una incidencia para que podamos hablar de los detalles.
 
 ## Aviso legal
 

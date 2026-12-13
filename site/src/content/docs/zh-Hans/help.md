@@ -3,7 +3,7 @@ title: "帮助和贡献"
 description: "在哪里报告问题、如何贡献，以及免责声明。"
 ---
 
-如果您发现问题，欢迎提交 [issue](https://github.com/somansch/market_ticker_ultra/issues)，我会尽力帮忙。如果您有可以贡献的内容，非常感谢您的帮助！如果您想添加新功能，请先提交 pull request，以便我们讨论细节。
+如果您发现问题，欢迎提交 [issue](https://github.com/somansch/market_ticker_ultra/issues)，我会尽力帮忙。如果您有可以贡献的内容，非常感谢您的帮助！如果您想添加新功能，请先提交 issue，以便我们讨论细节。
 
 ## 免责声明
 

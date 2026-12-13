@@ -3,7 +3,7 @@ title: "Hjælp og bidrag"
 description: "Hvor du melder et problem, hvordan du bidrager, og ansvarsfraskrivelsen."
 ---
 
-Hvis du finder et problem, er du velkommen til at oprette et [issue](https://github.com/somansch/market_ticker_ultra/issues), og jeg vil gøre mit bedste for at hjælpe. Hvis du har noget at bidrage med, er din hjælp meget værdsat! Hvis du vil tilføje en ny funktion, så opret først en pull request, så vi kan tale om detaljerne.
+Hvis du finder et problem, er du velkommen til at oprette et [issue](https://github.com/somansch/market_ticker_ultra/issues), og jeg vil gøre mit bedste for at hjælpe. Hvis du har noget at bidrage med, er din hjælp meget værdsat! Hvis du vil tilføje en ny funktion, så opret først et issue, så vi kan tale om detaljerne.
 
 ## Ansvarsfraskrivelse
 

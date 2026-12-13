@@ -3,7 +3,7 @@ title: "Pomoc i współtworzenie"
 description: "Gdzie zgłosić problem, jak współtworzyć projekt i zastrzeżenie."
 ---
 
-Jeśli znajdziesz problem, śmiało otwórz [zgłoszenie](https://github.com/somansch/market_ticker_ultra/issues), a zrobię, co w mojej mocy, żeby pomóc. Jeśli masz coś do wniesienia, twoja pomoc jest bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw pull request, żebyśmy mogli omówić szczegóły.
+Jeśli znajdziesz problem, śmiało otwórz [zgłoszenie](https://github.com/somansch/market_ticker_ultra/issues), a zrobię, co w mojej mocy, żeby pomóc. Jeśli masz coś do wniesienia, twoja pomoc jest bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw zgłoszenie, żebyśmy mogli omówić szczegóły.
 
 ## Zastrzeżenie
 
