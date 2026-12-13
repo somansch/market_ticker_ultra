@@ -35,7 +35,7 @@ Typical reasons to use it:
 
 ## Quick start
 
-1. **Install** via [Marketplace (HACS)](#marketplace-hacs) (or [manually](#manual)), then restart Home Assistant.
+1. **Install** via [Marketplace (HACS)](#marketplace-hacs) (or [manually](#manual)).
 2. **Settings → Devices & Services → Add Integration → "Market Ticker Ultra"** - this sets up the shared settings: update interval, base currency, logos and sources ([First-time setup](#first-time-setup)). A first portfolio and a first watchlist are created with it.
 3. On the integration's page, click **Add instrument** on a portfolio or a watchlist, search for it, pick the listing, and enter what you hold - or nothing, to only watch it ([Adding an instrument](#adding-an-instrument)).
 4. Add the [dashboard card](#dashboard-card) - search for "Market Ticker Ultra" in the card picker, or pick one of the integration's entities and take one of the cards suggested for it.
