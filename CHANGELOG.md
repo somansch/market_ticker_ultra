@@ -2,6 +2,19 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.2
+
+No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.
+
+### Added
+- **A website with the documentation and a live demo of the card.** At [somansch.github.io/market_ticker_ultra](https://somansch.github.io/market_ticker_ultra/) you can try the card and its visual editor in the browser, in all eight formats, on a made-up market, before installing anything. The documentation moved there too, in all 19 languages of the integration.
+
+### Changed
+- **The README is short now.** It keeps the overview, the quick start and the installation, and links to the website for everything else. A new badge in the header leads there.
+
+### Fixed
+- **The README named the wrong languages for the price alerts' default texts.** It said they are English, or German on a German instance. They follow Home Assistant's language, in all 19 languages of the integration.
+
 ## v2.2.1
 
 ### Fixed
@@ -13,8 +26,8 @@ All notable changes to this integration are documented here.
 An eighth format, the comparison, and more to read off the portfolio's performance. Nothing has to be changed after the update.
 
 ### Added
-- **The comparison format.** Every instrument of the card as a line: how its price has changed since the period began, in percent. It takes a watchlist as well as a portfolio or a choice of your own, and what is held plays no part. Each instrument is drawn in its own colour, where it has one. See [The comparison format](README.md#the-comparison-format).
-- **Each position in the portfolio's performance.** Content → Performance → **Lines** → **Single positions** draws a line for every position in the place of the portfolio's one, in the colour its share has in the ring, with each position's return in the legend. Each is measured like the portfolio - time-weighted, so a purchase or a sale is no gain - and one bought within the period begins where it was bought. See [The portfolio format](README.md#the-portfolio-format).
+- **The comparison format.** Every instrument of the card as a line: how its price has changed since the period began, in percent. It takes a watchlist as well as a portfolio or a choice of your own, and what is held plays no part. Each instrument is drawn in its own colour, where it has one. See [The comparison format](https://somansch.github.io/market_ticker_ultra/docs/card-formats/#comparison).
+- **Each position in the portfolio's performance.** Content → Performance → **Lines** → **Single positions** draws a line for every position in the place of the portfolio's one, in the colour its share has in the ring, with each position's return in the legend. Each is measured like the portfolio - time-weighted, so a purchase or a sale is no gain - and one bought within the period begins where it was bought. See [The portfolio format](https://somansch.github.io/market_ticker_ultra/docs/card-portfolio/).
 - **Lines switched off and on from the legend.** A click on an entry of the performance's legend hides its line, a second one brings it back: the portfolio, its index, or a single position - and any instrument of a comparison. The scale follows what is left. The choice holds for as long as the page is open.
 - **The pop-up's own background.** Layout → Pop-up → **Pop-up background**: a colour and an opacity for the details pop-up, in the place of the theme's - down to fully transparent.
 
@@ -26,7 +39,7 @@ An eighth format, the comparison, and more to read off the portfolio's performan
 Two ways to get to an instrument faster. Nothing has to be changed after the update.
 
 ### Added
-- **Linked cards.** A click on an instrument can show it in a Details card beside it, instead of opening the pop-up: **On click → Show in Details card**, and a **Link** - a name of your choice - that the card and the Details card share. The instrument on show is marked in the card it was chosen in, and the mark follows when the Details card is stepped with its arrows. Cards with different names are different pairs, so a watchlist and a portfolio on the same view each have their own Details card. See [Linked cards](README.md#linked-cards).
+- **Linked cards.** A click on an instrument can show it in a Details card beside it, instead of opening the pop-up: **On click → Show in Details card**, and a **Link** - a name of your choice - that the card and the Details card share. The instrument on show is marked in the card it was chosen in, and the mark follows when the Details card is stepped with its arrows. Cards with different names are different pairs, so a watchlist and a portfolio on the same view each have their own Details card. See [Linked cards](https://somansch.github.io/market_ticker_ultra/docs/card/#linked-cards).
 - **A list of the instruments in the details.** The count between the arrows - "2 / 17" - opens a list of all instruments by name, in the pop-up and in the Details format: one step to any of them, where the arrows take one at a time.
 
 ## v2.0.0
@@ -34,7 +47,7 @@ Two ways to get to an instrument faster. Nothing has to be changed after the upd
 A seventh format, the table, and with it a view of all portfolios at once. Nothing has to be changed after the update: existing cards and entries keep working as they are.
 
 ### Added
-- **The table format.** Instruments as rows, with the columns you choose. Each column has a value, optionally a second value under it, and a heading of its own. 32 values to choose from: name with or without its logo, symbol, exchange, price, previous close, the day's and the 52-week range, volume, the change over the day and over the last five trading days - each as an amount and in percent -, small curves of the day, the week and the month, the price alert's symbol, the symbol for new headlines, and everything about what is held. Three starting points - Compact, Portfolio and Classic - and from the first change the columns are the card's own. A click on a heading sorts, a search field filters the rows by name or symbol, a refresh button fetches the prices again and says how long ago they were fetched, and a last line adds up the portfolio. Every figure in the gain or loss colour can stand as a pill, per column. See [The table format](README.md#the-table-format).
+- **The table format.** Instruments as rows, with the columns you choose. Each column has a value, optionally a second value under it, and a heading of its own. 32 values to choose from: name with or without its logo, symbol, exchange, price, previous close, the day's and the 52-week range, volume, the change over the day and over the last five trading days - each as an amount and in percent -, small curves of the day, the week and the month, the price alert's symbol, the symbol for new headlines, and everything about what is held. Three starting points - Compact, Portfolio and Classic - and from the first change the columns are the card's own. A click on a heading sorts, a search field filters the rows by name or symbol, a refresh button fetches the prices again and says how long ago they were fetched, and a last line adds up the portfolio. Every figure in the gain or loss colour can stand as a pill, per column. See [The table format](https://somansch.github.io/market_ticker_ultra/docs/card-table/).
 - **Portfolios as rows.** With **Rows** set to **Portfolios**, the table has one line per portfolio - positions, value, share, today's gain, the gain since the purchases and small curves of its performance - and the total of all of them. A click on a portfolio shows its instruments in the same table.
 - **Portfolios as entries of the ticker, the compact row and the carousel.** **Entries → Portfolios** shows one entry per portfolio: its value in the place of the price and today's change. A click opens the details of its first position, and the pop-up's arrows lead through the positions of that portfolio.
 - **The trend.** How the price moved with the last update - up, down or unchanged, and by how much: an arrow in a table's column, and the attributes `trend` and `trend_change` on every price sensor. It is not the change against the previous close.
