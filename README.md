@@ -488,7 +488,6 @@ The recommended way. Market Ticker Ultra is in the default list of the Marketpla
 
 1. Click the button above, or open Marketplace (HACS) in Home Assistant and search for "Market Ticker Ultra"
 2. Click **Download**
-3. Restart Home Assistant
 
 ### Manual
 
