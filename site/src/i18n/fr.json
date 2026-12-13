@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra pour Home Assistant",
+    "description": "Essayez la carte de tableau de bord de l'intégration Market Ticker Ultra pour Home Assistant : la vraie carte, alimentée par un marché inventé."
+  },
+  "nav": {
+    "label": "Sections",
+    "try": "Essayer la carte en direct",
+    "install": "Installation",
+    "theme": "Basculer entre clair et sombre",
+    "language": "Langue de cette page",
+    "docs": "Documentation"
+  },
+  "suggest": {
+    "text": "Cette page existe aussi en français.",
+    "go": "Changer",
+    "close": "Fermer"
+  },
+  "hero": {
+    "eyebrow": "Intégration pour Home Assistant",
+    "title_before": "Cours en direct, portefeuilles et actualités, ",
+    "title_em": "sur votre tableau de bord",
+    "title_after": ".",
+    "lede": "Actions, fonds, indices, devises, cryptomonnaies et métaux issus de sources publiques – sans compte ni clé API. Avec une carte qui les affiche en bandeau, en tableau, en portefeuille ou en graphique.",
+    "marketplace": "Ouvrir dans le Marketplace",
+    "reasons": [
+      [
+        "0 clé",
+        "Ni compte, ni clé API",
+        "Les cours viennent de Yahoo Finance, de Börse Frankfurt, de la Banque centrale européenne, de Kraken et de gold-api.com. Aucune de ces sources ne demande de compte ni de clé."
+      ],
+      [
+        "8 formats",
+        "Une carte pour chaque emplacement",
+        "Un bandeau défilant, une ligne compacte, un carrousel, un tableau, un portefeuille, des alertes de cours, une comparaison, ou les détails d'un instrument avec son graphique."
+      ],
+      [
+        "+ / −",
+        "Savoir ce que vous détenez",
+        "Saisissez vos achats et vos ventes, et chaque position reçoit sa valeur et sa plus-value sous forme de capteurs, avec ce que les ventes ont réalisé et ce qui a été payé en frais et en taxes."
+      ],
+      [
+        "vs indice",
+        "Des portefeuilles face à un indice",
+        "Plusieurs portefeuilles et listes de suivi, chaque portefeuille additionné dans une devise de référence et son rendement pondéré dans le temps tracé à côté d'un indice de votre choix."
+      ],
+      [
+        "≤ · ≥",
+        "Prévenu quand un cours est atteint",
+        "Des alertes de cours sous forme de capteurs binaires, annoncées sur votre téléphone, par un service de messagerie ou d'e-mail, ou lues sur un haut-parleur, avec des textes que vous écrivez vous-même."
+      ],
+      [
+        "Sans YAML",
+        "Une carte à votre image",
+        "Chaque couleur, police, symbole et fond se règle dans l'éditeur visuel de la carte. Sans YAML et sans card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Terrain d'essai",
+    "title": "Modifiez-la. Faites bouger le marché. Regardez-la suivre.",
+    "text": "À gauche se trouve l'éditeur visuel de la carte, avec toutes ses options – sans YAML et sans card-mod. Le second onglet est le marché : comment les cours évoluent aujourd'hui, si la bourse est ouverte, et ce que la carte affiche quand les sources ne répondent pas.",
+    "tab_editor": "Éditeur de la carte",
+    "tab_station": "Marché",
+    "format": "Commencer par",
+    "editor_hint": "C'est l'éditeur de la carte, tel que Home Assistant l'affiche. Les images téléversées restent dans votre navigateur.",
+    "wrong": "Ce qui se passe",
+    "market": "Le marché du jour",
+    "ha_language": "Langue de Home Assistant",
+    "tip": "Cliquez sur un instrument : ses détails s'ouvrent, avec son graphique, ses chiffres clés, sa position et ses actualités.",
+    "yaml_head": "Ce que le tableau de bord enregistre",
+    "reset": "Réinitialiser",
+    "copy": "Copier",
+    "yaml_note": "Seulement ce que vous avez modifié. Tout le reste suit les valeurs par défaut de la carte, pour qu'une version ultérieure puisse les améliorer.",
+    "note": "La carte de cette page est le fichier livré avec l'intégration. Les entreprises, l'indice, les cours, les achats et les actualités derrière elle sont inventés. Les boutons qui ajoutent et modifient des instruments depuis la carte ont besoin de Home Assistant et ne sont pas affichés ici."
+  },
+  "scenarios": {
+    "open": [
+      "Marché ouvert",
+      "La bourse est en séance et les cours sont récents."
+    ],
+    "closed": [
+      "Marché fermé",
+      "La bourse est fermée. La carte l'indique dans les détails, et les cours restent à la dernière clôture."
+    ],
+    "silent": [
+      "Sources muettes",
+      "Aucune source ne répond. Chaque instrument garde son dernier cours, et les graphiques, les chiffres clés et les actualités ne peuvent pas être récupérés."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Quatre étapes jusqu'à la carte.",
+    "steps": [
+      [
+        "Installer l'intégration",
+        "Via le Marketplace (HACS), où elle figure dans la liste par défaut, ou à la main."
+      ],
+      [
+        "Ajouter l'intégration",
+        "{settings} → {devices_services} → {add_integration} : recherchez Market Ticker Ultra et réglez l'intervalle de mise à jour, la devise de référence et les sources."
+      ],
+      [
+        "Ajouter vos instruments",
+        "Sur la page de l'intégration, ajoutez un instrument au portefeuille ou à la liste de suivi : recherchez par nom, par symbole ou par ISIN, choisissez la cotation et saisissez ce que vous détenez – ou rien, pour simplement le suivre."
+      ],
+      [
+        "Placer la carte sur un tableau de bord",
+        "{add_card} → Market Ticker Ultra. Tout ce que montre cette page se règle dans son éditeur visuel."
+      ]
+    ],
+    "docs": "Lire la documentation"
+  },
+  "foot": {
+    "unofficial": "Non officiel.",
+    "disclaimer": "Les cours proviennent de sources publiques, tels quels ; ils peuvent être différés, incomplets ou erronés, et rien ici ne constitue un conseil en investissement. Yahoo Finance, Börse Frankfurt, la Banque centrale européenne, Kraken, gold-api.com, Google News, TradingView et Elbstream n'ont aucun lien avec ce projet.",
+    "simulated": "Le marché de cette page est inventé : les entreprises, les cours et les actualités sont fictifs. Aucune donnée ne quitte votre navigateur.",
+    "more": "Autres intégrations :",
+    "more_text": "Rendez-vous sur {hub} pour découvrir mes autres intégrations.",
+    "thanks": "Si l'une de mes intégrations vous a aidé, un café ou une bière me ferait plaisir.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copié"
+  },
+  "docs": {
+    "groups": {
+      "start": "Premiers pas",
+      "features": "Fonctionnalités",
+      "entities": "Entités",
+      "automations": "Automatisations",
+      "card": "Carte de tableau de bord",
+      "help": "Aide"
+    },
+    "menu": "Documentation",
+    "on_this_page": "Sur cette page",
+    "prev": "Précédent",
+    "next": "Suivant"
+  }
+}

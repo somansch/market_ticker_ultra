@@ -239,7 +239,7 @@ One recipient that fails - a speaker switched off, a service gone - does not kee
 | `{direction}` | "at or below" or "at or above" | at or below |
 | `{change}` | The day's change in percent | -1.90 % |
 
-The defaults read *Price alert* as the title, *{name}: {price} - {direction} {limit}* as the message, and *Price alert. {name} is at {price}, {direction} {limit}.* as the announcement - in English, or in German on a German instance. An index stands in points, so its price and limit have no currency.
+The defaults read *Price alert* as the title, *{name}: {price} - {direction} {limit}* as the message, and *Price alert. {name} is at {price}, {direction} {limit}.* as the announcement - in Home Assistant's language; these are the English ones. An index stands in points, so its price and limit have no currency.
 
 ### Use in your own automations
 

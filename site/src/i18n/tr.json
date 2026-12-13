@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Home Assistant için Market Ticker Ultra",
+    "description": "Home Assistant için Market Ticker Ultra entegrasyonunun kontrol paneli kartını deneyin: gerçek kart, uydurma bir piyasayla beslenir."
+  },
+  "nav": {
+    "label": "Bölümler",
+    "try": "Kartı canlı deneyin",
+    "install": "Kurulum",
+    "theme": "Açık ve koyu arasında geçiş yap",
+    "language": "Bu sayfanın dili",
+    "docs": "Belgeler"
+  },
+  "suggest": {
+    "text": "Bu sayfa Türkçe olarak da mevcut.",
+    "go": "Geç",
+    "close": "Kapat"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant entegrasyonu",
+    "title_before": "Canlı fiyatlar, portföyler ve haberler, ",
+    "title_em": "kontrol panelinizde",
+    "title_after": ".",
+    "lede": "Hisse senetleri, fonlar, endeksler, dövizler, kripto paralar ve metaller, herkese açık kaynaklardan – hesap yok, API anahtarı yok. Onları kayan şerit, tablo, portföy veya grafik olarak gösteren bir kartla.",
+    "marketplace": "Marketplace'te aç",
+    "reasons": [
+      [
+        "0 anahtar",
+        "Hesap yok, API anahtarı yok",
+        "Fiyatlar Yahoo Finance, Börse Frankfurt, Avrupa Merkez Bankası, Kraken ve gold-api.com'dan gelir. Hiçbiri hesap veya anahtar istemez."
+      ],
+      [
+        "8 biçim",
+        "Her yer için tek kart",
+        "Bir kayan şerit, kompakt bir satır, bir karusel, bir tablo, bir portföy, fiyat alarmları, bir karşılaştırma ya da tek bir enstrümanın grafiğiyle birlikte ayrıntıları."
+      ],
+      [
+        "+ / −",
+        "Elinizde ne olduğunu bilin",
+        "Alışlarınızı ve satışlarınızı girin; her pozisyon değerini ve kârını sensör olarak alır, satışların gerçekleştirdiği kâr ile ödenen ücret ve vergilerle birlikte."
+      ],
+      [
+        "endekse karşı",
+        "Portföyler bir endeksin yanında",
+        "Birden çok portföy ve izleme listesi; her portföy tek bir temel para biriminde toplanır ve zaman ağırlıklı getirisi seçtiğiniz bir endeksin yanında çizilir."
+      ],
+      [
+        "≤ · ≥",
+        "Bir fiyata ulaşıldığında haberiniz olur",
+        "İkili sensör olarak fiyat alarmları; telefonunuzda, bir mesajlaşma veya e-posta hizmetiyle bildirilir ya da bir hoparlörde sesli okunur, metinlerini kendiniz yazarsınız."
+      ],
+      [
+        "YAML yok",
+        "Kartı kendinize göre uyarlayın",
+        "Her renk, yazı tipi, simge ve arka plan kartın görsel düzenleyicisinde ayarlanır. YAML ve card-mod gerekmez."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Deneme alanı",
+    "title": "Değiştirin. Piyasayı oynatın. Kartın izlediğini görün.",
+    "text": "Solda kartın kendi görsel düzenleyicisi var, sahip olduğu her seçenekle – YAML ve card-mod olmadan. İkinci sekme piyasadır: fiyatların bugün nasıl hareket ettiği, borsanın açık olup olmadığı ve kaynaklar yanıt vermediğinde kartın ne gösterdiği.",
+    "tab_editor": "Kart düzenleyicisi",
+    "tab_station": "Piyasa",
+    "format": "Şununla başla",
+    "editor_hint": "Bu, kartın kendi düzenleyicisidir, Home Assistant'ın gösterdiği gibi. Yüklenen görseller tarayıcınızda kalır.",
+    "wrong": "Neler oluyor",
+    "market": "Bugünkü piyasa",
+    "ha_language": "Home Assistant'ın dili",
+    "tip": "Bir enstrümana tıklayın: grafiği, temel verileri, pozisyonu ve haberleriyle ayrıntıları açılır.",
+    "yaml_head": "Kontrol panelinin sakladığı",
+    "reset": "Sıfırla",
+    "copy": "Kopyala",
+    "yaml_note": "Yalnızca değiştirdikleriniz. Geri kalan her şey kartın varsayılanlarını izler; böylece sonraki bir sürüm onları iyileştirebilir.",
+    "note": "Bu sayfadaki kart, entegrasyonla birlikte gelen dosyadır. Arkasındaki şirketler, endeks, fiyatlar, alışlar ve haberler uydurmadır. Karttan enstrüman ekleyen ve değiştiren düğmeler Home Assistant gerektirir ve burada gösterilmez."
+  },
+  "scenarios": {
+    "open": [
+      "Piyasa açık",
+      "Borsada işlem yapılıyor ve fiyatlar güncel."
+    ],
+    "closed": [
+      "Piyasa kapalı",
+      "Borsa kapalı. Kart bunu ayrıntılarda belirtir ve fiyatlar son kapanışta durur."
+    ],
+    "silent": [
+      "Kaynaklar sessiz",
+      "Hiçbir kaynak yanıt vermiyor. Her enstrüman son fiyatını korur; grafikler, temel veriler ve haberler alınamaz."
+    ]
+  },
+  "install": {
+    "eyebrow": "Kurulum",
+    "title": "Karta dört adım.",
+    "steps": [
+      [
+        "Entegrasyonu kurun",
+        "Varsayılan listede yer aldığı Marketplace (HACS) üzerinden ya da elle."
+      ],
+      [
+        "Entegrasyonu ekleyin",
+        "{settings} → {devices_services} → {add_integration}: Market Ticker Ultra'yı arayın ve güncelleme aralığını, temel para birimini ve kaynakları belirleyin."
+      ],
+      [
+        "Enstrümanlarınızı ekleyin",
+        "Entegrasyonun sayfasında portföye veya izleme listesine bir enstrüman ekleyin: ada, sembole veya ISIN'e göre arayın, kotasyonu seçin ve elinizde ne olduğunu girin – ya da yalnızca izlemek için hiçbir şey girmeyin."
+      ],
+      [
+        "Kartı bir kontrol paneline koyun",
+        "{add_card} → Market Ticker Ultra. Bu sayfadaki her şey kartın görsel düzenleyicisinde ayarlanır."
+      ]
+    ],
+    "docs": "Belgeleri okuyun"
+  },
+  "foot": {
+    "unofficial": "Resmi değildir.",
+    "disclaimer": "Fiyatlar herkese açık kaynaklardan olduğu gibi gelir; gecikmeli, eksik veya yanlış olabilir ve buradaki hiçbir şey yatırım tavsiyesi değildir. Yahoo Finance, Börse Frankfurt, Avrupa Merkez Bankası, Kraken, gold-api.com, Google News, TradingView ve Elbstream'in bu projeyle bir bağlantısı yoktur.",
+    "simulated": "Bu sayfadaki piyasa uydurmadır: şirketler, fiyatlar ve haberler hayal ürünüdür. Hiçbir veri tarayıcınızdan çıkmaz.",
+    "more": "Diğer entegrasyonlar:",
+    "more_text": "Diğer entegrasyonlarımı keşfetmek için {hub} sayfasına göz atın.",
+    "thanks": "Entegrasyonlarımdan biri işinize yaradıysa bir kahve ya da bira beni sevindirir.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopyalandı"
+  },
+  "docs": {
+    "groups": {
+      "start": "Başlarken",
+      "features": "Özellikler",
+      "entities": "Varlıklar",
+      "automations": "Otomasyonlar",
+      "card": "Kontrol paneli kartı",
+      "help": "Yardım"
+    },
+    "menu": "Belgeler",
+    "on_this_page": "Bu sayfada",
+    "prev": "Önceki",
+    "next": "Sonraki"
+  }
+}

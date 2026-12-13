@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra dla Home Assistant",
+    "description": "Wypróbuj kartę dashboardu integracji Market Ticker Ultra dla Home Assistant: prawdziwą kartę, zasilaną przez zmyślony rynek."
+  },
+  "nav": {
+    "label": "Sekcje",
+    "try": "Wypróbuj kartę na żywo",
+    "install": "Instalacja",
+    "theme": "Przełącz między jasnym a ciemnym",
+    "language": "Język tej strony",
+    "docs": "Dokumentacja"
+  },
+  "suggest": {
+    "text": "Ta strona jest dostępna także po polsku.",
+    "go": "Przełącz",
+    "close": "Zamknij"
+  },
+  "hero": {
+    "eyebrow": "Integracja dla Home Assistant",
+    "title_before": "Notowania na żywo, portfele i wiadomości, ",
+    "title_em": "na twoim dashboardzie",
+    "title_after": ".",
+    "lede": "Akcje, fundusze, indeksy, waluty, kryptowaluty i metale z publicznych źródeł – bez konta i bez klucza API. Z kartą, która pokazuje je jako pasek, tabelę, portfel lub wykres.",
+    "marketplace": "Otwórz w Marketplace",
+    "reasons": [
+      [
+        "0 kluczy",
+        "Bez konta, bez klucza API",
+        "Notowania pochodzą z Yahoo Finance, Börse Frankfurt, Europejskiego Banku Centralnego, Kraken i gold-api.com. Żadne z tych źródeł nie wymaga konta ani klucza."
+      ],
+      [
+        "8 formatów",
+        "Jedna karta na każde miejsce",
+        "Przewijany pasek, wiersz kompaktowy, karuzela, tabela, portfel, alerty cenowe, porównanie albo szczegóły jednego instrumentu z jego wykresem."
+      ],
+      [
+        "+ / −",
+        "Wiedz, co posiadasz",
+        "Wpisz swoje zakupy i sprzedaże, a każda pozycja dostanie wartość i zysk jako sensory, razem z tym, co zrealizowały sprzedaże i ile zapłacono opłat i podatków."
+      ],
+      [
+        "vs. indeks",
+        "Portfele obok indeksu",
+        "Kilka portfeli i list obserwowanych, każdy portfel zsumowany w jednej walucie bazowej, a jego stopa zwrotu ważona czasem narysowana obok wybranego przez ciebie indeksu."
+      ],
+      [
+        "≤ · ≥",
+        "Wiadomość, gdy cena zostanie osiągnięta",
+        "Alerty cenowe jako sensory binarne, ogłaszane na telefonie, przez komunikator lub usługę pocztową albo odczytywane na głośniku, z tekstami, które piszesz samodzielnie."
+      ],
+      [
+        "Bez YAML",
+        "Dostosuj kartę do siebie",
+        "Każdy kolor, czcionkę, symbol i tło ustawia się w edytorze wizualnym karty. Bez YAML i bez card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Plac zabaw",
+    "title": "Zmień ją. Porusz rynkiem. Patrz, jak za nim podąża.",
+    "text": "Po lewej jest własny edytor wizualny karty ze wszystkimi jej opcjami – bez YAML i bez card-mod. Druga karta to rynek: jak dziś poruszają się ceny, czy giełda jest otwarta i co pokazuje karta, gdy źródła nie odpowiadają.",
+    "tab_editor": "Edytor karty",
+    "tab_station": "Rynek",
+    "format": "Zacznij od",
+    "editor_hint": "To własny edytor karty, taki, jakim pokazuje go Home Assistant. Przesłane obrazy zostają w twojej przeglądarce.",
+    "wrong": "Co się dzieje",
+    "market": "Dzisiejszy rynek",
+    "ha_language": "Język Home Assistant",
+    "tip": "Kliknij instrument: otwierają się jego szczegóły z wykresem, kluczowymi danymi, pozycją i wiadomościami.",
+    "yaml_head": "Co zapisuje dashboard",
+    "reset": "Resetuj",
+    "copy": "Kopiuj",
+    "yaml_note": "Tylko to, co zmienisz. Cała reszta wynika z ustawień domyślnych karty, więc późniejsza wersja może je ulepszyć.",
+    "note": "Karta na tej stronie to plik, który dostarcza integracja. Spółki, indeks, ceny, zakupy i wiadomości, które za nią stoją, są zmyślone. Przyciski, które dodają i zmieniają instrumenty z poziomu karty, wymagają Home Assistant i nie są tutaj pokazane."
+  },
+  "scenarios": {
+    "open": [
+      "Rynek otwarty",
+      "Giełda prowadzi handel, a notowania są świeże."
+    ],
+    "closed": [
+      "Rynek zamknięty",
+      "Giełda jest zamknięta. Karta informuje o tym w szczegółach, a ceny stoją na ostatnim zamknięciu."
+    ],
+    "silent": [
+      "Źródła milczą",
+      "Żadne źródło nie odpowiada. Każdy instrument zachowuje ostatnie notowanie, a wykresów, kluczowych danych i wiadomości nie da się pobrać."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalacja",
+    "title": "Cztery kroki do karty.",
+    "steps": [
+      [
+        "Zainstaluj integrację",
+        "Przez Marketplace (HACS), gdzie jest na liście domyślnej, albo ręcznie."
+      ],
+      [
+        "Dodaj integrację",
+        "{settings} → {devices_services} → {add_integration}: wyszukaj Market Ticker Ultra i ustaw interwał aktualizacji, walutę bazową i źródła."
+      ],
+      [
+        "Dodaj swoje instrumenty",
+        "Na stronie integracji dodaj instrument do portfela lub listy obserwowanych: szukaj po nazwie, symbolu lub ISIN, wybierz notowanie i wpisz, co posiadasz – albo nic, aby tylko go obserwować."
+      ],
+      [
+        "Umieść kartę na dashboardzie",
+        "{add_card} → Market Ticker Ultra. Wszystko, co widzisz na tej stronie, ustawia się w jej edytorze wizualnym."
+      ]
+    ],
+    "docs": "Przeczytaj dokumentację"
+  },
+  "foot": {
+    "unofficial": "Nieoficjalne.",
+    "disclaimer": "Ceny pochodzą z publicznych źródeł w takiej postaci, w jakiej są; mogą być opóźnione, niepełne lub błędne i nic tutaj nie jest poradą inwestycyjną. Yahoo Finance, Börse Frankfurt, Europejski Bank Centralny, Kraken, gold-api.com, Google News, TradingView i Elbstream nie są powiązane z tym projektem.",
+    "simulated": "Rynek na tej stronie jest zmyślony: spółki, ceny i wiadomości są wymyślone. Żadne dane nie opuszczają twojej przeglądarki.",
+    "more": "Więcej integracji:",
+    "more_text": "Zajrzyj na {hub}, aby poznać moje pozostałe integracje.",
+    "thanks": "Jeśli któraś z moich integracji ci pomogła, ucieszy mnie kawa albo piwo.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Skopiowano"
+  },
+  "docs": {
+    "groups": {
+      "start": "Pierwsze kroki",
+      "features": "Funkcje",
+      "entities": "Encje",
+      "automations": "Automatyzacje",
+      "card": "Karta dashboardu",
+      "help": "Pomoc"
+    },
+    "menu": "Dokumentacja",
+    "on_this_page": "Na tej stronie",
+    "prev": "Wstecz",
+    "next": "Dalej"
+  }
+}

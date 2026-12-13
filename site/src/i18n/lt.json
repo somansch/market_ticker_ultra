@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra, skirta Home Assistant",
+    "description": "Išbandykite Home Assistant integracijos Market Ticker Ultra prietaisų skydelio kortelę: tikrą kortelę, kuriai duomenis teikia išgalvota rinka."
+  },
+  "nav": {
+    "label": "Skyriai",
+    "try": "Išbandyti kortelę gyvai",
+    "install": "Diegimas",
+    "theme": "Perjungti šviesų ir tamsų režimą",
+    "language": "Šio puslapio kalba",
+    "docs": "Dokumentacija"
+  },
+  "suggest": {
+    "text": "Šis puslapis yra ir lietuvių kalba.",
+    "go": "Perjungti",
+    "close": "Uždaryti"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant integracija",
+    "title_before": "Tiesioginiai kursai, portfeliai ir naujienos ",
+    "title_em": "jūsų prietaisų skydelyje",
+    "title_after": ".",
+    "lede": "Akcijos, fondai, indeksai, valiutos, kriptovaliutos ir metalai iš viešų šaltinių – be paskyros ir be API rakto. Su kortele, kuri juos rodo kaip bėgančią eilutę, lentelę, portfelį arba grafiką.",
+    "marketplace": "Atidaryti Marketplace",
+    "reasons": [
+      [
+        "0 raktų",
+        "Be paskyros, be API rakto",
+        "Kursai gaunami iš Yahoo Finance, Börse Frankfurt, Europos Centrinio Banko, Kraken ir gold-api.com. Nė vienam iš jų nereikia paskyros ar rakto."
+      ],
+      [
+        "8 formatai",
+        "Viena kortelė kiekvienai vietai",
+        "Bėganti eilutė, kompaktiška eilutė, karuselė, lentelė, portfelis, kainos įspėjimai, palyginimas arba vienos priemonės išsami informacija su grafiku."
+      ],
+      [
+        "+ / −",
+        "Žinokite, ką turite",
+        "Įveskite savo pirkimus ir pardavimus, ir kiekviena pozicija gaus savo vertę ir pelną kaip jutiklius, kartu su tuo, kas realizuota pardavimais ir kiek sumokėta komisinių bei mokesčių."
+      ],
+      [
+        "su indeksu",
+        "Portfeliai šalia indekso",
+        "Keli portfeliai ir stebimų sąrašai, kiekvienas portfelis susumuojamas viena bazine valiuta, o jo laiku svertinė grąža braižoma šalia jūsų pasirinkto indekso."
+      ],
+      [
+        "≤ · ≥",
+        "Pranešama, kai kaina pasiekta",
+        "Kainos įspėjimai kaip dvejetainiai jutikliai, apie kuriuos pranešama į telefoną, per pokalbių programą ar el. pašto paslaugą arba kurie perskaitomi per garsiakalbį, su jūsų pačių parašytais tekstais."
+      ],
+      [
+        "Be YAML",
+        "Pritaikykite kortelę sau",
+        "Kiekviena spalva, šriftas, simbolis ir fonas nustatomi kortelės vizualiajame redaktoriuje. Nereikia nei YAML, nei card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Bandymų aikštelė",
+    "title": "Keiskite ją. Judinkite rinką. Stebėkite, kaip ji seka.",
+    "text": "Kairėje yra pačios kortelės vizualusis redaktorius su visomis jos parinktimis – be YAML ir be card-mod. Antrasis skirtukas yra rinka: kaip šiandien juda kainos, ar birža atvira ir ką kortelė rodo, kai šaltiniai neatsako.",
+    "tab_editor": "Kortelės redaktorius",
+    "tab_station": "Rinka",
+    "format": "Pradėti nuo",
+    "editor_hint": "Tai pačios kortelės redaktorius, toks, kokį jį rodo Home Assistant. Įkelti paveikslėliai lieka jūsų naršyklėje.",
+    "wrong": "Kas vyksta",
+    "market": "Šiandienos rinka",
+    "ha_language": "Home Assistant kalba",
+    "tip": "Spustelėkite priemonę: atsivers jos išsami informacija su grafiku, pagrindiniais rodikliais, pozicija ir naujienomis.",
+    "yaml_head": "Ką išsaugo prietaisų skydelis",
+    "reset": "Atkurti",
+    "copy": "Kopijuoti",
+    "yaml_note": "Tik tai, ką pakeitėte. Visa kita atitinka kortelės numatytąsias reikšmes, todėl vėlesnė versija gali jas patobulinti.",
+    "note": "Šio puslapio kortelė yra tas pats failas, kurį pateikia integracija. Įmonės, indeksas, kainos, pirkimai ir naujienos už jos yra išgalvoti. Mygtukams, kuriais priemonės pridedamos ir keičiamos iš kortelės, reikia Home Assistant, todėl čia jie nerodomi."
+  },
+  "scenarios": {
+    "open": [
+      "Rinka atvira",
+      "Biržoje prekiaujama, o kursai švieži."
+    ],
+    "closed": [
+      "Rinka uždaryta",
+      "Birža uždaryta. Kortelė tai nurodo išsamioje informacijoje, o kainos lieka paskutinio uždarymo."
+    ],
+    "silent": [
+      "Šaltiniai tyli",
+      "Neatsako nė vienas šaltinis. Kiekviena priemonė išlaiko paskutinį kursą, o grafikų, pagrindinių rodiklių ir naujienų gauti nepavyksta."
+    ]
+  },
+  "install": {
+    "eyebrow": "Diegimas",
+    "title": "Keturi žingsniai iki kortelės.",
+    "steps": [
+      [
+        "Įdiekite integraciją",
+        "Per Marketplace (HACS), kur ji yra numatytajame sąraše, arba rankiniu būdu."
+      ],
+      [
+        "Pridėkite integraciją",
+        "{settings} → {devices_services} → {add_integration}: suraskite Market Ticker Ultra ir nustatykite atnaujinimo intervalą, bazinę valiutą ir šaltinius."
+      ],
+      [
+        "Pridėkite savo priemones",
+        "Integracijos puslapyje pridėkite priemonę į portfelį arba stebimų sąrašą: ieškokite pagal pavadinimą, simbolį arba ISIN, pasirinkite kotiravimą ir įveskite, ką turite – arba nieko, kad ją tik stebėtumėte."
+      ],
+      [
+        "Įdėkite kortelę į prietaisų skydelį",
+        "{add_card} → Market Ticker Ultra. Viskas, kas yra šiame puslapyje, nustatoma jos vizualiajame redaktoriuje."
+      ]
+    ],
+    "docs": "Skaityti dokumentaciją"
+  },
+  "foot": {
+    "unofficial": "Neoficialu.",
+    "disclaimer": "Kainos gaunamos iš viešų šaltinių tokios, kokios yra; jos gali būti pavėluotos, neišsamios ar klaidingos, ir niekas čia nėra investavimo patarimas. Yahoo Finance, Börse Frankfurt, Europos Centrinis Bankas, Kraken, gold-api.com, Google News, TradingView ir Elbstream nėra susiję su šiuo projektu.",
+    "simulated": "Šio puslapio rinka yra išgalvota: įmonės, kainos ir naujienos sugalvotos. Jokie duomenys nepalieka jūsų naršyklės.",
+    "more": "Daugiau integracijų:",
+    "more_text": "Užsukite į {hub} ir susipažinkite su kitomis mano integracijomis.",
+    "thanks": "Jei kuri nors mano integracija jums padėjo, džiaugčiausi kava ar alumi.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Nukopijuota"
+  },
+  "docs": {
+    "groups": {
+      "start": "Pradžia",
+      "features": "Funkcijos",
+      "entities": "Subjektai",
+      "automations": "Automatizavimai",
+      "card": "Prietaisų skydelio kortelė",
+      "help": "Pagalba"
+    },
+    "menu": "Dokumentacija",
+    "on_this_page": "Šiame puslapyje",
+    "prev": "Ankstesnis",
+    "next": "Kitas"
+  }
+}

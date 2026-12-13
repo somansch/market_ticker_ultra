@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra pre Home Assistant",
+    "description": "Vyskúšajte kartu panela z integrácie Market Ticker Ultra pre Home Assistant: skutočnú kartu, ktorej údaje dodáva vymyslený trh."
+  },
+  "nav": {
+    "label": "Sekcie",
+    "try": "Vyskúšať kartu naživo",
+    "install": "Inštalácia",
+    "theme": "Prepnúť medzi svetlým a tmavým vzhľadom",
+    "language": "Jazyk tejto stránky",
+    "docs": "Dokumentácia"
+  },
+  "suggest": {
+    "text": "Táto stránka je dostupná aj v slovenčine.",
+    "go": "Prepnúť",
+    "close": "Zavrieť"
+  },
+  "hero": {
+    "eyebrow": "Integrácia pre Home Assistant",
+    "title_before": "Živé kurzy, portfóliá a správy, ",
+    "title_em": "na vašom paneli",
+    "title_after": ".",
+    "lede": "Akcie, fondy, indexy, meny, kryptomeny a kovy z verejných zdrojov – bez účtu a bez API kľúča. S kartou, ktorá ich zobrazí ako ticker, tabuľku, portfólio alebo graf.",
+    "marketplace": "Otvoriť v Marketplace",
+    "reasons": [
+      [
+        "0 kľúčov",
+        "Bez účtu, bez API kľúča",
+        "Kurzy pochádzajú z Yahoo Finance, Börse Frankfurt, Európskej centrálnej banky, Kraken a gold-api.com. Žiadny z týchto zdrojov nepotrebuje účet ani kľúč."
+      ],
+      [
+        "8 formátov",
+        "Jedna karta na každé miesto",
+        "Bežiaci ticker, kompaktný riadok, karusel, tabuľka, portfólio, cenové upozornenia, porovnanie alebo detaily jedného inštrumentu s jeho grafom."
+      ],
+      [
+        "+ / −",
+        "Vedieť, čo vlastníte",
+        "Zadajte svoje nákupy a predaje a každá pozícia dostane hodnotu a zisk ako senzory, spolu s tým, čo predaje realizovali a čo sa zaplatilo na poplatkoch a daniach."
+      ],
+      [
+        "vs. index",
+        "Portfóliá vedľa indexu",
+        "Viacero portfólií a zoznamov sledovaných, každé portfólio sčítané v jednej základnej mene a jeho časovo vážený výnos nakreslený vedľa indexu podľa vášho výberu."
+      ],
+      [
+        "≤ · ≥",
+        "Správa, keď cena dosiahne limit",
+        "Cenové upozornenia ako binárne senzory, oznámené na telefón, cez komunikátor alebo e-mailovú službu alebo prečítané na reproduktore, s textami, ktoré si napíšete sami."
+      ],
+      [
+        "Bez YAML",
+        "Prispôsobte si kartu",
+        "Každá farba, písmo, symbol a pozadie sa nastavuje vo vizuálnom editore karty. Bez YAML a bez card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Ihrisko",
+    "title": "Zmeňte ju. Pohnite trhom. Sledujte, ako sa prispôsobí.",
+    "text": "Vľavo je vlastný vizuálny editor karty so všetkými možnosťami, ktoré má – bez YAML a bez card-mod. Druhá záložka je trh: ako sa dnes hýbu ceny, či je burza otvorená a čo karta zobrazí, keď zdroje neodpovedajú.",
+    "tab_editor": "Editor karty",
+    "tab_station": "Trh",
+    "format": "Začať s",
+    "editor_hint": "Toto je vlastný editor karty tak, ako ho zobrazuje Home Assistant. Nahrané obrázky zostávajú vo vašom prehliadači.",
+    "wrong": "Čo sa práve deje",
+    "market": "Dnešný trh",
+    "ha_language": "Jazyk Home Assistant",
+    "tip": "Kliknite na inštrument: otvoria sa jeho detaily s grafom, kľúčovými ukazovateľmi, pozíciou a správami.",
+    "yaml_head": "Čo si panel ukladá",
+    "reset": "Obnoviť",
+    "copy": "Kopírovať",
+    "yaml_note": "Iba to, čo ste zmenili. Všetko ostatné sa riadi predvolenými hodnotami karty, takže ich neskoršia verzia môže vylepšiť.",
+    "note": "Karta na tejto stránke je súbor, ktorý integrácia dodáva. Spoločnosti, index, ceny, nákupy a správy za ňou sú vymyslené. Tlačidlá, ktorými sa inštrumenty pridávajú a menia priamo z karty, potrebujú Home Assistant a tu sa nezobrazujú."
+  },
+  "scenarios": {
+    "open": [
+      "Trh otvorený",
+      "Na burze sa obchoduje a kurzy sú čerstvé."
+    ],
+    "closed": [
+      "Trh zatvorený",
+      "Burza je zatvorená. Karta to uvádza v detailoch a ceny zostávajú na poslednom závere."
+    ],
+    "silent": [
+      "Zdroje mlčia",
+      "Žiadny zdroj neodpovedá. Každý inštrument si ponechá posledný kurz a grafy, kľúčové ukazovatele a správy sa nedajú načítať."
+    ]
+  },
+  "install": {
+    "eyebrow": "Inštalácia",
+    "title": "Štyri kroky ku karte.",
+    "steps": [
+      [
+        "Nainštalujte integráciu",
+        "Cez Marketplace (HACS), kde je v predvolenom zozname, alebo ručne."
+      ],
+      [
+        "Pridajte integráciu",
+        "{settings} → {devices_services} → {add_integration}: vyhľadajte Market Ticker Ultra a nastavte interval aktualizácie, základnú menu a zdroje."
+      ],
+      [
+        "Pridajte svoje inštrumenty",
+        "Na stránke integrácie pridajte inštrument do portfólia alebo do zoznamu sledovaných: hľadajte podľa názvu, symbolu alebo ISIN, vyberte kótovanie a zadajte, čo držíte – alebo nič, ak ho chcete iba sledovať."
+      ],
+      [
+        "Umiestnite kartu na panel",
+        "{add_card} → Market Ticker Ultra. Všetko na tejto stránke sa nastavuje v jej vizuálnom editore."
+      ]
+    ],
+    "docs": "Prečítať dokumentáciu"
+  },
+  "foot": {
+    "unofficial": "Neoficiálne.",
+    "disclaimer": "Ceny pochádzajú z verejných zdrojov tak, ako sú; môžu byť oneskorené, neúplné alebo nesprávne a nič tu nie je investičné poradenstvo. Yahoo Finance, Börse Frankfurt, Európska centrálna banka, Kraken, gold-api.com, Google News, TradingView a Elbstream nie sú s týmto projektom nijako spojené.",
+    "simulated": "Trh na tejto stránke je vymyslený: spoločnosti, ceny aj správy sú vymyslené. Žiadne údaje neopúšťajú váš prehliadač.",
+    "more": "Ďalšie integrácie:",
+    "more_text": "Pozrite si {hub} a preskúmajte moje ďalšie integrácie.",
+    "thanks": "Ak vám niektorá z mojich integrácií pomohla, poteší ma káva alebo pivo.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Skopírované"
+  },
+  "docs": {
+    "groups": {
+      "start": "Začíname",
+      "features": "Funkcie",
+      "entities": "Entity",
+      "automations": "Automatizácie",
+      "card": "Karta panela",
+      "help": "Pomoc"
+    },
+    "menu": "Dokumentácia",
+    "on_this_page": "Na tejto stránke",
+    "prev": "Predchádzajúce",
+    "next": "Ďalšie"
+  }
+}

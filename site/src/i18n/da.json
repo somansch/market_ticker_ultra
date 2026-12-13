@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra til Home Assistant",
+    "description": "Prøv kortet til betjeningspanelet fra integrationen Market Ticker Ultra til Home Assistant: det rigtige kort, fodret af et opdigtet marked."
+  },
+  "nav": {
+    "label": "Afsnit",
+    "try": "Prøv kortet live",
+    "install": "Installation",
+    "theme": "Skift mellem lyst og mørkt",
+    "language": "Sprog på denne side",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Denne side findes også på dansk.",
+    "go": "Skift",
+    "close": "Luk"
+  },
+  "hero": {
+    "eyebrow": "Integration til Home Assistant",
+    "title_before": "Livekurser, porteføljer og nyheder, ",
+    "title_em": "på dit betjeningspanel",
+    "title_after": ".",
+    "lede": "Aktier, fonde, indeks, valutaer, kryptovalutaer og metaller fra offentlige kilder – ingen konto og ingen API-nøgle. Med et kort, der viser dem som ticker, tabel, portefølje eller graf.",
+    "marketplace": "Åbn i Marketplace",
+    "reasons": [
+      [
+        "0 nøgler",
+        "Ingen konto, ingen API-nøgle",
+        "Kurserne kommer fra Yahoo Finance, Börse Frankfurt, ECB, Kraken og gold-api.com. Ingen af dem kræver en konto eller en nøgle."
+      ],
+      [
+        "8 formater",
+        "Ét kort til ethvert sted",
+        "En løbende ticker, en kompakt række, en karrusel, en tabel, en portefølje, kursalarmer, en sammenligning eller ét instruments detaljer med dets graf."
+      ],
+      [
+        "+ / −",
+        "Vid, hvad du ejer",
+        "Indtast dine køb og salg, og hver position får sin værdi og gevinst som sensorer, med det, salg har realiseret, og det, der er betalt i gebyrer og skat."
+      ],
+      [
+        "mod indeks",
+        "Porteføljer ved siden af et indeks",
+        "Flere porteføljer og watchlists, hver portefølje lagt sammen i én basisvaluta og dens tidsvægtede afkast tegnet ved siden af et indeks efter eget valg."
+      ],
+      [
+        "≤ · ≥",
+        "Få besked, når en kurs er nået",
+        "Kursalarmer som binære sensorer, meldt på din telefon, via en beskedtjeneste eller mailtjeneste eller læst op på en højttaler, med tekster, du selv skriver."
+      ],
+      [
+        "Ingen YAML",
+        "Gør kortet til dit eget",
+        "Hver farve, skrift, hvert symbol og hver baggrund indstilles i kortets visuelle editor. Ingen YAML og ingen card-mod nødvendig."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Legeplads",
+    "title": "Lav det om. Flyt markedet. Se det følge med.",
+    "text": "Til venstre er kortets egen visuelle editor med alle dens muligheder – ingen YAML og ingen card-mod. Den anden fane er markedet: hvordan kurserne bevæger sig i dag, om børsen er åben, og hvad kortet viser, når kilderne ikke svarer.",
+    "tab_editor": "Korteditor",
+    "tab_station": "Marked",
+    "format": "Begynd med",
+    "editor_hint": "Dette er kortets egen editor, sådan som Home Assistant viser den. Uploadede billeder bliver i din browser.",
+    "wrong": "Hvad der sker",
+    "market": "Dagens marked",
+    "ha_language": "Home Assistants sprog",
+    "tip": "Klik på et instrument: dets detaljer åbner, med graf, nøgletal, position og nyheder.",
+    "yaml_head": "Hvad betjeningspanelet gemmer",
+    "reset": "Nulstil",
+    "copy": "Kopiér",
+    "yaml_note": "Kun det, du har ændret. Alt andet følger kortets standarder, så en senere version kan forbedre dem.",
+    "note": "Kortet på denne side er den fil, integrationen leveres med. Selskaberne, indekset, kurserne, købene og nyhederne bag det er opdigtede. Knapperne, der tilføjer og ændrer instrumenter fra kortet, kræver Home Assistant og vises ikke her."
+  },
+  "scenarios": {
+    "open": [
+      "Marked åbent",
+      "Børsen handler, og kurserne er friske."
+    ],
+    "closed": [
+      "Marked lukket",
+      "Børsen er lukket. Kortet siger det i detaljerne, og kurserne står ved seneste luk."
+    ],
+    "silent": [
+      "Kilderne tier",
+      "Ingen kilde svarer. Hvert instrument beholder sin seneste kurs, og grafer, nøgletal og nyheder kan ikke hentes."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Fire trin til kortet.",
+    "steps": [
+      [
+        "Installér integrationen",
+        "Via Marketplace (HACS), hvor den står på standardlisten, eller manuelt."
+      ],
+      [
+        "Tilføj integrationen",
+        "{settings} → {devices_services} → {add_integration}: søg efter Market Ticker Ultra, og indstil opdateringsintervallet, basisvalutaen og kilderne."
+      ],
+      [
+        "Tilføj dine instrumenter",
+        "På integrationens side tilføjer du et instrument til porteføljen eller watchlisten: søg på navn, symbol eller ISIN, vælg noteringen, og indtast din beholdning – eller ingenting for kun at følge det."
+      ],
+      [
+        "Sæt kortet på et betjeningspanel",
+        "{add_card} → Market Ticker Ultra. Alt på denne side indstilles i dets visuelle editor."
+      ]
+    ],
+    "docs": "Læs dokumentationen"
+  },
+  "foot": {
+    "unofficial": "Uofficiel.",
+    "disclaimer": "Kurserne kommer fra offentlige kilder, som de er; de kan være forsinkede, ufuldstændige eller forkerte, og intet her er investeringsrådgivning. Yahoo Finance, Börse Frankfurt, ECB, Kraken, gold-api.com, Google News, TradingView og Elbstream er ikke tilknyttet dette projekt.",
+    "simulated": "Markedet på denne side er opdigtet: selskaberne, kurserne og nyhederne er opfundne. Ingen data forlader din browser.",
+    "more": "Flere integrationer:",
+    "more_text": "Kig forbi {hub} for at se mine andre integrationer.",
+    "thanks": "Hvis en af mine integrationer har hjulpet dig, bliver jeg glad for en kop kaffe eller en øl.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopieret"
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom godt i gang",
+      "features": "Funktioner",
+      "entities": "Entiteter",
+      "automations": "Automatiseringer",
+      "card": "Kort til betjeningspanelet",
+      "help": "Hjælp"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "På denne side",
+    "prev": "Forrige",
+    "next": "Næste"
+  }
+}

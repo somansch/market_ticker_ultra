@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra per Home Assistant",
+    "description": "Prova la scheda per dashboard dell'integrazione Market Ticker Ultra per Home Assistant: la scheda vera, alimentata da un mercato inventato."
+  },
+  "nav": {
+    "label": "Sezioni",
+    "try": "Prova la scheda dal vivo",
+    "install": "Installazione",
+    "theme": "Passa dal tema chiaro a quello scuro",
+    "language": "Lingua di questa pagina",
+    "docs": "Documentazione"
+  },
+  "suggest": {
+    "text": "Questa pagina è disponibile anche in italiano.",
+    "go": "Cambia",
+    "close": "Chiudi"
+  },
+  "hero": {
+    "eyebrow": "Integrazione per Home Assistant",
+    "title_before": "Prezzi in tempo reale, portafogli e notizie, ",
+    "title_em": "sulla tua dashboard",
+    "title_after": ".",
+    "lede": "Azioni, fondi, indici, valute, criptovalute e metalli da fonti pubbliche – nessun account e nessuna chiave API. Con una scheda che li mostra come ticker, tabella, portafoglio o grafico.",
+    "marketplace": "Apri nel Marketplace",
+    "reasons": [
+      [
+        "0 chiavi",
+        "Nessun account, nessuna chiave API",
+        "I prezzi arrivano da Yahoo Finance, Börse Frankfurt, la Banca centrale europea, Kraken e gold-api.com. Nessuna di queste fonti richiede un account o una chiave."
+      ],
+      [
+        "8 formati",
+        "Una scheda per ogni posto",
+        "Un ticker scorrevole, una riga compatta, un carosello, una tabella, un portafoglio, gli avvisi di prezzo, un confronto, oppure i dettagli di un titolo con il suo grafico."
+      ],
+      [
+        "+ / −",
+        "Sapere cosa possiedi",
+        "Inserisci i tuoi acquisti e le tue vendite, e ogni posizione riceve valore e guadagno come sensori, con quanto hanno realizzato le vendite e quanto è stato pagato in commissioni e tasse."
+      ],
+      [
+        "vs. indice",
+        "Portafogli accanto a un indice",
+        "Più portafogli e watchlist, ogni portafoglio sommato in una valuta di base e il suo rendimento ponderato per il tempo disegnato accanto a un indice a tua scelta."
+      ],
+      [
+        "≤ · ≥",
+        "Avvisato quando un prezzo è raggiunto",
+        "Avvisi di prezzo come sensori binari, annunciati sul telefono, tramite un servizio di messaggistica o di posta, oppure letti su un altoparlante, con testi che scrivi tu."
+      ],
+      [
+        "Niente YAML",
+        "Rendi tua la scheda",
+        "Ogni colore, carattere, simbolo e sfondo si imposta nell'editor visivo della scheda. Senza YAML e senza card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Area di prova",
+    "title": "Cambiala. Muovi il mercato. Guarda come lo segue.",
+    "text": "A sinistra c'è l'editor visivo della scheda, con tutte le sue opzioni – senza YAML e senza card-mod. La seconda scheda è il mercato: come si muovono oggi i prezzi, se la borsa è aperta, e cosa mostra la scheda quando le fonti non rispondono.",
+    "tab_editor": "Editor della scheda",
+    "tab_station": "Mercato",
+    "format": "Inizia con",
+    "editor_hint": "Questo è l'editor della scheda, così come lo mostra Home Assistant. Le immagini caricate restano nel tuo browser.",
+    "wrong": "Cosa sta succedendo",
+    "market": "Il mercato di oggi",
+    "ha_language": "Lingua di Home Assistant",
+    "tip": "Fai clic su un titolo: si aprono i suoi dettagli, con grafico, dati chiave, posizione e notizie.",
+    "yaml_head": "Cosa salva la dashboard",
+    "reset": "Ripristina",
+    "copy": "Copia",
+    "yaml_note": "Solo ciò che hai cambiato. Tutto il resto segue i valori predefiniti della scheda, così una versione successiva può migliorarli.",
+    "note": "La scheda in questa pagina è il file fornito con l'integrazione. Le società, l'indice, i prezzi, gli acquisti e le notizie che ci sono dietro sono inventati. I pulsanti che aggiungono e modificano i titoli dalla scheda richiedono Home Assistant e qui non sono mostrati."
+  },
+  "scenarios": {
+    "open": [
+      "Mercato aperto",
+      "La borsa è in contrattazione e i prezzi sono aggiornati."
+    ],
+    "closed": [
+      "Mercato chiuso",
+      "La borsa è chiusa. La scheda lo dice nei dettagli, e i prezzi restano all'ultima chiusura."
+    ],
+    "silent": [
+      "Fonti mute",
+      "Nessuna fonte risponde. Ogni titolo mantiene il suo ultimo prezzo, e grafici, dati chiave e notizie non possono essere recuperati."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installazione",
+    "title": "Quattro passi fino alla scheda.",
+    "steps": [
+      [
+        "Installa l'integrazione",
+        "Tramite il Marketplace (HACS), dove si trova nell'elenco predefinito, oppure a mano."
+      ],
+      [
+        "Aggiungi l'integrazione",
+        "{settings} → {devices_services} → {add_integration}: cerca Market Ticker Ultra e imposta l'intervallo di aggiornamento, la valuta di base e le fonti."
+      ],
+      [
+        "Aggiungi i tuoi titoli",
+        "Nella pagina dell'integrazione, aggiungi un titolo al portafoglio o alla watchlist: cerca per nome, simbolo o ISIN, scegli la quotazione e inserisci ciò che possiedi – oppure nulla, per osservarlo soltanto."
+      ],
+      [
+        "Metti la scheda su una dashboard",
+        "{add_card} → Market Ticker Ultra. Tutto ciò che vedi in questa pagina si imposta nel suo editor visivo."
+      ]
+    ],
+    "docs": "Leggi la documentazione"
+  },
+  "foot": {
+    "unofficial": "Non ufficiale.",
+    "disclaimer": "I prezzi arrivano da fonti pubbliche così come sono; possono essere in ritardo, incompleti o errati, e nulla di ciò che trovi qui è una consulenza in materia di investimenti. Yahoo Finance, Börse Frankfurt, la Banca centrale europea, Kraken, gold-api.com, Google News, TradingView ed Elbstream non sono affiliati a questo progetto.",
+    "simulated": "Il mercato in questa pagina è inventato: le società, i prezzi e le notizie sono di fantasia. Nessun dato lascia il tuo browser.",
+    "more": "Altre integrazioni:",
+    "more_text": "Dai un'occhiata a {hub} per scoprire le mie altre integrazioni.",
+    "thanks": "Se una delle mie integrazioni ti è stata utile, un caffè o una birra mi farebbe piacere.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiato"
+  },
+  "docs": {
+    "groups": {
+      "start": "Per iniziare",
+      "features": "Funzioni",
+      "entities": "Entità",
+      "automations": "Automazioni",
+      "card": "Scheda per dashboard",
+      "help": "Aiuto"
+    },
+    "menu": "Documentazione",
+    "on_this_page": "In questa pagina",
+    "prev": "Precedente",
+    "next": "Successiva"
+  }
+}

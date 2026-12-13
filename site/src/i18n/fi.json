@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra Home Assistantille",
+    "description": "Kokeile Home Assistantin Market Ticker Ultra -integraation kojelautakorttia: oikea kortti, jota syöttää keksitty markkina."
+  },
+  "nav": {
+    "label": "Osiot",
+    "try": "Kokeile korttia livenä",
+    "install": "Asennus",
+    "theme": "Vaihda vaalean ja tumman välillä",
+    "language": "Tämän sivun kieli",
+    "docs": "Dokumentaatio"
+  },
+  "suggest": {
+    "text": "Tämä sivu on saatavilla myös suomeksi.",
+    "go": "Vaihda",
+    "close": "Sulje"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant -integraatio",
+    "title_before": "Reaaliaikaiset kurssit, salkut ja uutiset, ",
+    "title_em": "kojelaudallasi",
+    "title_after": ".",
+    "lede": "Osakkeet, rahastot, indeksit, valuutat, kryptovaluutat ja metallit julkisista lähteistä – ei tiliä eikä API-avainta. Mukana kortti, joka näyttää ne kurssinauhana, taulukkona, salkkuna tai kaaviona.",
+    "marketplace": "Avaa Marketplacessa",
+    "reasons": [
+      [
+        "0 avainta",
+        "Ei tiliä, ei API-avainta",
+        "Kurssit tulevat Yahoo Financelta, Börse Frankfurtilta, Euroopan keskuspankilta, Krakenilta ja gold-api.comilta. Mikään niistä ei vaadi tiliä tai avainta."
+      ],
+      [
+        "8 muotoa",
+        "Yksi kortti joka paikkaan",
+        "Juokseva kurssinauha, tiivis rivi, karuselli, taulukko, salkku, hintahälytykset, vertailu tai yhden arvopaperin tiedot kaavioineen."
+      ],
+      [
+        "+ / −",
+        "Tiedä, mitä omistat",
+        "Kirjaa ostosi ja myyntisi, niin jokainen omistus saa arvonsa ja voittonsa antureina sekä sen, mitä myynneistä toteutui ja mitä maksettiin kuluina ja veroina."
+      ],
+      [
+        "vs. indeksi",
+        "Salkut indeksin rinnalla",
+        "Useita salkkuja ja seurantalistoja; jokainen salkku lasketaan yhteen yhdessä perusvaluutassa, ja sen aikapainotettu tuotto piirretään valitsemasi indeksin rinnalle."
+      ],
+      [
+        "≤ · ≥",
+        "Tieto, kun kurssi saavutetaan",
+        "Hintahälytykset binääriantureina; ilmoitus puhelimeen, pikaviestimeen tai sähköpostiin tai kuulutus kaiuttimesta, itse kirjoittamillasi teksteillä."
+      ],
+      [
+        "Ei YAMLia",
+        "Tee kortista omasi",
+        "Jokainen väri, fontti, symboli ja tausta asetetaan kortin visuaalisessa editorissa. YAMLia tai card-modia ei tarvita."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Kokeilualue",
+    "title": "Muuta sitä. Liikuta markkinaa. Katso, kun se seuraa.",
+    "text": "Vasemmalla on kortin oma visuaalinen editori kaikkine asetuksineen – ilman YAMLia ja card-modia. Toinen välilehti on markkina: miten kurssit liikkuvat tänään, onko pörssi auki ja mitä kortti näyttää, kun lähteet eivät vastaa.",
+    "tab_editor": "Kortin editori",
+    "tab_station": "Markkina",
+    "format": "Aloita muodosta",
+    "editor_hint": "Tämä on kortin oma editori sellaisena kuin Home Assistant sen näyttää. Lataamasi kuvat pysyvät selaimessasi.",
+    "wrong": "Mitä on meneillään",
+    "market": "Tämän päivän markkina",
+    "ha_language": "Home Assistantin kieli",
+    "tip": "Napsauta arvopaperia: sen tiedot avautuvat kaavioineen, tunnuslukuineen, omistuksineen ja uutisineen.",
+    "yaml_head": "Mitä kojelauta tallentaa",
+    "reset": "Palauta",
+    "copy": "Kopioi",
+    "yaml_note": "Vain sen, mitä muutit. Kaikki muu seuraa kortin oletuksia, jotta myöhempi versio voi parantaa niitä.",
+    "note": "Tämän sivun kortti on sama tiedosto, joka tulee integraation mukana. Yritykset, indeksi, kurssit, ostot ja uutiset sen takana ovat keksittyjä. Painikkeet, joilla arvopapereita lisätään ja muokataan kortilta, tarvitsevat Home Assistantin, eikä niitä näytetä tässä."
+  },
+  "scenarios": {
+    "open": [
+      "Markkina auki",
+      "Pörssissä käydään kauppaa, ja kurssit ovat tuoreita."
+    ],
+    "closed": [
+      "Markkina kiinni",
+      "Pörssi on kiinni. Kortti kertoo sen tiedoissa, ja kurssit ovat viimeisimmän päätöksen tasolla."
+    ],
+    "silent": [
+      "Lähteet vaiti",
+      "Mikään lähde ei vastaa. Jokainen arvopaperi säilyttää viimeisen kurssinsa, eikä kaavioita, tunnuslukuja ja uutisia voida hakea."
+    ]
+  },
+  "install": {
+    "eyebrow": "Asennus",
+    "title": "Neljä askelta korttiin.",
+    "steps": [
+      [
+        "Asenna integraatio",
+        "Marketplacen (HACS) kautta, jonka oletuslistassa se on, tai käsin."
+      ],
+      [
+        "Lisää integraatio",
+        "{settings} → {devices_services} → {add_integration}: hae Market Ticker Ultra ja aseta päivitysväli, perusvaluutta ja lähteet."
+      ],
+      [
+        "Lisää arvopaperisi",
+        "Lisää integraation sivulla arvopaperi salkkuun tai seurantalistalle: hae nimellä, symbolilla tai ISIN-koodilla, valitse listaus ja kirjaa omistuksesi – tai jätä tyhjäksi, jos haluat vain seurata sitä."
+      ],
+      [
+        "Lisää kortti kojelautaan",
+        "{add_card} → Market Ticker Ultra. Kaikki tällä sivulla näkyvä asetetaan sen visuaalisessa editorissa."
+      ]
+    ],
+    "docs": "Lue dokumentaatio"
+  },
+  "foot": {
+    "unofficial": "Epävirallinen.",
+    "disclaimer": "Kurssit tulevat julkisista lähteistä sellaisinaan; ne voivat olla viivästyneitä, puutteellisia tai virheellisiä, eikä mikään tässä ole sijoitusneuvontaa. Yahoo Finance, Börse Frankfurt, Euroopan keskuspankki, Kraken, gold-api.com, Google News, TradingView ja Elbstream eivät ole sidoksissa tähän projektiin.",
+    "simulated": "Tämän sivun markkina on keksitty: yritykset, kurssit ja uutiset ovat kuvitteellisia. Mitään tietoja ei lähde selaimestasi.",
+    "more": "Lisää integraatioita:",
+    "more_text": "Käy sivulla {hub} tutustumassa muihin integraatioihini.",
+    "thanks": "Jos jostakin integraatiostani on ollut sinulle apua, ilahtuisin kahvista tai oluesta.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopioitu"
+  },
+  "docs": {
+    "groups": {
+      "start": "Alkuun pääseminen",
+      "features": "Ominaisuudet",
+      "entities": "Entiteetit",
+      "automations": "Automaatiot",
+      "card": "Kojelautakortti",
+      "help": "Ohje"
+    },
+    "menu": "Dokumentaatio",
+    "on_this_page": "Tällä sivulla",
+    "prev": "Edellinen",
+    "next": "Seuraava"
+  }
+}

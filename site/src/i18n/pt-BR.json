@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra para o Home Assistant",
+    "description": "Experimente o cartão de dashboard da integração Market Ticker Ultra para o Home Assistant: o cartão verdadeiro, alimentado por um mercado inventado."
+  },
+  "nav": {
+    "label": "Seções",
+    "try": "Experimentar o cartão ao vivo",
+    "install": "Instalação",
+    "theme": "Alternar entre claro e escuro",
+    "language": "Idioma desta página",
+    "docs": "Documentação"
+  },
+  "suggest": {
+    "text": "Esta página também está disponível em português do Brasil.",
+    "go": "Mudar",
+    "close": "Fechar"
+  },
+  "hero": {
+    "eyebrow": "Integração para o Home Assistant",
+    "title_before": "Cotações ao vivo, carteiras e notícias, ",
+    "title_em": "no seu dashboard",
+    "title_after": ".",
+    "lede": "Ações, fundos, índices, moedas, criptomoedas e metais de fontes públicas – sem conta e sem chave de API. Com um cartão que os mostra como ticker, tabela, carteira ou gráfico.",
+    "marketplace": "Abrir no Marketplace",
+    "reasons": [
+      [
+        "0 chaves",
+        "Sem conta, sem chave de API",
+        "As cotações vêm do Yahoo Finance, da Börse Frankfurt, do Banco Central Europeu, da Kraken e do gold-api.com. Nenhum deles precisa de conta ou de chave."
+      ],
+      [
+        "8 formatos",
+        "Um cartão para cada lugar",
+        "Um ticker em movimento, uma linha compacta, um carrossel, uma tabela, uma carteira, alertas de preço, uma comparação ou os detalhes de um ativo com o gráfico dele."
+      ],
+      [
+        "+ / −",
+        "Saiba o que você possui",
+        "Informe suas compras e vendas, e cada posição ganha seu valor e seu ganho como sensores, com o que as vendas realizaram e o que foi pago em taxas e impostos."
+      ],
+      [
+        "vs. índice",
+        "Carteiras ao lado de um índice",
+        "Várias carteiras e watchlists, cada carteira somada em uma moeda base e seu retorno ponderado pelo tempo desenhado ao lado de um índice à sua escolha."
+      ],
+      [
+        "≤ · ≥",
+        "Avisado quando um preço é atingido",
+        "Alertas de preço como sensores binários, anunciados no seu celular, por um mensageiro ou serviço de e-mail ou lidos em um alto-falante, com textos que você mesmo escreve."
+      ],
+      [
+        "Sem YAML",
+        "Deixe o cartão do seu jeito",
+        "Cada cor, fonte, símbolo e fundo é definido no editor visual do cartão. Sem YAML e sem card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Experimentar",
+    "title": "Altere-o. Mexa no mercado. Veja-o acompanhar.",
+    "text": "À esquerda está o editor visual do próprio cartão, com todas as opções que ele tem – sem YAML e sem card-mod. A segunda aba é o mercado: como os preços se movem hoje, se a bolsa está aberta e o que o cartão mostra quando as fontes não respondem.",
+    "tab_editor": "Editor do cartão",
+    "tab_station": "Mercado",
+    "format": "Começar com",
+    "editor_hint": "Este é o editor do próprio cartão, tal como o Home Assistant o mostra. As imagens enviadas ficam no seu navegador.",
+    "wrong": "O que está acontecendo",
+    "market": "O mercado de hoje",
+    "ha_language": "Idioma do Home Assistant",
+    "tip": "Clique em um ativo: os detalhes dele se abrem, com gráfico, indicadores, posição e notícias.",
+    "yaml_head": "O que o dashboard guarda",
+    "reset": "Redefinir",
+    "copy": "Copiar",
+    "yaml_note": "Só o que você alterou. Todo o resto segue os padrões do cartão, para que uma versão posterior possa melhorá-los.",
+    "note": "O cartão desta página é o arquivo que a integração traz. As empresas, o índice, os preços, as compras e as notícias por trás dele são inventados. Os botões que adicionam e alteram ativos pelo cartão precisam do Home Assistant e não aparecem aqui."
+  },
+  "scenarios": {
+    "open": [
+      "Mercado aberto",
+      "A bolsa está negociando e as cotações são recentes."
+    ],
+    "closed": [
+      "Mercado fechado",
+      "A bolsa está fechada. O cartão diz isso nos detalhes, e os preços ficam no último fechamento."
+    ],
+    "silent": [
+      "Fontes em silêncio",
+      "Nenhuma fonte responde. Cada ativo mantém sua última cotação, e gráficos, indicadores e notícias não podem ser buscados."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalar",
+    "title": "Quatro passos até o cartão.",
+    "steps": [
+      [
+        "Instalar a integração",
+        "Pelo Marketplace (HACS), onde ela está na lista padrão, ou manualmente."
+      ],
+      [
+        "Adicionar a integração",
+        "{settings} → {devices_services} → {add_integration}: procure por Market Ticker Ultra e defina o intervalo de atualização, a moeda base e as fontes."
+      ],
+      [
+        "Adicionar seus ativos",
+        "Na página da integração, adicione um ativo à carteira ou à watchlist: busque por nome, símbolo ou ISIN, escolha a listagem e informe o que você possui – ou nada, para apenas acompanhá-lo."
+      ],
+      [
+        "Pôr o cartão em um dashboard",
+        "{add_card} → Market Ticker Ultra. Tudo o que está nesta página é definido no editor visual dele."
+      ]
+    ],
+    "docs": "Ler a documentação"
+  },
+  "foot": {
+    "unofficial": "Não oficial.",
+    "disclaimer": "Os preços vêm de fontes públicas tal como estão; podem estar atrasados, incompletos ou errados, e nada aqui é recomendação de investimento. Yahoo Finance, Börse Frankfurt, o Banco Central Europeu, Kraken, gold-api.com, Google News, TradingView e Elbstream não têm vínculo com este projeto.",
+    "simulated": "O mercado desta página é inventado: as empresas, os preços e as notícias não existem. Nenhum dado sai do seu navegador.",
+    "more": "Mais integrações:",
+    "more_text": "Visite {hub} para conhecer minhas outras integrações.",
+    "thanks": "Se alguma das minhas integrações ajudou você, eu ficaria feliz com um café ou uma cerveja.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Copiado"
+  },
+  "docs": {
+    "groups": {
+      "start": "Primeiros passos",
+      "features": "Funcionalidades",
+      "entities": "Entidades",
+      "automations": "Automações",
+      "card": "Cartão de dashboard",
+      "help": "Ajuda"
+    },
+    "menu": "Documentação",
+    "on_this_page": "Nesta página",
+    "prev": "Anterior",
+    "next": "Próximo"
+  }
+}

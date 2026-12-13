@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra pro Home Assistant",
+    "description": "Vyzkoušejte kartu pro dashboard z integrace Market Ticker Ultra pro Home Assistant: skutečnou kartu, které dodává data vymyšlený trh."
+  },
+  "nav": {
+    "label": "Oddíly",
+    "try": "Vyzkoušet kartu naživo",
+    "install": "Instalace",
+    "theme": "Přepnout mezi světlým a tmavým vzhledem",
+    "language": "Jazyk této stránky",
+    "docs": "Dokumentace"
+  },
+  "suggest": {
+    "text": "Tato stránka je k dispozici také v češtině.",
+    "go": "Přepnout",
+    "close": "Zavřít"
+  },
+  "hero": {
+    "eyebrow": "Integrace pro Home Assistant",
+    "title_before": "Živé kurzy, portfolia a zprávy, ",
+    "title_em": "na vašem dashboardu",
+    "title_after": ".",
+    "lede": "Akcie, fondy, indexy, měny, kryptoměny a kovy z veřejných zdrojů – bez účtu a bez API klíče. S kartou, která je zobrazí jako běžící pás, tabulku, portfolio nebo graf.",
+    "marketplace": "Otevřít v Marketplace",
+    "reasons": [
+      [
+        "0 klíčů",
+        "Bez účtu, bez API klíče",
+        "Kurzy pocházejí z Yahoo Finance, Börse Frankfurt, Evropské centrální banky, Kraken a gold-api.com. Žádný z těchto zdrojů nepotřebuje účet ani klíč."
+      ],
+      [
+        "8 formátů",
+        "Jedna karta pro každé místo",
+        "Běžící pás, kompaktní řádek, karusel, tabulka, portfolio, cenové alarmy, srovnání nebo detaily jednoho instrumentu s jeho grafem."
+      ],
+      [
+        "+ / −",
+        "Vězte, co vlastníte",
+        "Zadejte své nákupy a prodeje a každá pozice dostane svou hodnotu a zisk jako senzory, spolu s tím, co prodeje realizovaly a co se zaplatilo na poplatcích a daních."
+      ],
+      [
+        "vs. index",
+        "Portfolia vedle indexu",
+        "Více portfolií a watchlistů, každé portfolio sečtené v jedné základní měně a jeho časově vážený výnos vykreslený vedle indexu podle vašeho výběru."
+      ],
+      [
+        "≤ · ≥",
+        "Zpráva, když je ceny dosaženo",
+        "Cenové alarmy jako binární senzory, hlášené na telefon, přes komunikátor nebo e-mailovou službu nebo přečtené na reproduktoru, s texty, které si napíšete sami."
+      ],
+      [
+        "Bez YAML",
+        "Přizpůsobte si kartu",
+        "Každá barva, písmo, symbol i pozadí se nastavuje ve vizuálním editoru karty. Bez YAML a bez card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Hřiště",
+    "title": "Změňte ji. Pohněte trhem. Sledujte, jak ho následuje.",
+    "text": "Vlevo je vlastní vizuální editor karty se všemi jejími volbami – bez YAML a bez card-mod. Druhá záložka je trh: jak se dnes pohybují ceny, zda je burza otevřená a co karta ukáže, když zdroje neodpovídají.",
+    "tab_editor": "Editor karty",
+    "tab_station": "Trh",
+    "format": "Začít s",
+    "editor_hint": "Toto je vlastní editor karty, jak ho zobrazuje Home Assistant. Nahrané obrázky zůstávají ve vašem prohlížeči.",
+    "wrong": "Co se právě děje",
+    "market": "Dnešní trh",
+    "ha_language": "Jazyk Home Assistant",
+    "tip": "Klikněte na instrument: otevřou se jeho detaily s grafem, klíčovými ukazateli, pozicí a zprávami.",
+    "yaml_head": "Co si dashboard ukládá",
+    "reset": "Obnovit",
+    "copy": "Kopírovat",
+    "yaml_note": "Jen to, co jste změnili. Vše ostatní se řídí výchozími hodnotami karty, takže je pozdější verze může vylepšit.",
+    "note": "Karta na této stránce je soubor, který integrace dodává. Společnosti, index, ceny, nákupy a zprávy za ní jsou vymyšlené. Tlačítka, která přidávají a mění instrumenty přímo z karty, potřebují Home Assistant a zde se nezobrazují."
+  },
+  "scenarios": {
+    "open": [
+      "Trh otevřen",
+      "Burza obchoduje a kurzy jsou čerstvé."
+    ],
+    "closed": [
+      "Trh zavřen",
+      "Burza je zavřená. Karta to říká v detailech a ceny stojí na posledním závěru."
+    ],
+    "silent": [
+      "Zdroje mlčí",
+      "Žádný zdroj neodpovídá. Každý instrument si ponechává svůj poslední kurz a grafy, klíčové ukazatele a zprávy nelze načíst."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalace",
+    "title": "Čtyři kroky ke kartě.",
+    "steps": [
+      [
+        "Nainstalujte integraci",
+        "Přes Marketplace (HACS), kde je ve výchozím seznamu, nebo ručně."
+      ],
+      [
+        "Přidejte integraci",
+        "{settings} → {devices_services} → {add_integration}: vyhledejte Market Ticker Ultra a nastavte interval aktualizace, základní měnu a zdroje."
+      ],
+      [
+        "Přidejte své instrumenty",
+        "Na stránce integrace přidejte instrument do portfolia nebo do watchlistu: hledejte podle názvu, symbolu nebo ISIN, vyberte kotaci a zadejte, co držíte – nebo nic, chcete-li jej jen sledovat."
+      ],
+      [
+        "Umístěte kartu na dashboard",
+        "{add_card} → Market Ticker Ultra. Vše na této stránce se nastavuje v jejím vizuálním editoru."
+      ]
+    ],
+    "docs": "Přečíst dokumentaci"
+  },
+  "foot": {
+    "unofficial": "Neoficiální.",
+    "disclaimer": "Ceny pocházejí z veřejných zdrojů tak, jak jsou; mohou být zpožděné, neúplné nebo chybné a nic zde není investiční poradenství. Yahoo Finance, Börse Frankfurt, Evropská centrální banka, Kraken, gold-api.com, Google News, TradingView a Elbstream nejsou s tímto projektem nijak spojeny.",
+    "simulated": "Trh na této stránce je vymyšlený: společnosti, ceny i zprávy jsou smyšlené. Žádná data neopouštějí váš prohlížeč.",
+    "more": "Další integrace:",
+    "more_text": "Podívejte se na {hub} a prozkoumejte mé další integrace.",
+    "thanks": "Pokud vám některá z mých integrací pomohla, potěší mě káva nebo pivo.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Zkopírováno"
+  },
+  "docs": {
+    "groups": {
+      "start": "Začínáme",
+      "features": "Funkce",
+      "entities": "Entity",
+      "automations": "Automatizace",
+      "card": "Karta pro dashboard",
+      "help": "Nápověda"
+    },
+    "menu": "Dokumentace",
+    "on_this_page": "Na této stránce",
+    "prev": "Předchozí",
+    "next": "Další"
+  }
+}

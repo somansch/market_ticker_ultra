@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra voor Home Assistant",
+    "description": "Probeer de dashboardkaart van de integratie Market Ticker Ultra voor Home Assistant uit: de echte kaart, gevoed door een verzonnen markt."
+  },
+  "nav": {
+    "label": "Onderdelen",
+    "try": "Probeer de kaart live",
+    "install": "Installatie",
+    "theme": "Wisselen tussen licht en donker",
+    "language": "Taal van deze pagina",
+    "docs": "Documentatie"
+  },
+  "suggest": {
+    "text": "Deze pagina is er ook in het Nederlands.",
+    "go": "Wisselen",
+    "close": "Sluiten"
+  },
+  "hero": {
+    "eyebrow": "Integratie voor Home Assistant",
+    "title_before": "Live koersen, portefeuilles en nieuws, ",
+    "title_em": "op je dashboard",
+    "title_after": ".",
+    "lede": "Aandelen, fondsen, indices, valuta's, cryptomunten en metalen uit openbare bronnen – geen account en geen API-sleutel. Met een kaart die ze toont als ticker, tabel, portefeuille of grafiek.",
+    "marketplace": "Openen in de Marketplace",
+    "reasons": [
+      [
+        "0 sleutels",
+        "Geen account, geen API-sleutel",
+        "De koersen komen van Yahoo Finance, Börse Frankfurt, de Europese Centrale Bank, Kraken en gold-api.com. Geen van die bronnen heeft een account of een sleutel nodig."
+      ],
+      [
+        "8 weergaven",
+        "Eén kaart voor elke plek",
+        "Een lopende ticker, een compacte rij, een carrousel, een tabel, een portefeuille, koersalarmen, een vergelijking, of de details van één instrument met zijn grafiek."
+      ],
+      [
+        "+ / −",
+        "Weten wat je bezit",
+        "Voer je aankopen en verkopen in, en elke positie krijgt haar waarde en winst als sensoren, met wat verkopen hebben gerealiseerd en wat aan kosten en belastingen is betaald."
+      ],
+      [
+        "vs. index",
+        "Portefeuilles naast een index",
+        "Meerdere portefeuilles en watchlists, elke portefeuille opgeteld in één basisvaluta en haar tijdgewogen rendement getekend naast een index naar keuze."
+      ],
+      [
+        "≤ · ≥",
+        "Bericht als een koers is bereikt",
+        "Koersalarmen als binaire sensoren, gemeld op je telefoon, via een messenger of e-maildienst of voorgelezen op een speaker, met teksten die je zelf schrijft."
+      ],
+      [
+        "Geen YAML",
+        "Maak de kaart van jou",
+        "Elke kleur, elk lettertype, elk symbool en elke achtergrond stel je in de visuele editor van de kaart in. Zonder YAML en zonder card-mod."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Uitproberen",
+    "title": "Verander hem. Beweeg de markt. Kijk hoe hij volgt.",
+    "text": "Links staat de eigen visuele editor van de kaart, met elke optie die hij heeft – zonder YAML en zonder card-mod. Het tweede tabblad is de markt: hoe de koersen vandaag bewegen, of de beurs open is, en wat de kaart toont als de bronnen niet antwoorden.",
+    "tab_editor": "Kaarteditor",
+    "tab_station": "Markt",
+    "format": "Beginnen met",
+    "editor_hint": "Dit is de eigen editor van de kaart, zoals Home Assistant hem toont. Geüploade afbeeldingen blijven in je browser.",
+    "wrong": "Wat er aan de hand is",
+    "market": "De markt van vandaag",
+    "ha_language": "Taal van Home Assistant",
+    "tip": "Klik op een instrument: de details openen, met grafiek, kerncijfers, positie en nieuws.",
+    "yaml_head": "Wat het dashboard opslaat",
+    "reset": "Herstellen",
+    "copy": "Kopiëren",
+    "yaml_note": "Alleen wat je hebt gewijzigd. Al het andere volgt de standaardwaarden van de kaart, zodat een latere versie ze kan verbeteren.",
+    "note": "De kaart op deze pagina is het bestand dat de integratie meelevert. De bedrijven, de index, de koersen, de aankopen en het nieuws erachter zijn verzonnen. De knoppen waarmee je vanaf de kaart instrumenten toevoegt en wijzigt, hebben Home Assistant nodig en worden hier niet getoond."
+  },
+  "scenarios": {
+    "open": [
+      "Markt open",
+      "De beurs handelt en de koersen zijn vers."
+    ],
+    "closed": [
+      "Markt gesloten",
+      "De beurs is gesloten. De kaart zegt dat in de details, en de koersen staan op het laatste slot."
+    ],
+    "silent": [
+      "Bronnen zwijgen",
+      "Geen enkele bron antwoordt. Elk instrument behoudt zijn laatste koers, en grafieken, kerncijfers en nieuws kunnen niet worden opgehaald."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installeren",
+    "title": "Vier stappen naar de kaart.",
+    "steps": [
+      [
+        "Installeer de integratie",
+        "Via de Marketplace (HACS), waar ze in de standaardlijst staat, of met de hand."
+      ],
+      [
+        "Voeg de integratie toe",
+        "{settings} → {devices_services} → {add_integration}: zoek naar Market Ticker Ultra en stel het update-interval, de basisvaluta en de bronnen in."
+      ],
+      [
+        "Voeg je instrumenten toe",
+        "Voeg op de pagina van de integratie een instrument toe aan de portefeuille of de watchlist: zoek op naam, symbool of ISIN, kies de notering en voer in wat je bezit – of niets, om het alleen te volgen."
+      ],
+      [
+        "Zet de kaart op een dashboard",
+        "{add_card} → Market Ticker Ultra. Alles op deze pagina stel je in de visuele editor van de kaart in."
+      ]
+    ],
+    "docs": "Lees de documentatie"
+  },
+  "foot": {
+    "unofficial": "Onofficieel.",
+    "disclaimer": "De koersen komen uit openbare bronnen, zoals ze zijn; ze kunnen vertraagd, onvolledig of onjuist zijn, en niets hier is beleggingsadvies. Yahoo Finance, Börse Frankfurt, de Europese Centrale Bank, Kraken, gold-api.com, Google News, TradingView en Elbstream zijn niet verbonden met dit project.",
+    "simulated": "De markt op deze pagina is verzonnen: de bedrijven, de koersen en het nieuws zijn bedacht. Er verlaten geen gegevens je browser.",
+    "more": "Meer integraties:",
+    "more_text": "Kijk op {hub} om mijn andere integraties te ontdekken.",
+    "thanks": "Als een van mijn integraties je heeft geholpen, ben ik blij met een kop koffie of een biertje.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Gekopieerd"
+  },
+  "docs": {
+    "groups": {
+      "start": "Aan de slag",
+      "features": "Functies",
+      "entities": "Entiteiten",
+      "automations": "Automatiseringen",
+      "card": "Dashboardkaart",
+      "help": "Hulp"
+    },
+    "menu": "Documentatie",
+    "on_this_page": "Op deze pagina",
+    "prev": "Vorige",
+    "next": "Volgende"
+  }
+}

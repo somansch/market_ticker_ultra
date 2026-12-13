@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Market Ticker Ultra för Home Assistant",
+    "description": "Prova dashboardkortet i integrationen Market Ticker Ultra för Home Assistant: det riktiga kortet, matat av en påhittad marknad."
+  },
+  "nav": {
+    "label": "Avsnitt",
+    "try": "Prova kortet live",
+    "install": "Installation",
+    "theme": "Växla mellan ljust och mörkt",
+    "language": "Språk på den här sidan",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Den här sidan finns också på svenska.",
+    "go": "Byt",
+    "close": "Stäng"
+  },
+  "hero": {
+    "eyebrow": "Integration för Home Assistant",
+    "title_before": "Livekurser, portföljer och nyheter, ",
+    "title_em": "på din dashboard",
+    "title_after": ".",
+    "lede": "Aktier, fonder, index, valutor, kryptovalutor och metaller från öppna källor – inget konto och ingen API-nyckel. Med ett kort som visar dem som ticker, tabell, portfölj eller diagram.",
+    "marketplace": "Öppna i Marketplace",
+    "reasons": [
+      [
+        "0 nycklar",
+        "Inget konto, ingen API-nyckel",
+        "Kurserna kommer från Yahoo Finance, Börse Frankfurt, Europeiska centralbanken, Kraken och gold-api.com. Ingen av dem kräver ett konto eller en nyckel."
+      ],
+      [
+        "8 format",
+        "Ett kort för varje plats",
+        "En löpande ticker, en kompakt rad, en karusell, en tabell, en portfölj, kurslarm, en jämförelse eller ett instruments detaljer med dess diagram."
+      ],
+      [
+        "+ / −",
+        "Vet vad du äger",
+        "Lägg in dina köp och försäljningar, så får varje innehav sitt värde och sin vinst som sensorer, med vad försäljningar har realiserat och vad som betalats i avgifter och skatter."
+      ],
+      [
+        "mot index",
+        "Portföljer bredvid ett index",
+        "Flera portföljer och bevakningslistor, varje portfölj summerad i en basvaluta och dess tidsviktade avkastning ritad bredvid ett index som du väljer."
+      ],
+      [
+        "≤ · ≥",
+        "Besked när en kurs nås",
+        "Kurslarm som binära sensorer, meddelade på din telefon, via en meddelandeapp eller e-posttjänst eller upplästa på en högtalare, med texter som du skriver själv."
+      ],
+      [
+        "Ingen YAML",
+        "Gör kortet till ditt eget",
+        "Varje färg, typsnitt, symbol och bakgrund ställs in i kortets visuella redigerare. Ingen YAML och ingen card-mod behövs."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Prova själv",
+    "title": "Ändra det. Rör på marknaden. Se hur det följer med.",
+    "text": "Till vänster finns kortets egen visuella redigerare med alla alternativ den har – utan YAML och utan card-mod. Den andra fliken är marknaden: hur kurserna rör sig i dag, om börsen är öppen, och vad kortet visar när källorna inte svarar.",
+    "tab_editor": "Kortredigerare",
+    "tab_station": "Marknad",
+    "format": "Börja med",
+    "editor_hint": "Det här är kortets egen redigerare, så som Home Assistant visar den. Uppladdade bilder stannar i din webbläsare.",
+    "wrong": "Vad som händer",
+    "market": "Dagens marknad",
+    "ha_language": "Språk i Home Assistant",
+    "tip": "Klicka på ett instrument: dess detaljer öppnas, med diagram, nyckeltal, innehav och nyheter.",
+    "yaml_head": "Vad dashboarden sparar",
+    "reset": "Återställ",
+    "copy": "Kopiera",
+    "yaml_note": "Bara det du har ändrat. Allt annat följer kortets standardvärden, så att en senare version kan förbättra dem.",
+    "note": "Kortet på den här sidan är filen som integrationen levererar. Företagen, indexet, kurserna, köpen och nyheterna bakom det är påhittade. Knapparna som lägger till och ändrar instrument från kortet kräver Home Assistant och visas inte här."
+  },
+  "scenarios": {
+    "open": [
+      "Marknaden öppen",
+      "Börsen handlar och kurserna är färska."
+    ],
+    "closed": [
+      "Marknaden stängd",
+      "Börsen är stängd. Kortet säger det i detaljerna, och kurserna står på den senaste stängningen."
+    ],
+    "silent": [
+      "Källorna tysta",
+      "Ingen källa svarar. Varje instrument behåller sin senaste kurs, och diagram, nyckeltal och nyheter kan inte hämtas."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installera",
+    "title": "Fyra steg till kortet.",
+    "steps": [
+      [
+        "Installera integrationen",
+        "Via Marketplace (HACS), där den finns i standardlistan, eller för hand."
+      ],
+      [
+        "Lägg till integrationen",
+        "{settings} → {devices_services} → {add_integration}: sök efter Market Ticker Ultra och ställ in uppdateringsintervallet, basvalutan och källorna."
+      ],
+      [
+        "Lägg till dina instrument",
+        "På integrationens sida lägger du till ett instrument i portföljen eller bevakningslistan: sök på namn, symbol eller ISIN, välj noteringen och ange vad du äger – eller ingenting, för att bara bevaka det."
+      ],
+      [
+        "Lägg kortet på en dashboard",
+        "{add_card} → Market Ticker Ultra. Allt på den här sidan ställs in i dess visuella redigerare."
+      ]
+    ],
+    "docs": "Läs dokumentationen"
+  },
+  "foot": {
+    "unofficial": "Inofficiell.",
+    "disclaimer": "Kurserna kommer från öppna källor som de är; de kan vara fördröjda, ofullständiga eller felaktiga, och inget här är investeringsrådgivning. Yahoo Finance, Börse Frankfurt, Europeiska centralbanken, Kraken, gold-api.com, Google News, TradingView och Elbstream har ingen koppling till det här projektet.",
+    "simulated": "Marknaden på den här sidan är påhittad: företagen, kurserna och nyheterna är uppdiktade. Inga data lämnar din webbläsare.",
+    "more": "Fler integrationer:",
+    "more_text": "Ta en titt på {hub} för att utforska mina andra integrationer.",
+    "thanks": "Om någon av mina integrationer har hjälpt dig blir jag glad för en kaffe eller en öl.",
+    "coffee": "Buy me a ☕/🍺"
+  },
+  "client": {
+    "copied": "Kopierat"
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom igång",
+      "features": "Funktioner",
+      "entities": "Entiteter",
+      "automations": "Automationer",
+      "card": "Dashboardkort",
+      "help": "Hjälp"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "På den här sidan",
+    "prev": "Föregående",
+    "next": "Nästa"
+  }
+}
