@@ -16112,7 +16112,41 @@
     // to see where the price came from, and is not part of the change.
     const cut = Math.max(0, Math.min(values.length - 2, opts.cut || 0));
     const before = cut > 0 ? stretch(0, cut) : "";
-    const line = stretch(cut, values.length - 1);
+    // The coloured stretch as two paths, cut wherever it crosses the
+    // reference: the part above in the gain colour, the part below in the
+    // loss colour. Plain strokes - a stroke painted with a gradient of two
+    // stops at one offset comes out in the loss colour alone on iOS.
+    const sides = { gain: "", loss: "" };
+    const ends = { gain: "", loss: "" };
+    const piece = (side, xa, ya, xb, yb) => {
+      const from = `${xa.toFixed(2)},${ya.toFixed(2)}`;
+      const to = `${xb.toFixed(2)},${yb.toFixed(2)}`;
+      sides[side] += `${ends[side] === from ? "" : `M${from}`}L${to}`;
+      ends[side] = to;
+    };
+    const refLine = y(reference);
+    for (let i = cut + 1, last = gaps[cut] ? -1 : cut; i < values.length; i++) {
+      if (gaps[i]) {
+        last = -1;
+        continue;
+      }
+      if (last >= 0) {
+        const xa = last * step;
+        const xb = i * step;
+        const ya = y(values[last]);
+        const yb = y(values[i]);
+        const sideA = values[last] >= reference ? "gain" : "loss";
+        const sideB = values[i] >= reference ? "gain" : "loss";
+        if (sideA === sideB) {
+          piece(sideA, xa, ya, xb, yb);
+        } else {
+          const at = xa + ((xb - xa) * (values[last] - reference)) / (values[last] - values[i]);
+          piece(sideA, xa, ya, at, refLine);
+          piece(sideB, at, refLine, xb, yb);
+        }
+      }
+      last = i;
+    }
     const lineStart = (cut * step).toFixed(2);
     const refY = y(reference);
     const split = Math.max(0, Math.min(1, refY / height));
@@ -16138,10 +16172,6 @@
     return (
       `<svg viewBox="0 0 100 ${height}" preserveAspectRatio="none" aria-hidden="true">` +
       `<defs>` +
-      `<linearGradient id="${id}l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${height}">` +
-      `<stop offset="${split}" style="stop-color: var(--mt-gain)"/>` +
-      `<stop offset="${split}" style="stop-color: var(--mt-loss)"/>` +
-      `</linearGradient>` +
       // The fill lies between the curve and the reference: strongest where
       // the curve is furthest from it, gone where the two meet - in the gain
       // colour above the reference and in the loss colour below.
@@ -16165,8 +16195,14 @@
         ? `<path d="${before}" class="before" fill="none" stroke-width="${width}"` +
           ` stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`
         : "") +
-      `<path d="${line}" fill="none" stroke="url(#${id}l)" stroke-width="${width}"` +
-      ` stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>` +
+      ["gain", "loss"]
+        .map((side) =>
+          sides[side]
+            ? `<path d="${sides[side]}" fill="none" style="stroke: var(--mt-${side})" stroke-width="${width}"` +
+              ` stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`
+            : ""
+        )
+        .join("") +
       `</svg>`
     );
   }

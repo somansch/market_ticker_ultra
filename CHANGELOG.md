@@ -2,6 +2,11 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.3
+
+### Fixed
+- **The small curves had one colour in the iOS app.** In Home Assistant's app on an iPhone the coloured part of a curve was drawn in the loss colour throughout, also where it ran above its starting line. It is drawn in the gain colour above and in the loss colour below again, as in a browser.
+
 ## v2.2.2
 
 No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.
