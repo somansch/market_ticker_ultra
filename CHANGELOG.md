@@ -2,6 +2,11 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.4
+
+### Fixed
+- **A portfolio's curve of the day began with a flat line.** A portfolio that is compared with an index took the index's moments into its own curve. An index that is counted before the portfolio's exchanges open - the MSCI World, for one - so put hours in front of the day in which nothing of the portfolio is traded: a flat stretch, and a jump where trading began. The curve now runs over the moments its own positions have prices for, and the index is read at those. The portfolio's return is the same as before.
+
 ## v2.2.3
 
 ### Fixed

@@ -290,9 +290,10 @@ async def async_performance(
     symbol = str(entry.options.get(CONF_BENCHMARK) or "").strip().upper()
     index: History | None = None
     if symbol:
+        # Read at the positions' own moments only: an index is counted
+        # round the clock, and its bars of the hours in which no exchange
+        # of the portfolio trades would draw the portfolio as a flat line.
         index = await history_of(Instrument(id="", source="yahoo", symbol=symbol, type="INDEX", isin=None))
-        if index is not None:
-            days.update(_shown_days(index, by_minute))
 
     # From the latest of those moments on: exchanges close at different
     # hours, and starting earlier would count more than the period for
