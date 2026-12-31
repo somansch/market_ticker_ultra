@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "图表显示",
+  "edPerfUnitHelp": "图表衡量的内容：以百分比表示的收益率，或以投资组合货币表示的收益。指数仅在显示收益率时绘制。",
+  "perfUnitPercent": "收益率 (%)",
+  "perfUnitAmount": "收益 (货币)",
+  "edShowPerfBoth": "第二个数值",
+  "edShowPerfBothHelp": "在图表上方每个数值之后，用括号显示另一个：收益率后显示收益，或收益后显示收益率。"
+}

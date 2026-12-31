@@ -20,4 +20,12 @@ Abaixo das participações fica o **desempenho**: o retorno da carteira no perí
 
 ![O desempenho de uma carteira em um ano com uma linha para cada uma das suas cinco posições, cada uma na sua própria cor e com seu retorno na legenda](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**O gráfico mostra** pode ser definido como **Ganho em moeda**: o gráfico, a escala e a legenda passam a indicar, no lugar do retorno, o que foi ganho na moeda da carteira - a variação do valor sem o que foi comprado ou vendido no período. O índice só é desenhado com o retorno.
+
+![O desempenho de uma carteira em um ano como ganho em moeda, com uma linha e um valor para cada uma das cinco posições](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Segundo valor** coloca na legenda, atrás de cada valor, o outro entre parênteses: o ganho atrás do retorno ou o retorno atrás do ganho. Os dois não precisam andar juntos: o retorno é ponderado pelo tempo, o ganho depende de quanto dinheiro havia na carteira naquele momento.
+
+![O desempenho de uma carteira ao lado do índice, com o ganho em moeda entre parênteses atrás do retorno da carteira](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Um clique em uma entrada da legenda desliga a linha dela, um segundo a liga de novo - a carteira, o índice ou uma posição individual. A escala acompanha as linhas que restam. A escolha vale enquanto a página estiver aberta.

@@ -20,4 +20,12 @@ Sous les parts se trouve la **performance** : le rendement du portefeuille sur l
 
 ![La performance d'un portefeuille sur un an avec une ligne pour chacune de ses cinq positions, chacune dans sa propre couleur et avec son rendement dans la légende](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Le graphique affiche** peut être réglé sur **Plus-value en devise** : le graphique, son échelle et la légende indiquent alors, à la place du rendement, ce qui a été gagné dans la devise du portefeuille - la variation de la valeur sans ce qui a été acheté ou vendu pendant la période. L'indice n'est tracé qu'avec le rendement.
+
+![La performance d'un portefeuille sur un an sous forme de plus-value en devise, avec une ligne et un montant pour chacune de ses cinq positions](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Second chiffre** place dans la légende, derrière chaque chiffre, l'autre entre parenthèses : la plus-value derrière le rendement, ou le rendement derrière la plus-value. Les deux n'évoluent pas forcément de la même façon : le rendement est pondéré dans le temps, la plus-value dépend de la somme qui se trouvait alors dans le portefeuille.
+
+![La performance d'un portefeuille à côté de son indice, avec la plus-value en devise entre parenthèses derrière le rendement du portefeuille](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Un clic sur une entrée de la légende masque sa ligne, un second la réaffiche - le portefeuille, l'indice ou une position individuelle. L'échelle suit les lignes qui restent. Le choix vaut tant que la page reste ouverte.

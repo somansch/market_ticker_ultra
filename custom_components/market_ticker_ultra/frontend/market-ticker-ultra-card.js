@@ -498,6 +498,12 @@
       edPerfLinesHelp: "What the chart draws: the portfolio as a whole, or each of its positions in its own colour.",
       perfLinesPortfolio: "Whole portfolio",
       perfLinesPositions: "Single positions",
+      edPerfUnit: "Chart shows",
+      edPerfUnitHelp: "What the chart measures: the return in percent, or the gain in the portfolio's currency. The index is drawn with the return only.",
+      perfUnitPercent: "Return in %",
+      perfUnitAmount: "Gain in currency",
+      edShowPerfBoth: "Second figure",
+      edShowPerfBothHelp: "Behind each figure above the chart, the other one in brackets: the gain behind the return, or the return behind the gain.",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "The sum of all positions.",
       edElAllocName: "Name",
@@ -1241,6 +1247,12 @@
       edPerfLinesHelp: "Was das Diagramm zeichnet: das Depot als Ganzes oder jede Position in ihrer eigenen Farbe.",
       perfLinesPortfolio: "Depot gesamt",
       perfLinesPositions: "Einzelne Positionen",
+      edPerfUnit: "Diagramm zeigt",
+      edPerfUnitHelp: "Was das Diagramm misst: die Rendite in Prozent oder den Gewinn in der Depotwährung. Den Vergleichsindex gibt es nur bei der Rendite.",
+      perfUnitPercent: "Rendite in %",
+      perfUnitAmount: "Gewinn in Währung",
+      edShowPerfBoth: "Zweite Angabe",
+      edShowPerfBothHelp: "Hinter jeder Angabe über dem Diagramm die jeweils andere in Klammern: der Gewinn hinter der Rendite oder die Rendite hinter dem Gewinn.",
       edElAllocTotal: "Gesamtsumme",
       edElAllocTotalHelp: "Die Summe aller Positionen.",
       edElAllocName: "Name",
@@ -1995,6 +2007,12 @@
       edPerfLinesHelp: "Co graf kreslí: portfolio jako celek, nebo každou jeho pozici vlastní barvou.",
       perfLinesPortfolio: "Celé portfolio",
       perfLinesPositions: "Jednotlivé pozice",
+      edPerfUnit: "Graf zobrazuje",
+      edPerfUnitHelp: "Co graf měří: výnos v procentech, nebo zisk v měně portfolia. Index se kreslí jen u výnosu.",
+      perfUnitPercent: "Výnos v %",
+      perfUnitAmount: "Zisk v měně",
+      edShowPerfBoth: "Druhý údaj",
+      edShowPerfBothHelp: "Za každým údajem nad grafem ten druhý v závorce: zisk za výnosem, nebo výnos za ziskem.",
       edElAllocTotal: "Celkem",
       edElAllocTotalHelp: "Součet všech pozic.",
       edElAllocName: "Název",
@@ -2748,6 +2766,12 @@
       edPerfLinesHelp: "Hvad diagrammet tegner: porteføljen som helhed eller hver af dens positioner i sin egen farve.",
       perfLinesPortfolio: "Hele porteføljen",
       perfLinesPositions: "Enkelte positioner",
+      edPerfUnit: "Diagrammet viser",
+      edPerfUnitHelp: "Hvad diagrammet måler: afkastet i procent eller gevinsten i porteføljens valuta. Indekset tegnes kun sammen med afkastet.",
+      perfUnitPercent: "Afkast i %",
+      perfUnitAmount: "Gevinst i valuta",
+      edShowPerfBoth: "Andet tal",
+      edShowPerfBothHelp: "Efter hvert tal over diagrammet det andet i parentes: gevinsten efter afkastet eller afkastet efter gevinsten.",
       edElAllocTotal: "I alt",
       edElAllocTotalHelp: "Summen af alle positioner.",
       edElAllocName: "Navn",
@@ -3501,6 +3525,12 @@
       edPerfLinesHelp: "Lo que dibuja el gráfico: la cartera en conjunto o cada una de sus posiciones con su propio color.",
       perfLinesPortfolio: "Cartera completa",
       perfLinesPositions: "Posiciones individuales",
+      edPerfUnit: "El gráfico muestra",
+      edPerfUnitHelp: "Lo que mide el gráfico: la rentabilidad en porcentaje o la ganancia en la moneda de la cartera. El índice solo se dibuja con la rentabilidad.",
+      perfUnitPercent: "Rentabilidad en %",
+      perfUnitAmount: "Ganancia en moneda",
+      edShowPerfBoth: "Segunda cifra",
+      edShowPerfBothHelp: "Detrás de cada cifra sobre el gráfico, la otra entre paréntesis: la ganancia detrás de la rentabilidad o la rentabilidad detrás de la ganancia.",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "La suma de todas las posiciones.",
       edElAllocName: "Nombre",
@@ -4254,6 +4284,12 @@
       edPerfLinesHelp: "Mitä kaavio piirtää: salkun kokonaisuutena tai jokaisen sen position omalla värillään.",
       perfLinesPortfolio: "Koko salkku",
       perfLinesPositions: "Yksittäiset positiot",
+      edPerfUnit: "Kaavio näyttää",
+      edPerfUnitHelp: "Mitä kaavio mittaa: tuoton prosentteina tai voiton salkun valuutassa. Indeksi piirretään vain tuoton kanssa.",
+      perfUnitPercent: "Tuotto %",
+      perfUnitAmount: "Voitto valuuttana",
+      edShowPerfBoth: "Toinen luku",
+      edShowPerfBothHelp: "Jokaisen kaavion yläpuolella olevan luvun perässä toinen suluissa: voitto tuoton perässä tai tuotto voiton perässä.",
       edElAllocTotal: "Yhteensä",
       edElAllocTotalHelp: "Kaikkien omistusten summa.",
       edElAllocName: "Nimi",
@@ -5007,6 +5043,12 @@
       edPerfLinesHelp: "Ce que trace le graphique : le portefeuille dans son ensemble, ou chacune de ses positions dans sa propre couleur.",
       perfLinesPortfolio: "Portefeuille entier",
       perfLinesPositions: "Positions individuelles",
+      edPerfUnit: "Le graphique affiche",
+      edPerfUnitHelp: "Ce que mesure le graphique : le rendement en pourcentage ou la plus-value dans la devise du portefeuille. L'indice n'est tracé qu'avec le rendement.",
+      perfUnitPercent: "Rendement en %",
+      perfUnitAmount: "Plus-value en devise",
+      edShowPerfBoth: "Second chiffre",
+      edShowPerfBothHelp: "Derrière chaque chiffre au-dessus du graphique, l'autre entre parenthèses : la plus-value derrière le rendement, ou le rendement derrière la plus-value.",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "La somme de toutes les positions.",
       edElAllocName: "Nom",
@@ -5760,6 +5802,12 @@
       edPerfLinesHelp: "Cosa disegna il grafico: il portafoglio nel suo insieme oppure ogni sua posizione nel proprio colore.",
       perfLinesPortfolio: "Intero portafoglio",
       perfLinesPositions: "Singole posizioni",
+      edPerfUnit: "Il grafico mostra",
+      edPerfUnitHelp: "Cosa misura il grafico: il rendimento in percentuale oppure il guadagno nella valuta del portafoglio. L'indice viene disegnato solo con il rendimento.",
+      perfUnitPercent: "Rendimento in %",
+      perfUnitAmount: "Guadagno in valuta",
+      edShowPerfBoth: "Secondo valore",
+      edShowPerfBothHelp: "Dietro ogni valore sopra il grafico, l'altro tra parentesi: il guadagno dietro il rendimento oppure il rendimento dietro il guadagno.",
       edElAllocTotal: "Totale",
       edElAllocTotalHelp: "La somma di tutte le posizioni.",
       edElAllocName: "Nome",
@@ -6513,6 +6561,12 @@
       edPerfLinesHelp: "チャートに描く内容: ポートフォリオ全体、または各ポジションをそれぞれの色で描きます。",
       perfLinesPortfolio: "ポートフォリオ全体",
       perfLinesPositions: "個別のポジション",
+      edPerfUnit: "チャートの表示",
+      edPerfUnitHelp: "チャートで測るもの: パーセントでのリターン、またはポートフォリオの通貨での損益。インデックスはリターンのときだけ描かれます。",
+      perfUnitPercent: "リターン (%)",
+      perfUnitAmount: "損益 (通貨)",
+      edShowPerfBoth: "2 つ目の数値",
+      edShowPerfBothHelp: "チャートの上の各数値の後ろに、もう一方を括弧で表示します: リターンの後ろに損益、または損益の後ろにリターン。",
       edElAllocTotal: "合計",
       edElAllocTotalHelp: "すべてのポジションの合計です。",
       edElAllocName: "名前",
@@ -7266,6 +7320,12 @@
       edPerfLinesHelp: "Ką braižo diagrama: visą portfelį arba kiekvieną jo poziciją sava spalva.",
       perfLinesPortfolio: "Visas portfelis",
       perfLinesPositions: "Atskiros pozicijos",
+      edPerfUnit: "Diagrama rodo",
+      edPerfUnitHelp: "Ką matuoja diagrama: grąžą procentais arba pelną portfelio valiuta. Indeksas braižomas tik su grąža.",
+      perfUnitPercent: "Grąža %",
+      perfUnitAmount: "Pelnas valiuta",
+      edShowPerfBoth: "Antras skaičius",
+      edShowPerfBothHelp: "Po kiekvieno skaičiaus virš diagramos – kitas skliaustuose: pelnas po grąžos arba grąža po pelno.",
       edElAllocTotal: "Iš viso",
       edElAllocTotalHelp: "Visų pozicijų suma.",
       edElAllocName: "Pavadinimas",
@@ -8019,6 +8079,12 @@
       edPerfLinesHelp: "Hva diagrammet tegner: porteføljen som helhet, eller hver av posisjonene i sin egen farge.",
       perfLinesPortfolio: "Hele porteføljen",
       perfLinesPositions: "Enkeltposisjoner",
+      edPerfUnit: "Diagrammet viser",
+      edPerfUnitHelp: "Hva diagrammet måler: avkastningen i prosent eller gevinsten i porteføljens valuta. Indeksen tegnes bare sammen med avkastningen.",
+      perfUnitPercent: "Avkastning i %",
+      perfUnitAmount: "Gevinst i valuta",
+      edShowPerfBoth: "Andre tall",
+      edShowPerfBothHelp: "Etter hvert tall over diagrammet det andre i parentes: gevinsten etter avkastningen eller avkastningen etter gevinsten.",
       edElAllocTotal: "Totalt",
       edElAllocTotalHelp: "Summen av alle posisjoner.",
       edElAllocName: "Navn",
@@ -8772,6 +8838,12 @@
       edPerfLinesHelp: "Wat de grafiek tekent: de portefeuille als geheel, of elke positie in haar eigen kleur.",
       perfLinesPortfolio: "Hele portefeuille",
       perfLinesPositions: "Afzonderlijke posities",
+      edPerfUnit: "Grafiek toont",
+      edPerfUnitHelp: "Wat de grafiek meet: het rendement in procenten of de winst in de valuta van de portefeuille. De index wordt alleen bij het rendement getekend.",
+      perfUnitPercent: "Rendement in %",
+      perfUnitAmount: "Winst in valuta",
+      edShowPerfBoth: "Tweede cijfer",
+      edShowPerfBothHelp: "Achter elk cijfer boven de grafiek het andere tussen haakjes: de winst achter het rendement of het rendement achter de winst.",
       edElAllocTotal: "Totaal",
       edElAllocTotalHelp: "De som van alle posities.",
       edElAllocName: "Naam",
@@ -9525,6 +9597,12 @@
       edPerfLinesHelp: "Co rysuje wykres: portfel jako całość albo każdą jego pozycję we własnym kolorze.",
       perfLinesPortfolio: "Cały portfel",
       perfLinesPositions: "Pojedyncze pozycje",
+      edPerfUnit: "Wykres pokazuje",
+      edPerfUnitHelp: "Co mierzy wykres: stopę zwrotu w procentach albo zysk w walucie portfela. Indeks jest rysowany tylko przy stopie zwrotu.",
+      perfUnitPercent: "Stopa zwrotu w %",
+      perfUnitAmount: "Zysk w walucie",
+      edShowPerfBoth: "Druga wartość",
+      edShowPerfBothHelp: "Za każdą wartością nad wykresem ta druga w nawiasie: zysk za stopą zwrotu albo stopa zwrotu za zyskiem.",
       edElAllocTotal: "Suma",
       edElAllocTotalHelp: "Suma wszystkich pozycji.",
       edElAllocName: "Nazwa",
@@ -10278,6 +10356,12 @@
       edPerfLinesHelp: "O que o gráfico desenha: a carteira como um todo ou cada uma das posições na própria cor.",
       perfLinesPortfolio: "Carteira inteira",
       perfLinesPositions: "Posições individuais",
+      edPerfUnit: "O gráfico mostra",
+      edPerfUnitHelp: "O que o gráfico mede: o retorno em porcentagem ou o ganho na moeda da carteira. O índice só é desenhado com o retorno.",
+      perfUnitPercent: "Retorno em %",
+      perfUnitAmount: "Ganho em moeda",
+      edShowPerfBoth: "Segundo valor",
+      edShowPerfBothHelp: "Atrás de cada valor acima do gráfico, o outro entre parênteses: o ganho atrás do retorno ou o retorno atrás do ganho.",
       edElAllocTotal: "Total",
       edElAllocTotalHelp: "A soma de todas as posições.",
       edElAllocName: "Nome",
@@ -11031,6 +11115,12 @@
       edPerfLinesHelp: "Что рисует график: портфель целиком или каждую его позицию своим цветом.",
       perfLinesPortfolio: "Весь портфель",
       perfLinesPositions: "Отдельные позиции",
+      edPerfUnit: "График показывает",
+      edPerfUnitHelp: "Что измеряет график: доходность в процентах или прибыль в валюте портфеля. Индекс рисуется только вместе с доходностью.",
+      perfUnitPercent: "Доходность в %",
+      perfUnitAmount: "Прибыль в валюте",
+      edShowPerfBoth: "Второе значение",
+      edShowPerfBothHelp: "После каждого значения над графиком — другое в скобках: прибыль после доходности или доходность после прибыли.",
       edElAllocTotal: "Итого",
       edElAllocTotalHelp: "Сумма всех позиций.",
       edElAllocName: "Название",
@@ -11784,6 +11874,12 @@
       edPerfLinesHelp: "Čo graf kreslí: portfólio ako celok alebo každú jeho pozíciu vlastnou farbou.",
       perfLinesPortfolio: "Celé portfólio",
       perfLinesPositions: "Jednotlivé pozície",
+      edPerfUnit: "Graf zobrazuje",
+      edPerfUnitHelp: "Čo graf meria: výnos v percentách alebo zisk v mene portfólia. Index sa kreslí len pri výnose.",
+      perfUnitPercent: "Výnos v %",
+      perfUnitAmount: "Zisk v mene",
+      edShowPerfBoth: "Druhý údaj",
+      edShowPerfBothHelp: "Za každým údajom nad grafom ten druhý v zátvorke: zisk za výnosom alebo výnos za ziskom.",
       edElAllocTotal: "Spolu",
       edElAllocTotalHelp: "Súčet všetkých pozícií.",
       edElAllocName: "Názov",
@@ -12537,6 +12633,12 @@
       edPerfLinesHelp: "Vad diagrammet ritar: portföljen som helhet, eller var och en av positionerna i sin egen färg.",
       perfLinesPortfolio: "Hela portföljen",
       perfLinesPositions: "Enskilda positioner",
+      edPerfUnit: "Diagrammet visar",
+      edPerfUnitHelp: "Vad diagrammet mäter: avkastningen i procent eller vinsten i portföljens valuta. Indexet ritas bara tillsammans med avkastningen.",
+      perfUnitPercent: "Avkastning i %",
+      perfUnitAmount: "Vinst i valuta",
+      edShowPerfBoth: "Andra värdet",
+      edShowPerfBothHelp: "Efter varje värde ovanför diagrammet det andra inom parentes: vinsten efter avkastningen eller avkastningen efter vinsten.",
       edElAllocTotal: "Totalt",
       edElAllocTotalHelp: "Summan av alla innehav.",
       edElAllocName: "Namn",
@@ -13290,6 +13392,12 @@
       edPerfLinesHelp: "Grafiğin çizdiği şey: portföyün tamamı veya her bir pozisyon kendi renginde.",
       perfLinesPortfolio: "Tüm portföy",
       perfLinesPositions: "Tek tek pozisyonlar",
+      edPerfUnit: "Grafik gösterir",
+      edPerfUnitHelp: "Grafiğin ölçtüğü şey: yüzde olarak getiri veya portföyün para biriminde kâr. Endeks yalnızca getiriyle birlikte çizilir.",
+      perfUnitPercent: "Getiri (%)",
+      perfUnitAmount: "Para birimiyle kâr",
+      edShowPerfBoth: "İkinci değer",
+      edShowPerfBothHelp: "Grafiğin üstündeki her değerin arkasında diğeri parantez içinde: getirinin arkasında kâr veya kârın arkasında getiri.",
       edElAllocTotal: "Toplam",
       edElAllocTotalHelp: "Tüm pozisyonların toplamı.",
       edElAllocName: "Ad",
@@ -14043,6 +14151,12 @@
       edPerfLinesHelp: "图表绘制的内容：整个投资组合，或以各自颜色绘制每个持仓。",
       perfLinesPortfolio: "整个投资组合",
       perfLinesPositions: "单个持仓",
+      edPerfUnit: "图表显示",
+      edPerfUnitHelp: "图表衡量的内容：以百分比表示的收益率，或以投资组合货币表示的收益。指数仅在显示收益率时绘制。",
+      perfUnitPercent: "收益率 (%)",
+      perfUnitAmount: "收益 (货币)",
+      edShowPerfBoth: "第二个数值",
+      edShowPerfBothHelp: "在图表上方每个数值之后，用括号显示另一个：收益率后显示收益，或收益后显示收益率。",
       edElAllocTotal: "总计",
       edElAllocTotalHelp: "所有持仓的总和。",
       edElAllocName: "名称",
@@ -14405,6 +14519,11 @@
     // What the performance draws: "portfolio", the portfolio's one line,
     // or "positions", a line for each position in its own colour.
     perf_lines: "portfolio",
+    // What it measures: "percent", the time-weighted return, or "amount",
+    // the gain in the portfolio's currency - and whether the portfolio's
+    // figure above the chart has the other one behind it.
+    perf_unit: "percent",
+    show_perf_both: false,
     show_perf_index: true,
     // The performance's heading - empty for the card's own word -, the
     // periods it offers and the one it starts with. Its own, not the
@@ -17813,12 +17932,18 @@
       const days = Array.isArray(data.days) ? data.days : [];
       // The Comparison format has no line of the whole: its moments stand
       // in for it, so that everything below counts the same.
-      const own = compare ? days.map(() => null) : Array.isArray(data.portfolio) ? data.portfolio : [];
+      // In money where the card is set to: what was gained up to each
+      // moment, in the portfolio's currency, in the return's place.
+      const inMoney = !compare && config.perf_unit === "amount" && Array.isArray(data.portfolio_gain);
+      const currency = data.currency || "";
+      const own = compare ? days.map(() => null) : inMoney ? data.portfolio_gain : Array.isArray(data.portfolio) ? data.portfolio : [];
       if (own.length < 2) return say(compare ? str.noData : str.perfEmpty);
       // The lines switched off in the legend: the card's own, for as long
       // as it stands on the page.
       const hidden = this._perfHidden || (this._perfHidden = new Set());
-      const indexAll = !compare && config.show_perf_index !== false && Array.isArray(data.benchmark) ? data.benchmark : null;
+      // An index gains no money: it is drawn with the return only.
+      const indexAll =
+        !compare && !inMoney && config.show_perf_index !== false && Array.isArray(data.benchmark) ? data.benchmark : null;
       const index = indexAll && !hidden.has("index") ? indexAll : null;
       // A line for each position in the portfolio's place, where the card
       // is set to: in the colour and the order its share has above. One
@@ -17832,7 +17957,7 @@
       const lines =
         (compare || config.perf_lines === "positions") && Array.isArray(data.positions) && data.positions.length
           ? data.positions
-              .filter((position) => Array.isArray(position.series))
+              .filter((position) => Array.isArray(inMoney ? position.gain_series : position.series))
               .map((position, at) => {
                 const item = (INSTRUMENTS.list || []).find((entry) => entry.id === position.id);
                 const rank = order.includes(position.id) ? order.indexOf(position.id) : order.length + at;
@@ -17840,8 +17965,9 @@
                   id: position.id,
                   name: (item && item.name) || position.name || "",
                   color: colours.get(position.id) || (item && ownColor(item.color) ? item.color : "") || spare(rank),
-                  values: position.series,
-                  result: position.return,
+                  values: inMoney ? position.gain_series : position.series,
+                  result: inMoney ? position.gain : position.return,
+                  other: inMoney ? position.return : position.gain,
                   rank,
                 };
               })
@@ -17873,8 +17999,11 @@
         return d;
       };
       const still = ` vector-effect="non-scaling-stroke" fill="none" stroke-linejoin="round"`;
-      const figure = (value) =>
-        isNumber(value) ? `<b class="${gainClass(value)}">${escapeHtml(percent(hass, value))}</b>` : "";
+      const inPercent = (value) => percent(hass, value);
+      const inCurrency = (value) => money(hass, value, currency, true);
+      const text = inMoney ? inCurrency : inPercent;
+      const figure = (value, say = text) =>
+        isNumber(value) ? `<b class="${gainClass(value)}">${escapeHtml(say(value))}</b>` : "";
       // A day - or, within a day, a minute, which the integration names in
       // universal time.
       const day = (text) => {
@@ -17890,12 +18019,24 @@
       };
       // The scale at the right: round steps in percent, four or five of
       // them, each with its line across the chart.
-      const step = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find((size) => span / size <= 5) || 10000;
+      // In money the steps go on as far as the gain does, from a cent.
+      const sizes = inMoney
+        ? Array.from({ length: 36 }, (_, at) => [1, 2, 5][at % 3] * 10 ** (Math.floor(at / 3) - 2))
+        : [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000];
+      const step = sizes.find((size) => span / size <= 5) || (inMoney ? sizes[sizes.length - 1] : 10000);
       const ticks = [];
-      for (let tick = Math.ceil(low / step) * step; tick <= high + 1e-9; tick += step) ticks.push(Math.round(tick * 10) / 10);
-      const digits = step < 1 ? 1 : 0;
+      const fine = inMoney ? 100 : 10;
+      for (let tick = Math.ceil(low / step - 1e-9) * step; tick <= high + step * 1e-6; tick += step) {
+        ticks.push(Math.round(tick * fine) / fine);
+      }
+      const digits = inMoney ? (step < 1 ? 2 : 0) : step < 1 ? 1 : 0;
+      const tickFormat = { minimumFractionDigits: digits, maximumFractionDigits: digits, signDisplay: "exceptZero" };
       const tickText = (value) =>
-        numberFormat(hass, { minimumFractionDigits: digits, maximumFractionDigits: digits, signDisplay: "exceptZero" }).format(value) + "%";
+        !inMoney
+          ? numberFormat(hass, tickFormat).format(value) + "%"
+          : isCurrency(currency)
+            ? numberFormat(hass, { style: "currency", currency, ...tickFormat }).format(value)
+            : numberFormat(hass, tickFormat).format(value) + (currency ? ` ${currency}` : "");
       const left = compare ? [] : Array.isArray(data.left_out) ? data.left_out : [];
       // The portfolio's line drawn twice, each drawing cut to its side of
       // the starting value: above it in the gain colour, below it in the
@@ -17916,17 +18057,24 @@
         name: group ? group.name : "",
         indexName: data.benchmark_name || "",
         when: day,
+        text,
       };
-      const entryOf = (kind, key, off, mark, name, result) =>
+      // The portfolio's own figure - or each position's -, and behind it
+      // in brackets the other one where the card is set to: the gain
+      // behind the return, or the other way.
+      const result = inMoney ? data.gain : data.return;
+      const otherText = inMoney ? inPercent : inCurrency;
+      const second = (value) => (config.show_perf_both === true ? figure(value, (other) => `(${otherText(other)})`) : "");
+      const entryOf = (kind, key, off, mark, name, result, more = "") =>
         `<span class="${kind}${off ? " off" : ""}" data-action="perf-line" data-key="${escapeHtml(key)}" role="button" tabindex="0"` +
-        ` aria-pressed="${off ? "false" : "true"}" title="${escapeHtml(str.perfLineToggle)}"><i${mark}></i>${escapeHtml(name)} ${figure(result)}</span>`;
+        ` aria-pressed="${off ? "false" : "true"}" title="${escapeHtml(str.perfLineToggle)}"><i${mark}></i>${escapeHtml(name)} ${figure(result)}${more}</span>`;
       const legend =
         `<div class="pf-legend" style="${elementStyle(config, "perf_legend")}">` +
         (lines
           ? lines
-              .map((line) => entryOf("pf-pos", line.id, hidden.has(line.id), ` style="background: ${escapeHtml(line.color)}"`, line.name, line.result))
+              .map((line) => entryOf("pf-pos", line.id, hidden.has(line.id), ` style="background: ${escapeHtml(line.color)}"`, line.name, line.result, second(line.other)))
               .join("")
-          : entryOf(`pf-own ${isNumber(data.return) && data.return < 0 ? "loss" : "gain"}`, "own", hidden.has("own"), "", group.name, data.return)) +
+          : entryOf(`pf-own ${isNumber(result) && result < 0 ? "loss" : "gain"}`, "own", hidden.has("own"), "", group.name, result, second(inMoney ? data.return : data.gain))) +
         (indexAll ? entryOf("pf-index", "index", hidden.has("index"), "", data.benchmark_name || "", data.benchmark_return) : "") +
         `</div>`;
       return (
@@ -17981,7 +18129,7 @@
             .map(
               (line) =>
                 `<span class="avg pf-pos ${gainClass(line.values[at])}"><i style="background: ${escapeHtml(line.color)}"></i>${escapeHtml(line.name)} ` +
-                `<b>${escapeHtml(percent(this._hass, line.values[at]))}</b></span>`
+                `<b>${escapeHtml(series.text(line.values[at]))}</b></span>`
             )
             .join("")
         : null;
@@ -17992,7 +18140,7 @@
       cursor.querySelector(".dot").style.top = `${series.tops[at]}%`;
       const row = (kind, name, figure) =>
         `<span class="avg ${kind} ${gainClass(figure)}"><i></i>${escapeHtml(name)} ` +
-        `<b>${escapeHtml(percent(this._hass, figure))}</b></span>`;
+        `<b>${escapeHtml(series.text(figure))}</b></span>`;
       const beside = series.index ? series.index[at] : null;
       tip.hidden = false;
       // The moment is escaped where it is put into words.
@@ -22993,6 +23141,19 @@
             { value: "positions", label: str.perfLinesPositions },
           ]), true);
         perfLines.dataset.withPerf = "";
+        // The return in percent, or the gain in money - and the other one
+        // behind the portfolio's figure.
+        const perfUnit = this._fieldRow(str.edPerfUnit, str.edPerfUnitHelp,
+          this._select("perf_unit", [
+            { value: "percent", label: str.perfUnitPercent },
+            { value: "amount", label: str.perfUnitAmount },
+          ]), true);
+        perfUnit.dataset.withPerf = "";
+        perfUnit.dataset.notCompare = "";
+        const perfBoth = this._toggleRow("show_perf_both", str.edShowPerfBoth, str.edShowPerfBothHelp);
+        perfBoth.classList.add("sub-field-row", "sub-toggle-row");
+        perfBoth.dataset.withPerf = "";
+        perfBoth.dataset.notCompare = "";
         const periods = this._perfRangeRow(str);
         periods.classList.add("sub-field-row");
         periods.dataset.withPerf = "";
@@ -23053,6 +23214,8 @@
             allocOnly(this._toggleRow("show_performance", str.edShowPerf, str.edShowPerfHelp)),
             heading,
             perfLines,
+            perfUnit,
+            perfBoth,
             index,
             periods,
           ])

@@ -20,4 +20,12 @@ Pod udziałami znajdują się **wyniki**: stopa zwrotu portfela w wybranym okres
 
 ![Wyniki portfela w ciągu roku z linią dla każdej z jego pięciu pozycji, każda we własnym kolorze i ze swoją stopą zwrotu w legendzie](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Wykres pokazuje** można ustawić na **Zysk w walucie**: wykres, jego skala i legenda podają wtedy zamiast stopy zwrotu to, ile zyskano w walucie portfela – zmianę wartości bez tego, co w danym okresie kupiono lub sprzedano. Indeks jest rysowany tylko przy stopie zwrotu.
+
+![Wyniki portfela w ciągu roku jako zysk w walucie, z linią i kwotą dla każdej z jego pięciu pozycji](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Druga wartość** dodaje w legendzie za każdą wartością tę drugą w nawiasie: zysk za stopą zwrotu albo stopę zwrotu za zyskiem. Obie nie muszą zmieniać się tak samo: stopa zwrotu jest ważona czasem, a zysk zależy od tego, ile pieniędzy było wtedy w portfelu.
+
+![Wyniki portfela obok jego indeksu, z zyskiem w walucie w nawiasie za stopą zwrotu portfela](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Kliknięcie wpisu legendy wyłącza jego linię, drugie włącza ją ponownie - portfel, indeks lub pojedynczą pozycję. Skala podąża za liniami, które zostały. Wybór obowiązuje tak długo, jak otwarta jest strona.

@@ -97,16 +97,20 @@ def _moves(lots: Any) -> list[tuple[str | None, float, float]]:
 def time_weighted(
     days: list[str],
     positions: list[tuple[list[tuple[str | None, float, float]], _Series, _Series | float]],
-) -> tuple[list[str], list[float]]:
+) -> tuple[list[str], list[float], list[float]]:
     """The chained return day by day, in percent, from the first day on
-    which anything is held - with the days it covers.
+    which anything is held - with the days it covers, and what was gained
+    up to each of them in money: the value's change without what came in
+    or went out.
 
     A position: its purchases and sales, its prices, and its currency's
     rate - a series, or one figure for every day.
     """
     shown: list[str] = []
     series: list[float] = []
+    gains: list[float] = []
     growth = 1.0
+    gained = 0.0
     before: float | None = None
     last_day: str | None = None
     for day in days:
@@ -131,16 +135,19 @@ def time_weighted(
                 before = value
                 shown.append(day)
                 series.append(0.0)
+                gains.append(0.0)
             continue
         # With nothing held the day before - everything was sold - there is
         # nothing to measure a return on: the chain stands still until the
         # next purchase, and goes on from there.
         if before > 0:
             growth *= (value - flow) / before
+        gained += value - flow - before
         before = value
         shown.append(day)
         series.append((growth - 1) * 100)
-    return shown, series
+        gains.append(gained)
+    return shown, series, gains
 
 
 async def async_compare(
@@ -300,7 +307,7 @@ async def async_performance(
     # those that close late.
     begin = max(starts) if starts else ""
     timeline = sorted(day for day in days if day >= begin)
-    shown, series = time_weighted(timeline, positions) if positions else ([], [])
+    shown, series, gains = time_weighted(timeline, positions) if positions else ([], [], [])
     compared: list[float | None] | None = None
     if index is not None and shown:
         closes = _Series(_closes(index, by_minute))
@@ -320,14 +327,17 @@ async def async_performance(
     for (subentry_id, title), (moves, prices, rates) in zip(owners, positions, strict=True):
         # The portfolio's pass has read these series to their end.
         alone = (moves, prices.again(), rates.again() if isinstance(rates, _Series) else rates)
-        own_days, own_series = time_weighted(timeline, [alone])
+        own_days, own_series, own_gains = time_weighted(timeline, [alone])
         at = dict(zip(own_days, own_series, strict=True))
+        gain_at = dict(zip(own_days, own_gains, strict=True))
         singles.append(
             {
                 "id": subentry_id,
                 "name": title,
                 "series": [None if day not in at else round(at[day], 3) for day in shown],
                 "return": round(own_series[-1], 2) if own_series else None,
+                "gain_series": [None if day not in gain_at else round(gain_at[day], 2) for day in shown],
+                "gain": round(own_gains[-1], 2) if own_gains else None,
             }
         )
 
@@ -341,6 +351,8 @@ async def async_performance(
         "benchmark_symbol": symbol or None,
         "benchmark_name": BENCHMARKS.get(symbol, symbol) if symbol else None,
         "return": round(series[-1], 2) if series else None,
+        "portfolio_gain": [round(value, 2) for value in gains],
+        "gain": round(gains[-1], 2) if gains else None,
         "benchmark_return": (
             round(compared[-1], 2) if compared and compared[-1] is not None else None
         ),

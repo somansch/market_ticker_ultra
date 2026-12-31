@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Kaavio näyttää",
+  "edPerfUnitHelp": "Mitä kaavio mittaa: tuoton prosentteina tai voiton salkun valuutassa. Indeksi piirretään vain tuoton kanssa.",
+  "perfUnitPercent": "Tuotto %",
+  "perfUnitAmount": "Voitto valuuttana",
+  "edShowPerfBoth": "Toinen luku",
+  "edShowPerfBothHelp": "Jokaisen kaavion yläpuolella olevan luvun perässä toinen suluissa: voitto tuoton perässä tai tuotto voiton perässä."
+}

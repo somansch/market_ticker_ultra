@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "O gráfico mostra",
+  "edPerfUnitHelp": "O que o gráfico mede: o retorno em porcentagem ou o ganho na moeda da carteira. O índice só é desenhado com o retorno.",
+  "perfUnitPercent": "Retorno em %",
+  "perfUnitAmount": "Ganho em moeda",
+  "edShowPerfBoth": "Segundo valor",
+  "edShowPerfBothHelp": "Atrás de cada valor acima do gráfico, o outro entre parênteses: o ganho atrás do retorno ou o retorno atrás do ganho."
+}

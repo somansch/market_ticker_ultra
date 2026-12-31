@@ -20,4 +20,12 @@ Sotto i pesi sta la **performance**: il rendimento del portafoglio nel periodo s
 
 ![La performance di un portafoglio in un anno con una linea per ognuna delle sue cinque posizioni, ciascuna nel proprio colore e con il suo rendimento nella legenda](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Il grafico mostra** può essere impostato su **Guadagno in valuta**: il grafico, la sua scala e la legenda indicano allora, al posto del rendimento, quanto è stato guadagnato nella valuta del portafoglio - la variazione del valore senza ciò che è stato comprato o venduto nel periodo. L'indice viene disegnato solo con il rendimento.
+
+![La performance di un portafoglio in un anno come guadagno in valuta, con una linea e un importo per ciascuna delle sue cinque posizioni](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Secondo valore** mette nella legenda, dietro ogni valore, l'altro tra parentesi: il guadagno dietro il rendimento oppure il rendimento dietro il guadagno. I due non si muovono per forza allo stesso modo: il rendimento è ponderato per il tempo, il guadagno dipende da quanto denaro c'era in quel momento nel portafoglio.
+
+![La performance di un portafoglio accanto al suo indice, con il guadagno in valuta tra parentesi dietro il rendimento del portafoglio](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Un clic su una voce della legenda disattiva la sua linea, un secondo la riattiva - il portafoglio, l'indice o una singola posizione. La scala segue le linee rimaste. La scelta vale finché la pagina resta aperta.

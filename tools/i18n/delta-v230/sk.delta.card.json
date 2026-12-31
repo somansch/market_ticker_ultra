@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Graf zobrazuje",
+  "edPerfUnitHelp": "Čo graf meria: výnos v percentách alebo zisk v mene portfólia. Index sa kreslí len pri výnose.",
+  "perfUnitPercent": "Výnos v %",
+  "perfUnitAmount": "Zisk v mene",
+  "edShowPerfBoth": "Druhý údaj",
+  "edShowPerfBothHelp": "Za každým údajom nad grafom ten druhý v zátvorke: zisk za výnosom alebo výnos za ziskom."
+}

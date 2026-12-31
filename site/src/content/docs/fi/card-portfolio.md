@@ -20,4 +20,12 @@ Osuuksien alla on **kehitys**: salkun tuotto valitulla jaksolla viivana ja sen r
 
 ![Salkun kehitys yhden vuoden ajalta, viiva kullekin sen viidestä omistuksesta, jokainen omalla värillään ja tuotto selitteessä](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Kaavio näyttää** voidaan asettaa arvoon **Voitto valuuttana**: kaavio, sen asteikko ja selite kertovat silloin tuoton sijasta, paljonko salkun valuutassa on voitettu – arvon muutoksen ilman sitä, mitä jakson aikana on ostettu tai myyty. Indeksi piirretään vain tuoton kanssa.
+
+![Salkun kehitys vuoden ajalta voittona valuutassa, viiva ja summa jokaiselle sen viidelle positiolle](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Toinen luku** lisää selitteessä jokaisen luvun perään toisen suluissa: voiton tuoton perään tai tuoton voiton perään. Luvut eivät välttämättä kulje samaan tahtiin: tuotto on aikapainotettu, voitto riippuu siitä, paljonko rahaa salkussa kulloinkin oli.
+
+![Salkun kehitys indeksinsä rinnalla, voitto valuutassa suluissa salkun tuoton perässä](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Selitteen kohteen napsautus kytkee sen viivan pois, toinen napsautus takaisin päälle - salkun, indeksin tai yksittäisen omistuksen. Asteikko seuraa jäljellä olevia viivoja. Valinta on voimassa niin kauan kuin sivu on auki.

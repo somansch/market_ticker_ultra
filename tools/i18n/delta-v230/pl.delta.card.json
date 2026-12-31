@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Wykres pokazuje",
+  "edPerfUnitHelp": "Co mierzy wykres: stopę zwrotu w procentach albo zysk w walucie portfela. Indeks jest rysowany tylko przy stopie zwrotu.",
+  "perfUnitPercent": "Stopa zwrotu w %",
+  "perfUnitAmount": "Zysk w walucie",
+  "edShowPerfBoth": "Druga wartość",
+  "edShowPerfBothHelp": "Za każdą wartością nad wykresem ta druga w nawiasie: zysk za stopą zwrotu albo stopa zwrotu za zyskiem."
+}

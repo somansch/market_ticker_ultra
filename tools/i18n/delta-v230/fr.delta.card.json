@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Le graphique affiche",
+  "edPerfUnitHelp": "Ce que mesure le graphique : le rendement en pourcentage ou la plus-value dans la devise du portefeuille. L'indice n'est tracé qu'avec le rendement.",
+  "perfUnitPercent": "Rendement en %",
+  "perfUnitAmount": "Plus-value en devise",
+  "edShowPerfBoth": "Second chiffre",
+  "edShowPerfBothHelp": "Derrière chaque chiffre au-dessus du graphique, l'autre entre parenthèses : la plus-value derrière le rendement, ou le rendement derrière la plus-value."
+}

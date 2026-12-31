@@ -2,6 +2,14 @@
 
 All notable changes to this integration are documented here.
 
+## v2.3.0
+
+### Added
+- **The performance in money.** In the Portfolio format, **Chart shows** (Content → Performance) can be set to **Gain in currency**: the chart, its scale and the legend then give what was gained in the portfolio's currency in the place of the return in percent - for the portfolio, or for each position where the chart draws those. As with the return, what was bought or sold within the period is no gain. The index is drawn with the return only.
+- **A second figure in the legend.** **Second figure** (Content → Performance) puts the other figure in brackets behind each one above the chart: the gain behind the return, or the return behind the gain - for the portfolio and for each position.
+
+Both are off until you switch them on.
+
 ## v2.2.4
 
 ### Fixed

@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Chart shows",
+  "edPerfUnitHelp": "What the chart measures: the return in percent, or the gain in the portfolio's currency. The index is drawn with the return only.",
+  "perfUnitPercent": "Return in %",
+  "perfUnitAmount": "Gain in currency",
+  "edShowPerfBoth": "Second figure",
+  "edShowPerfBothHelp": "Behind each figure above the chart, the other one in brackets: the gain behind the return, or the return behind the gain."
+}

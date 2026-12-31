@@ -20,4 +20,12 @@ Po dalimis yra **grąža**: portfelio grąža per pasirinktą laikotarpį kaip l
 
 ![Portfelio grąža per vienus metus su linija kiekvienai iš penkių jo pozicijų, kiekviena savo spalva ir su savo grąža legendoje](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Diagrama rodo** galima nustatyti į **Pelnas valiuta**: diagrama, jos skalė ir legenda tada vietoj grąžos rodo, kiek uždirbta portfelio valiuta – vertės pokytį be to, kas per laikotarpį buvo nupirkta ar parduota. Indeksas braižomas tik su grąža.
+
+![Portfelio grąža per vienus metus kaip pelnas valiuta, su linija ir suma kiekvienai iš penkių jo pozicijų](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Antras skaičius** legendoje po kiekvieno skaičiaus skliaustuose prideda kitą: pelną po grąžos arba grąžą po pelno. Jie nebūtinai kinta vienodai: grąža yra svertinė laiku, o pelnas priklauso nuo to, kiek pinigų tuo metu buvo portfelyje.
+
+![Portfelio grąža šalia jo indekso, su pelnu valiuta skliaustuose po portfelio grąžos](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Spustelėjus legendos įrašą, jo linija išjungiama, spustelėjus antrą kartą - vėl įjungiama - portfelio, indekso arba atskiros pozicijos. Skalė seka likusias linijas. Pasirinkimas galioja, kol puslapis atidarytas.

@@ -20,4 +20,12 @@ Under andelene står **udviklingen**: porteføljens afkast over den valgte perio
 
 ![En porteføljes udvikling over et år med en linje for hver af dens fem positioner, hver i sin egen farve og med sit afkast i signaturforklaringen](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Diagrammet viser** kan sættes til **Gevinst i valuta**: diagrammet, dets skala og forklaringen angiver så i stedet for afkastet, hvad der er vundet i porteføljens valuta – værdiens ændring uden det, der er købt eller solgt i perioden. Indekset tegnes kun sammen med afkastet.
+
+![En porteføljes udvikling over et år som gevinst i valuta, med en linje og et beløb for hver af dens fem positioner](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Andet tal** sætter i forklaringen det andet tal i parentes efter hvert tal: gevinsten efter afkastet eller afkastet efter gevinsten. De to behøver ikke at følges ad: afkastet er tidsvægtet, gevinsten afhænger af, hvor mange penge der lå i porteføljen på det tidspunkt.
+
+![En porteføljes udvikling ved siden af dens indeks, med gevinsten i valuta i parentes efter porteføljens afkast](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Et klik på en post i signaturforklaringen slår dens linje fra, et andet slår den til igen - porteføljen, indekset eller en enkelt position. Skalaen følger de linjer, der er tilbage. Valget gælder, så længe siden er åben.

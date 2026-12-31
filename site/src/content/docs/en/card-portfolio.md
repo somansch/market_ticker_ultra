@@ -20,4 +20,12 @@ Under the shares stands the **performance**: the portfolio's return over the per
 
 ![The performance of a portfolio over one year with a line for each of its five positions, each in its own colour and with its return in the legend](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Chart shows** can be set to **Gain in currency**: the chart, its scale and the legend then give what was gained in the portfolio's currency in the place of the return - the value's change without what was bought or sold in the period. The index is drawn with the return only.
+
+![The performance of a portfolio over one year as the gain in currency, with a line and an amount for each of its five positions](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Second figure** puts the other figure in brackets behind each one in the legend: the gain behind the return, or the return behind the gain. The two need not move alike: the return is time-weighted, the gain depends on how much money was in the portfolio at the time.
+
+![The performance of a portfolio beside its index, with the gain in currency in brackets behind the portfolio's return](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 A click on an entry of the legend switches its line off, a second one on again - the portfolio, the index or a single position. The scale follows the lines that are left. The choice holds for as long as the page is open.

@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Diagramm zeigt",
+  "edPerfUnitHelp": "Was das Diagramm misst: die Rendite in Prozent oder den Gewinn in der Depotwährung. Den Vergleichsindex gibt es nur bei der Rendite.",
+  "perfUnitPercent": "Rendite in %",
+  "perfUnitAmount": "Gewinn in Währung",
+  "edShowPerfBoth": "Zweite Angabe",
+  "edShowPerfBothHelp": "Hinter jeder Angabe über dem Diagramm die jeweils andere in Klammern: der Gewinn hinter der Rendite oder die Rendite hinter dem Gewinn."
+}

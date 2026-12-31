@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Diagrammet visar",
+  "edPerfUnitHelp": "Vad diagrammet mäter: avkastningen i procent eller vinsten i portföljens valuta. Indexet ritas bara tillsammans med avkastningen.",
+  "perfUnitPercent": "Avkastning i %",
+  "perfUnitAmount": "Vinst i valuta",
+  "edShowPerfBoth": "Andra värdet",
+  "edShowPerfBothHelp": "Efter varje värde ovanför diagrammet det andra inom parentes: vinsten efter avkastningen eller avkastningen efter vinsten."
+}

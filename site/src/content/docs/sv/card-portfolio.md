@@ -20,4 +20,12 @@ Under andelarna står **utvecklingen**: portföljens avkastning under den valda 
 
 ![En portföljs utveckling under ett år med en linje för vart och ett av dess fem innehav, vart och ett i sin egen färg och med sin avkastning i förklaringen](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Diagrammet visar** kan ställas in på **Vinst i valuta**: diagrammet, skalan och förklaringen anger då i stället för avkastningen vad som har tjänats i portföljens valuta – värdeförändringen utan det som har köpts eller sålts under perioden. Indexet ritas bara tillsammans med avkastningen.
+
+![En portföljs utveckling under ett år som vinst i valuta, med en linje och ett belopp för var och en av dess fem positioner](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Andra värdet** sätter i förklaringen det andra värdet inom parentes efter varje värde: vinsten efter avkastningen eller avkastningen efter vinsten. De två behöver inte följas åt: avkastningen är tidsviktad, vinsten beror på hur mycket pengar som fanns i portföljen vid tillfället.
+
+![En portföljs utveckling bredvid sitt index, med vinsten i valuta inom parentes efter portföljens avkastning](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Ett klick på en post i förklaringen stänger av dess linje, ett andra slår på den igen – portföljen, indexet eller ett enskilt innehav. Skalan följer linjerna som är kvar. Valet gäller så länge sidan är öppen.

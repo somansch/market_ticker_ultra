@@ -20,4 +20,12 @@ Under andelene står **avkastningen**: porteføljens avkastning over den valgte 
 
 ![Avkastningen til en portefølje over ett år med en linje for hver av de fem posisjonene, hver i sin egen farge og med avkastningen i tegnforklaringen](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Diagrammet viser** kan settes til **Gevinst i valuta**: diagrammet, skalaen og forklaringen oppgir da i stedet for avkastningen hva som er tjent i porteføljens valuta – verdiendringen uten det som er kjøpt eller solgt i perioden. Indeksen tegnes bare sammen med avkastningen.
+
+![Avkastningen til en portefølje over ett år som gevinst i valuta, med en linje og et beløp for hver av de fem posisjonene](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Andre tall** setter i forklaringen det andre tallet i parentes etter hvert tall: gevinsten etter avkastningen eller avkastningen etter gevinsten. De to trenger ikke å følge hverandre: avkastningen er tidsvektet, gevinsten avhenger av hvor mye penger som lå i porteføljen på det tidspunktet.
+
+![Avkastningen til en portefølje ved siden av indeksen, med gevinsten i valuta i parentes etter porteføljens avkastning](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Et klikk på en oppføring i tegnforklaringen slår linjen av, et nytt klikk slår den på igjen – porteføljen, indeksen eller en enkeltposisjon. Skalaen følger linjene som er igjen. Valget gjelder så lenge siden er åpen.

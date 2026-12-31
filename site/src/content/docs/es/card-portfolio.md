@@ -20,4 +20,12 @@ Bajo los pesos está la **rentabilidad**: la rentabilidad de la cartera en el pe
 
 ![La rentabilidad de una cartera en un año con una línea para cada una de sus cinco posiciones, cada una en su propio color y con su rentabilidad en la leyenda](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**El gráfico muestra** puede ponerse en **Ganancia en moneda**: el gráfico, su escala y la leyenda indican entonces, en lugar de la rentabilidad, lo ganado en la moneda de la cartera: la variación del valor sin lo comprado o vendido en el periodo. El índice solo se dibuja con la rentabilidad.
+
+![La rentabilidad de una cartera durante un año como ganancia en moneda, con una línea y un importe para cada una de sus cinco posiciones](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Segunda cifra** pone en la leyenda, detrás de cada cifra, la otra entre paréntesis: la ganancia detrás de la rentabilidad o la rentabilidad detrás de la ganancia. Las dos no tienen por qué moverse igual: la rentabilidad está ponderada en el tiempo, la ganancia depende de cuánto dinero había en la cartera en cada momento.
+
+![La rentabilidad de una cartera junto a su índice, con la ganancia en moneda entre paréntesis detrás de la rentabilidad de la cartera](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Un clic en una entrada de la leyenda apaga su línea, un segundo clic la vuelve a encender - la cartera, el índice o una posición individual. La escala sigue a las líneas que quedan. La elección se mantiene mientras la página esté abierta.

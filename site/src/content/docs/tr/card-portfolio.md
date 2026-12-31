@@ -20,4 +20,12 @@ Payların altında **performans** durur: portföyün seçilen dönemdeki getiris
 
 ![Bir portföyün bir yıllık performansı; beş pozisyonunun her biri için bir çizgi, her biri kendi renginde ve açıklamada getirisiyle](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Grafik gösterir**, **Para birimiyle kâr** olarak ayarlanabilir: grafik, ölçeği ve gösterge o zaman getiri yerine portföyün para biriminde ne kadar kazanıldığını gösterir - dönem içinde alınan veya satılanlar hariç değerdeki değişim. Endeks yalnızca getiriyle birlikte çizilir.
+
+![Bir portföyün bir yıllık performansı para birimiyle kâr olarak, beş pozisyonunun her biri için bir çizgi ve bir tutarla](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**İkinci değer**, göstergede her değerin arkasına diğerini parantez içinde ekler: getirinin arkasına kârı veya kârın arkasına getiriyi. İkisi aynı şekilde hareket etmek zorunda değildir: getiri zaman ağırlıklıdır, kâr ise o sırada portföyde ne kadar para olduğuna bağlıdır.
+
+![Bir portföyün endeksinin yanındaki performansı, portföyün getirisinin arkasında parantez içinde para birimiyle kâr](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Açıklamadaki bir öğeye tıklamak çizgisini kapatır, ikinci tıklama yeniden açar - portföy, endeks veya tek bir pozisyon. Ölçek kalan çizgileri izler. Seçim, sayfa açık kaldığı sürece geçerlidir.

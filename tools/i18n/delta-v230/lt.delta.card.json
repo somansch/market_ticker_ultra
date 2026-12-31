@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Diagrama rodo",
+  "edPerfUnitHelp": "Ką matuoja diagrama: grąžą procentais arba pelną portfelio valiuta. Indeksas braižomas tik su grąža.",
+  "perfUnitPercent": "Grąža %",
+  "perfUnitAmount": "Pelnas valiuta",
+  "edShowPerfBoth": "Antras skaičius",
+  "edShowPerfBothHelp": "Po kiekvieno skaičiaus virš diagramos – kitas skliaustuose: pelnas po grąžos arba grąža po pelno."
+}

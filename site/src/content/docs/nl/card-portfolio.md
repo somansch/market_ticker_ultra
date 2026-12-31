@@ -20,4 +20,12 @@ Onder de wegingen staat het **rendement**: het rendement van de portefeuille ove
 
 ![Het rendement van een portefeuille over één jaar met een lijn voor elk van haar vijf posities, elk in haar eigen kleur en met haar rendement in de legenda](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Grafiek toont** kan op **Winst in valuta** worden gezet: de grafiek, de schaal en de legenda geven dan in plaats van het rendement wat er in de valuta van de portefeuille is gewonnen - de waardeverandering zonder wat er in de periode is gekocht of verkocht. De index wordt alleen bij het rendement getekend.
+
+![Het rendement van een portefeuille over een jaar als winst in valuta, met een lijn en een bedrag voor elk van de vijf posities](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Tweede cijfer** zet in de legenda achter elk cijfer het andere tussen haakjes: de winst achter het rendement of het rendement achter de winst. De twee hoeven niet gelijk op te lopen: het rendement is tijdgewogen, de winst hangt af van hoeveel geld er op dat moment in de portefeuille zat.
+
+![Het rendement van een portefeuille naast de index, met de winst in valuta tussen haakjes achter het rendement van de portefeuille](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Een klik op een item van de legenda zet de lijn ervan uit, een tweede klik weer aan - de portefeuille, de index of een afzonderlijke positie. De schaal volgt de lijnen die overblijven. De keuze geldt zolang de pagina open is.

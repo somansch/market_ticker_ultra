@@ -20,4 +20,12 @@ Pod podíly je **výkonnost**: výnos portfolia za zvolené období jako čára,
 
 ![Výkonnost portfolia za jeden rok s čárou pro každou z jeho pěti pozic, každá ve vlastní barvě a se svým výnosem v legendě](../../../assets/docs/market-ticker-card-portfolio-performance.jpg)
 
+**Graf zobrazuje** lze nastavit na **Zisk v měně**: graf, jeho stupnice a legenda pak místo výnosu uvádějí, kolik bylo získáno v měně portfolia – změnu hodnoty bez toho, co bylo v období nakoupeno nebo prodáno. Index se kreslí jen u výnosu.
+
+![Výkonnost portfolia za jeden rok jako zisk v měně, s čárou a částkou pro každou z jeho pěti pozic](../../../assets/docs/market-ticker-card-portfolio-gain.jpg)
+
+**Druhý údaj** přidá v legendě za každý údaj ten druhý v závorce: zisk za výnos, nebo výnos za zisk. Oba se nemusí vyvíjet stejně: výnos je časově vážený, zisk závisí na tom, kolik peněz v portfoliu právě bylo.
+
+![Výkonnost portfolia vedle jeho indexu, se ziskem v měně v závorce za výnosem portfolia](../../../assets/docs/market-ticker-card-portfolio-second-figure.jpg)
+
 Kliknutí na položku legendy její čáru vypne, druhé ji opět zapne - portfolio, index nebo jednotlivou pozici. Stupnice se řídí čarami, které zbývají. Výběr platí, dokud je stránka otevřená.

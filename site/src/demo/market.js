@@ -445,8 +445,19 @@ export function buildMarket(settings) {
       const item = byId[entry.id];
       const from = startOf(item, range, moments);
       const line = moments.map((m) => round((priceAt(item, m) / from - 1) * 100, 3));
-      return { id: entry.id, name: entry.name, series: line, return: round(line[line.length - 1], 2) };
+      // The demo holds what it holds all along: its gain in money is the
+      // change of its worth.
+      const gains = moments.map((m) => round(entry.position.quantity * rate(entry) * (priceAt(item, m) - from), 2));
+      return {
+        id: entry.id,
+        name: entry.name,
+        series: line,
+        return: round(line[line.length - 1], 2),
+        gain_series: gains,
+        gain: gains[gains.length - 1],
+      };
     });
+    const gained = moments.map((m) => round(worthAt(m) - worthFrom, 2));
     const index = byId[BENCHMARK];
     const indexFrom = startOf(index, range, moments);
     const benchmark = moments.map((m) => round((priceAt(index, m) / indexFrom - 1) * 100, 3));
@@ -460,6 +471,8 @@ export function buildMarket(settings) {
       benchmark_symbol: index.symbol,
       benchmark_name: index.name,
       return: round(portfolio[portfolio.length - 1], 2),
+      portfolio_gain: gained,
+      gain: gained[gained.length - 1],
       benchmark_return: round(benchmark[benchmark.length - 1], 2),
       left_out: [],
     };

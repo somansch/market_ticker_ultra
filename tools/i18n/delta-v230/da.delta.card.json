@@ -1,0 +1,8 @@
+{
+  "edPerfUnit": "Diagrammet viser",
+  "edPerfUnitHelp": "Hvad diagrammet måler: afkastet i procent eller gevinsten i porteføljens valuta. Indekset tegnes kun sammen med afkastet.",
+  "perfUnitPercent": "Afkast i %",
+  "perfUnitAmount": "Gevinst i valuta",
+  "edShowPerfBoth": "Andet tal",
+  "edShowPerfBothHelp": "Efter hvert tal over diagrammet det andet i parentes: gevinsten efter afkastet eller afkastet efter gevinsten."
+}
